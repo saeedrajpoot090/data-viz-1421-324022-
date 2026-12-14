@@ -1,0 +1,1037 @@
+id,name,gender,birth_year,category,year,share_num,decade
+745,A. Michael Spence,male,1943,Economic Sciences,2001,0.3333333333333333,2000
+102,Aage N. Bohr,male,1922,Physics,1975,0.3333333333333333,1970
+779,Aaron Ciechanover,male,1947,Chemistry,2004,0.3333333333333333,2000
+259,Aaron Klug,male,1926,Chemistry,1982,,1980
+1004,Abdulrazak Gurnah,male,1948,Literature,2021,,2020
+114,Abdus Salam,male,1926,Physics,1979,0.3333333333333333,1970
+982,Abhijit Banerjee,male,1961,Economic Sciences,2019,0.3333333333333333,2010
+981,Abiy Ahmed Ali,male,1976,Peace,2019,,2010
+843,Ada E. Yonath,female,1939,Chemistry,2009,0.3333333333333333,2000
+866,Adam G. Riess,male,1969,Physics,2011,0.25,2010
+199,Adolf Butenandt,male,1903,Chemistry,1939,0.5,1930
+164,Adolf von Baeyer,male,1835,Chemistry,1905,,1900
+185,Adolf Windaus,male,1876,Chemistry,1928,,1920
+541,Adolfo Pérez Esquivel,male,1931,Peace,1980,,1980
+292,Ahmed Zewail,male,1946,Chemistry,1999,,1990
+853,Akira Suzuki,male,1930,Chemistry,2010,0.3333333333333333,2010
+978,Akira Yoshino,male,1948,Chemistry,2019,0.3333333333333333,2010
+819,Al Gore,male,1948,Peace,2007,0.5,2000
+1012,Alain Aspect,male,1947,Physics,2022,0.3333333333333333,2020
+729,Alan Heeger,male,1936,Chemistry,2000,0.3333333333333333,2000
+376,Alan Hodgkin,male,1914,Physiology or Medicine,1963,0.3333333333333333,1960
+730,Alan MacDiarmid,male,1927,Chemistry,2000,0.3333333333333333,2000
+11,Albert A. Michelson,male,1852,Physics,1907,,1900
+628,Albert Camus,male,1913,Literature,1957,,1950
+403,Albert Claude,male,1898,Physiology or Medicine,1974,0.3333333333333333,1970
+26,Albert Einstein,male,1879,Physics,1921,,1920
+814,Albert Fert,male,1938,Physics,2007,0.5,2000
+465,Albert Gobat,male,1843,Peace,1902,0.5,1900
+519,Albert Lutuli,male,1898,Peace,1960,,1960
+513,Albert Schweitzer,male,1875,Peace,1952,,1950
+332,Albert Szent-Györgyi,male,1893,Physiology or Medicine,1937,,1930
+304,Albrecht Kossel,male,1853,Physiology or Medicine,1910,,1910
+83,Aleksandr M. Prokhorov,male,1916,Physics,1964,0.25,1960
+644,Aleksandr Solzhenitsyn,male,1918,Literature,1970,,1970
+1031,Aleksey Yekimov,male,1945,Chemistry,2023,0.3333333333333333,2020
+1018,Ales Bialiatski,male,1962,Peace,2022,0.3333333333333333,2020
+766,Alexei Abrikosov,male,1928,Physics,2003,0.3333333333333333,2000
+306,Alexis Carrel,male,1873,Physiology or Medicine,1912,,1910
+544,Alfonso García Robles,male,1911,Peace,1982,0.5,1980
+392,Alfred D. Hershey,male,1908,Physiology or Medicine,1969,0.3333333333333333,1960
+479,Alfred Fried,male,1864,Peace,1911,0.5,1910
+450,Alfred G. Gilman,male,1941,Physiology or Medicine,1994,0.5,1990
+87,Alfred Kastler,male,1902,Physics,1966,,1960
+174,Alfred Werner,male,1866,Chemistry,1913,,1910
+892,Alice Munro,female,1931,Literature,2013,,2010
+417,Allan M. Cormack,male,1924,Physiology or Medicine,1979,0.5,1970
+305,Allvar Gullstrand,male,1862,Physiology or Medicine,1911,,1910
+300,Alphonse Laveran,male,1845,Physiology or Medicine,1907,,1900
+543,Alva Myrdal,female,1902,Peace,1982,0.5,1980
+882,Alvin E. Roth,male,1951,Economic Sciences,2012,0.5,2010
+719,Amartya Sen,male,1933,Economic Sciences,1998,,1990
+509,American Friends Service Committee,org,1917,Peace,1947,0.5,1940
+537,Amnesty International,org,1961,Peace,1977,,1970
+590,Anatole France,male,1844,Literature,1921,,1920
+360,André F. Cournand,male,1895,Physiology or Medicine,1956,0.3333333333333333,1950
+849,Andre Geim,male,1958,Physics,2010,0.5,2010
+618,André Gide,male,1869,Literature,1947,,1940
+381,André Lwoff,male,1902,Physiology or Medicine,1965,0.3333333333333333,1960
+990,Andrea Ghez,female,1965,Physics,2020,0.25,2020
+534,Andrei Sakharov,male,1921,Peace,1975,,1970
+377,Andrew Huxley,male,1917,Physiology or Medicine,1963,0.3333333333333333,1960
+412,Andrew V. Schally,male,1926,Physiology or Medicine,1977,0.25,1970
+802,Andrew Z. Fire,male,1959,Physiology or Medicine,2006,0.5,2000
+926,Angus Deaton,male,1945,Economic Sciences,2015,,2010
+1067,Anne Carson,female,1950,Literature,2026,,2020
+1028,Anne L’Huillier,female,1958,Physics,2023,0.3333333333333333,2020
+1017,Annie Ernaux,female,1940,Literature,2022,,2020
+768,Anthony J. Leggett,male,1938,Physics,2003,0.3333333333333333,2000
+1014,Anton Zeilinger,male,1945,Physics,2022,0.3333333333333333,2020
+101,Antony Hewish,male,1924,Physics,1974,0.5,1970
+538,Anwar al-Sadat,male,1918,Peace,1978,0.5,1970
+214,Archer J.P. Martin,male,1910,Chemistry,1952,0.5,1950
+311,Archibald V. Hill,male,1886,Physiology or Medicine,1922,0.5,1920
+998,Ardem Patapoutian,male,1967,Physiology or Medicine,2021,0.5,2020
+891,Arieh Warshel,male,1940,Chemistry,2013,0.3333333333333333,2010
+490,Aristide Briand,male,1862,Peace,1926,0.5,1920
+208,Arne Tiselius,male,1902,Chemistry,1948,,1940
+111,Arno Penzias,male,1933,Physics,1978,0.25,1970
+960,Arthur Ashkin,male,1922,Physics,2018,0.5,2010
+920,Arthur B. McDonald,male,1943,Physics,2015,0.5,2010
+33,Arthur H. Compton,male,1892,Physics,1927,0.5,1920
+186,Arthur Harden,male,1865,Chemistry,1929,0.5,1920
+499,Arthur Henderson,male,1863,Peace,1934,,1930
+368,Arthur Kornberg,male,1918,Physiology or Medicine,1959,0.5,1950
+119,Arthur L. Schawlow,male,1921,Physics,1981,0.25,1980
+203,Artturi Virtanen,male,1895,Chemistry,1945,,1940
+722,Arvid Carlsson,male,1923,Physiology or Medicine,2000,0.3333333333333333,2000
+310,August Krogh,male,1874,Physiology or Medicine,1920,,1920
+475,Auguste Beernaert,male,1829,Peace,1909,0.5,1900
+553,Aung San Suu Kyi,female,1945,Peace,1991,,1990
+780,Avram Hershko,male,1937,Chemistry,2004,0.3333333333333333,2000
+923,Aziz Sancar,male,1946,Chemistry,2015,0.3333333333333333,2010
+845,Barack H. Obama,male,1961,Peace,2009,,2000
+428,Barbara McClintock,female,1902,Physiology or Medicine,1983,,1980
+942,Barry C. Barish,male,1936,Physics,2017,0.25,2010
+789,Barry J. Marshall,male,1951,Physiology or Medicine,2005,0.5,2000
+409,Baruch S. Blumberg,male,1925,Physiology or Medicine,1976,0.5,1970
+419,Baruj Benacerraf,male,1920,Physiology or Medicine,1980,0.3333333333333333,1980
+1021,Ben Bernanke,male,1953,Economic Sciences,2022,0.3333333333333333,2020
+103,Ben R. Mottelson,male,1926,Physics,1975,0.3333333333333333,1970
+936,Bengt Holmström,male,1949,Economic Sciences,2016,0.5,2010
+426,Bengt I. Samuelsson,male,1934,Physiology or Medicine,1982,0.3333333333333333,1980
+1002,Benjamin List,male,1968,Chemistry,2021,0.5,2020
+933,Bernard L. Feringa,male,1951,Chemistry,2016,0.3333333333333333,2010
+345,Bernardo Houssay,male,1887,Physiology or Medicine,1947,0.5,1940
+445,Bert Sakmann,male,1942,Physiology or Medicine,1991,0.5,1990
+468,Bertha von Suttner,female,1843,Peace,1905,,1900
+689,Bertil Ohlin,male,1899,Economic Sciences,1977,0.5,1970
+145,Bertram N. Brockhouse,male,1918,Physics,1994,0.5,1990
+621,Bertrand Russell,male,1872,Literature,1950,,1950
+535,Betty Williams,female,1943,Peace,1976,0.5,1970
+572,Bjørnstjerne Bjørnson,male,1832,Literature,1903,,1900
+937,Bob Dylan,male,1941,Literature,2016,,2010
+629,Boris Pasternak,male,1890,Literature,1958,,1950
+99,Brian D. Josephson,male,1940,Physics,1973,0.5,1970
+879,Brian Kobilka,male,1955,Chemistry,2012,0.5,2010
+865,Brian P. Schmidt,male,1967,Physics,2011,0.25,2010
+861,Bruce A. Beutler,male,1957,Physiology or Medicine,2011,0.25,2010
+261,Bruce Merrifield,male,1921,Chemistry,1984,,1980
+105,Burton Richter,male,1931,Physics,1976,0.5,1970
+34,C.T.R. Wilson,male,1869,Physics,1927,0.5,1920
+298,Camillo Golgi,male,1843,Physiology or Medicine,1906,0.5,1900
+666,Camilo José Cela,male,1916,Literature,1989,,1980
+189,Carl Bosch,male,1874,Chemistry,1931,0.5,1930
+343,Carl Cori,male,1896,Physiology or Medicine,1947,0.25,1940
+43,Carl D. Anderson,male,1905,Physics,1936,0.5,1930
+588,Carl Spitteler,male,1845,Literature,1919,,1910
+500,Carl von Ossietzky,male,1889,Peace,1935,,1930
+740,Carl Wieman,male,1951,Physics,2001,0.3333333333333333,2000
+124,Carlo Rubbia,male,1934,Physics,1984,0.5,1980
+562,Carlos Filipe Ximenes Belo,male,1948,Peace,1996,0.5,1990
+501,Carlos Saavedra Lamas,male,1878,Peace,1936,,1930
+836,Carol W. Greider,female,1961,Physiology or Medicine,2009,0.3333333333333333,2000
+1015,Carolyn Bertozzi,female,1966,Chemistry,2022,0.3333333333333333,2020
+55,Cecil Powell,male,1903,Physics,1950,,1950
+1020,Center for Civil Liberties,org,2007,Peace,2022,0.3333333333333333,2020
+431,César Milstein,male,1927,Physiology or Medicine,1984,0.3333333333333333,1980
+384,Charles B. Huggins,male,1901,Physiology or Medicine,1966,0.5,1960
+25,Charles Edouard Guillaume,male,1861,Physics,1920,,1920
+489,Charles G. Dawes,male,1865,Peace,1925,0.5,1920
+22,Charles Glover Barkla,male,1877,Physics,1917,,1910
+81,Charles H. Townes,male,1915,Physics,1964,0.5,1960
+269,Charles J. Pedersen,male,1904,Chemistry,1987,0.3333333333333333,1980
+838,Charles K. Kao,male,1933,Physics,2009,0.5,2000
+987,Charles M. Rice,male,1952,Physiology or Medicine,2020,0.3333333333333333,2020
+318,Charles Nicolle,male,1866,Physiology or Medicine,1928,,1920
+307,Charles Richet,male,1850,Physiology or Medicine,1913,,1910
+68,Chen Ning Yang,male,1922,Physics,1957,0.5,1950
+319,Christiaan Eijkman,male,1858,Physiology or Medicine,1929,0.5,1920
+241,Christian Anfinsen,male,1916,Chemistry,1972,0.5,1970
+404,Christian de Duve,male,1917,Physiology or Medicine,1974,0.3333333333333333,1970
+486,Christian Lange,male,1869,Peace,1921,0.5,1920
+453,Christiane Nüsslein-Volhard,female,1942,Physiology or Medicine,1995,0.3333333333333333,1990
+858,Christopher A. Pissarides,male,1948,Economic Sciences,2010,0.3333333333333333,2010
+873,Christopher A. Sims,male,1942,Economic Sciences,2011,0.5,2010
+153,Claude Cohen-Tannoudji,male,1933,Physics,1997,0.3333333333333333,1990
+662,Claude Simon,male,1913,Literature,1985,,1980
+1034,Claudia Goldin,female,1946,Economic Sciences,2023,,2020
+146,Clifford G. Shull,male,1915,Physics,1994,0.5,1990
+44,Clinton Davisson,male,1881,Physics,1937,0.5,1930
+772,Clive W.J. Granger,male,1934,Economic Sciences,2003,0.5,2000
+505,Cordell Hull,male,1871,Peace,1945,,1940
+333,Corneille Heymans,male,1892,Physiology or Medicine,1938,,1930
+803,Craig C. Mello,male,1960,Physiology or Medicine,2006,0.5,2000
+657,Czesław Miłosz,male,1911,Literature,1980,,1980
+410,D. Carleton Gajdusek,male,1923,Physiology or Medicine,1976,0.5,1970
+520,Dag Hammarskjöld,male,1905,Peace,1961,,1960
+857,Dale T. Mortensen,male,1939,Economic Sciences,2010,0.3333333333333333,2010
+867,Dan Shechtman,male,1941,Chemistry,2011,,2010
+363,Daniel Bovet,male,1907,Physiology or Medicine,1957,,1950
+157,Daniel C. Tsui,male,1939,Physics,1998,0.3333333333333333,1990
+759,Daniel Kahneman,male,1934,Economic Sciences,2002,0.5,2000
+733,Daniel L. McFadden,male,1937,Economic Sciences,2000,0.5,2000
+415,Daniel Nathans,male,1928,Physiology or Medicine,1978,0.3333333333333333,1970
+674,Dario Fo,male,1926,Literature,1997,,1990
+1044,Daron Acemoglu,male,1967,Economic Sciences,2024,0.3333333333333333,2020
+1039,David Baker,male,1962,Chemistry,2024,0.5,2020
+406,David Baltimore,male,1938,Physiology or Medicine,1975,0.3333333333333333,1970
+1007,David Card,male,1956,Economic Sciences,2021,0.5,2020
+423,David H. Hubel,male,1926,Physiology or Medicine,1981,0.25,1980
+776,David J. Gross,male,1941,Physics,2004,0.3333333333333333,2000
+928,David J. Thouless,male,1934,Physics,2016,0.5,2010
+877,David J. Wineland,male,1944,Physics,2012,0.5,2010
+997,David Julius,male,1955,Physiology or Medicine,2021,0.5,2020
+149,David M. Lee,male,1931,Physics,1996,0.3333333333333333,1990
+567,David Trimble,male,1944,Peace,1998,0.5,1990
+1003,David W.C. MacMillan,male,1968,Chemistry,2021,0.5,2020
+1040,Demis Hassabis,male,1976,Chemistry,2024,0.25,2020
+966,Denis Mukwege,male,1955,Peace,2018,0.5,2010
+93,Dennis Gabor,male,1900,Physics,1971,,1970
+237,Derek Barton,male,1918,Chemistry,1969,0.5,1960
+669,Derek Walcott,male,1930,Literature,1992,,1990
+546,Desmond Tutu,male,1931,Peace,1984,,1980
+362,Dickinson W. Richards,male,1895,Physiology or Medicine,1956,0.3333333333333333,1950
+975,Didier Queloz,male,1966,Physics,2019,0.25,2010
+1006,Dmitry Muratov,male,1961,Peace,2021,0.5,2020
+568,Doctors Without Borders,org,1971,Peace,1999,,1990
+74,Donald A. Glaser,male,1926,Physics,1960,,1960
+267,Donald J. Cram,male,1919,Chemistry,1987,0.3333333333333333,1980
+962,Donna Strickland,female,1959,Physics,2018,0.25,2010
+817,Doris Lessing,female,1919,Literature,2007,,2000
+230,Dorothy Crowfoot Hodgkin,female,1910,Chemistry,1964,,1960
+150,Douglas D. Osheroff,male,1945,Physics,1996,0.3333333333333333,1990
+1022,Douglas Diamond,male,1953,Economic Sciences,2022,0.3333333333333333,2020
+710,Douglass C. North,male,1920,Economic Sciences,1993,0.5,1990
+1025,Drew Weissman,male,1959,Physiology or Medicine,2023,0.5,2020
+264,Dudley R. Herschbach,male,1932,Chemistry,1986,0.3333333333333333,1980
+443,E. Donnall Thomas,male,1920,Physiology or Medicine,1990,0.5,1990
+59,E. M. Purcell,male,1912,Physics,1952,0.5,1950
+397,Earl W. Sutherland Jr.,male,1915,Physiology or Medicine,1971,,1970
+324,Edgar Adrian,male,1889,Physiology or Medicine,1932,0.5,1930
+446,Edmond H. Fischer,male,1920,Physiology or Medicine,1992,0.5,1990
+807,Edmund S. Phelps,male,1933,Economic Sciences,2006,,2000
+166,Eduard Buchner,male,1860,Chemistry,1907,,1900
+905,Edvard I. Moser,male,1962,Physiology or Medicine,2014,0.25,2010
+336,Edward A. Doisy,male,1893,Physiology or Medicine,1943,0.5,1940
+452,Edward B. Lewis,male,1918,Physiology or Medicine,1995,0.3333333333333333,1990
+349,Edward C. Kendall,male,1886,Physiology or Medicine,1950,0.3333333333333333,1950
+787,Edward C. Prescott,male,1940,Economic Sciences,2004,0.5,2000
+365,Edward Tatum,male,1909,Physiology or Medicine,1958,0.25,1950
+52,Edward V. Appleton,male,1892,Physics,1947,,1940
+447,Edwin G. Krebs,male,1918,Physiology or Medicine,1992,0.5,1990
+212,Edwin M. McMillan,male,1907,Chemistry,1951,0.5,1950
+348,Egas Moniz,male,1874,Physiology or Medicine,1949,0.5,1940
+852,Ei-ichi Negishi,male,1935,Chemistry,2010,0.3333333333333333,2010
+533,Eisaku Satō,male,1901,Peace,1974,0.5,1970
+782,Elfriede Jelinek,female,1946,Literature,2004,,2000
+658,Elias Canetti,male,1905,Literature,1981,,1980
+275,Elias James Corey,male,1928,Chemistry,1990,,1990
+464,Élie Ducommun,male,1833,Peace,1902,0.5,1900
+548,Elie Wiesel,male,1928,Peace,1986,,1980
+480,Elihu Root,male,1845,Peace,1912,,1910
+846,Elinor Ostrom,female,1933,Economic Sciences,2009,0.5,2000
+835,Elizabeth H. Blackburn,female,1948,Physiology or Medicine,2009,0.3333333333333333,2000
+869,Ellen Johnson Sirleaf,female,1938,Peace,2011,0.3333333333333333,2010
+161,Emil Fischer,male,1852,Chemistry,1902,,1900
+293,Emil von Behring,male,1854,Physiology or Medicine,1901,,1900
+72,Emilio Segrè,male,1905,Physics,1959,0.5,1950
+506,Emily Greene Balch,female,1867,Peace,1946,0.5,1940
+991,Emmanuelle Charpentier,female,1968,Chemistry,2020,0.5,2020
+46,Enrico Fermi,male,1901,Physics,1938,,1930
+909,Eric Betzig,male,1960,Chemistry,2014,0.3333333333333333,2010
+738,Eric Cornell,male,1961,Physics,2001,0.3333333333333333,2000
+454,Eric F. Wieschaus,male,1947,Physiology or Medicine,1995,0.3333333333333333,1990
+724,Eric Kandel,male,1929,Physiology or Medicine,2000,0.3333333333333333,2000
+821,Eric S. Maskin,male,1950,Economic Sciences,2007,0.3333333333333333,2000
+604,Erik Axel Karlfeldt,male,1864,Literature,1931,,1930
+625,Ernest Hemingway,male,1899,Literature,1954,,1950
+47,Ernest Lawrence,male,1901,Physics,1939,,1930
+167,Ernest Rutherford,male,1871,Chemistry,1908,,1900
+57,Ernest T.S. Walton,male,1903,Physics,1951,0.5,1950
+471,Ernesto Teodoro Moneta,male,1833,Peace,1907,0.5,1900
+340,Ernst B. Chain,male,1906,Physiology or Medicine,1945,0.3333333333333333,1940
+244,Ernst Otto Fischer,male,1918,Chemistry,1973,0.5,1970
+127,Ernst Ruska,male,1906,Physics,1986,0.5,1980
+444,Erwin Neher,male,1944,Physiology or Medicine,1991,0.5,1990
+39,Erwin Schrödinger,male,1887,Physics,1933,0.5,1930
+983,Esther Duflo,female,1972,Economic Sciences,2019,0.3333333333333333,2010
+894,Eugene F. Fama,male,1939,Economic Sciences,2013,0.3333333333333333,2010
+608,Eugene O'Neill,male,1888,Literature,1936,,1930
+78,Eugene Wigner,male,1902,Physics,1963,0.5,1960
+651,Eugenio Montale,male,1896,Literature,1975,,1970
+881,European Union,org,1952,Peace,2012,,2010
+649,Eyvind Johnson,male,1900,Literature,1974,0.5,1970
+929,F. Duncan M. Haldane,male,1951,Physics,2016,0.25,2010
+283,F. Sherwood Rowland,male,1927,Chemistry,1995,0.3333333333333333,1990
+556,F.W. de Klerk,male,1936,Peace,1993,0.5,1990
+58,Felix Bloch,male,1905,Physics,1952,0.5,1950
+379,Feodor Lynen,male,1911,Physiology or Medicine,1964,0.5,1960
+14,Ferdinand Braun,male,1850,Physics,1909,0.5,1900
+492,Ferdinand Buisson,male,1841,Peace,1927,0.5,1920
+1027,Ferenc Krausz,male,1962,Physics,2023,0.3333333333333333,2020
+460,Ferid Murad,male,1936,Physiology or Medicine,1998,0.3333333333333333,1990
+786,Finn E. Kydland,male,1943,Economic Sciences,2004,0.5,2000
+963,Frances H. Arnold,female,1956,Chemistry,2018,0.5,2010
+372,Francis Crick,male,1916,Physiology or Medicine,1962,0.3333333333333333,1960
+1064,Francis Halzen,male,1944,Physics,2026,,2020
+180,Francis W. Aston,male,1877,Chemistry,1922,,1920
+699,Franco Modigliani,male,1918,Economic Sciences,1985,,1980
+887,François Englert,male,1932,Physics,2013,0.5,2010
+380,François Jacob,male,1920,Physiology or Medicine,1965,0.3333333333333333,1960
+623,François Mauriac,male,1885,Literature,1952,,1950
+824,Françoise Barré-Sinoussi,female,1947,Physiology or Medicine,2008,0.25,2000
+494,Frank B. Kellogg,male,1856,Peace,1929,,1920
+778,Frank Wilczek,male,1951,Physics,2004,0.3333333333333333,2000
+613,Frans Eemil Sillanpää,male,1888,Literature,1939,,1930
+1048,Fred Ramsdell,male,1960,Physiology or Medicine,2025,0.3333333333333333,2020
+193,Frédéric Joliot,male,1900,Chemistry,1935,0.5,1930
+573,Frédéric Mistral,male,1830,Literature,1904,0.5,1900
+463,Frédéric Passy,male,1822,Peace,1901,0.5,1900
+358,Frederick C. Robbins,male,1916,Physiology or Medicine,1954,0.3333333333333333,1950
+313,Frederick G. Banting,male,1891,Physiology or Medicine,1923,0.5,1920
+148,Frederick Reines,male,1918,Physics,1995,0.5,1990
+222,Frederick Sanger,male,1918,Chemistry,1958,,1950
+222,Frederick Sanger,male,1918,Chemistry,1980,0.25,1980
+179,Frederick Soddy,male,1877,Chemistry,1921,,1920
+474,Fredrik Bajer,male,1837,Peace,1908,0.5,1900
+487,Fridtjof Nansen,male,1861,Peace,1922,,1920
+190,Friedrich Bergius,male,1884,Chemistry,1931,0.5,1930
+685,Friedrich von Hayek,male,1899,Economic Sciences,1974,0.5,1970
+508,Friends Service Council,org,1647,Peace,1947,0.5,1940
+60,Frits Zernike,male,1888,Physics,1953,,1950
+177,Fritz Haber,male,1868,Chemistry,1918,,1910
+355,Fritz Lipmann,male,1899,Physiology or Medicine,1953,0.5,1950
+181,Fritz Pregl,male,1869,Chemistry,1923,,1920
+659,Gabriel García Márquez,male,1927,Literature,1982,,1980
+12,Gabriel Lippmann,male,1845,Physics,1908,,1900
+615,Gabriela Mistral,female,1889,Literature,1945,,1940
+734,Gao Xingjian,male,1940,Literature,2000,,2000
+708,Gary Becker,male,1930,Economic Sciences,1992,,1990
+1036,Gary Ruvkun,male,1952,Physiology or Medicine,2024,0.5,2020
+1038,Geoffrey Hinton,male,1947,Physics,2024,0.5,2020
+245,Geoffrey Wilkinson,male,1921,Chemistry,1973,0.5,1970
+1063,Georg Nagel,male,1953,Physiology or Medicine,2026,0.3333333333333333,2020
+371,Georg von Békésy,male,1899,Physiology or Medicine,1961,,1960
+253,Georg Wittig,male,1897,Chemistry,1979,0.5,1970
+744,George A. Akerlof,male,1940,Economic Sciences,2001,0.3333333333333333,2000
+280,George A. Olah,male,1927,Chemistry,1994,,1990
+364,George Beadle,male,1903,Physiology or Medicine,1958,0.25,1950
+596,George Bernard Shaw,male,1856,Literature,1925,,1920
+514,George C. Marshall,male,1880,Peace,1953,,1950
+421,George D. Snell,male,1903,Physiology or Medicine,1980,0.3333333333333333,1980
+201,George de Hevesy,male,1885,Chemistry,1943,,1940
+405,George E. Palade,male,1912,Physiology or Medicine,1974,0.3333333333333333,1970
+840,George E. Smith,male,1930,Physics,2009,0.25,2000
+805,George F. Smoot,male,1945,Physics,2006,0.5,2000
+439,George H. Hitchings,male,1905,Physiology or Medicine,1988,0.3333333333333333,1980
+326,George H. Whipple,male,1878,Physiology or Medicine,1934,0.3333333333333333,1930
+696,George J. Stigler,male,1911,Economic Sciences,1982,,1980
+964,George P. Smith,male,1941,Chemistry,2018,0.25,2010
+45,George Paget Thomson,male,1892,Physics,1937,0.5,1930
+235,George Porter,male,1920,Chemistry,1967,0.25,1960
+327,George R. Minot,male,1885,Physiology or Medicine,1934,0.3333333333333333,1930
+387,George Wald,male,1906,Physiology or Medicine,1967,0.3333333333333333,1960
+142,Georges Charpak,male,1924,Physics,1992,,1990
+430,Georges J.F. Köhler,male,1946,Physiology or Medicine,1984,0.3333333333333333,1980
+517,Georges Pire,male,1910,Peace,1958,,1950
+398,Gerald M. Edelman,male,1929,Physiology or Medicine,1972,0.5,1970
+697,Gerard Debreu,male,1921,Economic Sciences,1983,,1980
+961,Gérard Mourou,male,1944,Physics,2018,0.25,2010
+158,Gerardus 't Hooft,male,1946,Physics,1999,0.5,1990
+128,Gerd Binnig,male,1947,Physics,1986,0.25,1980
+334,Gerhard Domagk,male,1895,Physiology or Medicine,1939,,1930
+816,Gerhard Ertl,male,1936,Chemistry,2007,,2000
+240,Gerhard Herzberg,male,1904,Chemistry,1971,,1970
+582,Gerhart Hauptmann,male,1862,Literature,1912,,1910
+438,Gertrude B. Elion,female,1918,Physiology or Medicine,1988,0.3333333333333333,1980
+344,Gerty Cori,female,1896,Physiology or Medicine,1947,0.25,1940
+1001,Giorgio Parisi,male,1948,Physics,2021,0.5,2020
+635,Giorgos Seferis,male,1900,Literature,1963,,1960
+576,Giosuè Carducci,male,1835,Literature,1906,,1900
+229,Giulio Natta,male,1903,Chemistry,1963,0.5,1960
+213,Glenn T. Seaborg,male,1912,Chemistry,1951,0.5,1950
+418,Godfrey N. Hounsfield,male,1919,Physiology or Medicine,1979,0.5,1970
+810,Grameen Bank,org,1976,Peace,2006,0.5,2000
+597,Grazia Deledda,female,1871,Literature,1926,,1920
+972,Gregg L. Semenza,male,1956,Physiology or Medicine,2019,0.3333333333333333,2010
+13,Guglielmo Marconi,male,1874,Physics,1909,0.5,1900
+1009,Guido W. Imbens,male,1963,Economic Sciences,2021,0.25,2020
+684,Gunnar Myrdal,male,1898,Economic Sciences,1974,0.5,1970
+461,Günter Blobel,male,1936,Physiology or Medicine,1999,,1990
+676,Günter Grass,male,1927,Literature,1999,,1990
+17,Gustaf Dalén,male,1869,Physics,1912,,1910
+31,Gustav Hertz,male,1887,Physics,1925,0.5,1920
+491,Gustav Stresemann,male,1878,Peace,1926,0.5,1920
+777,H. David Politzer,male,1949,Physics,2004,0.3333333333333333,2000
+389,H. Gobind Khorana,male,1922,Physiology or Medicine,1968,0.3333333333333333,1960
+751,H. Robert Horvitz,male,1947,Physiology or Medicine,2002,0.3333333333333333,2000
+626,Halldór Laxness,male,1902,Literature,1955,,1950
+416,Hamilton O. Smith,male,1931,Physiology or Medicine,1978,0.3333333333333333,1970
+1042,Han Kang,female,1970,Literature,2024,,2020
+91,Hannes Alfvén,male,1908,Physics,1970,0.5,1970
+88,Hans Bethe,male,1906,Physics,1967,,1960
+188,Hans Fischer,male,1881,Chemistry,1930,,1930
+136,Hans G. Dehmelt,male,1922,Physics,1989,0.25,1980
+354,Hans Krebs,male,1900,Physiology or Medicine,1953,0.5,1950
+329,Hans Spemann,male,1869,Physiology or Medicine,1935,,1930
+187,Hans von Euler-Chelpin,male,1873,Chemistry,1929,0.5,1920
+823,Harald zur Hausen,male,1936,Physiology or Medicine,2008,0.5,2000
+192,Harold C. Urey,male,1893,Chemistry,1934,,1930
+441,Harold E. Varmus,male,1939,Physiology or Medicine,1989,0.5,1980
+801,Harold Pinter,male,1930,Literature,2005,,2000
+704,Harry M. Markowitz,male,1927,Economic Sciences,1990,0.3333333333333333,1990
+650,Harry Martinson,male,1904,Literature,1974,0.5,1970
+272,Hartmut Michel,male,1948,Chemistry,1988,0.3333333333333333,1980
+985,Harvey J. Alter,male,1935,Physiology or Medicine,2020,0.3333333333333333,2020
+18,Heike Kamerlingh Onnes,male,1853,Physics,1913,,1910
+647,Heinrich Böll,male,1917,Literature,1972,,1970
+129,Heinrich Rohrer,male,1933,Physics,1986,0.25,1980
+184,Heinrich Wieland,male,1877,Chemistry,1927,,1920
+2,Hendrik A. Lorentz,male,1853,Physics,1902,0.5,1900
+1065,Henri B. Kagan,male,1930,Chemistry,2026,0.5,2020
+4,Henri Becquerel,male,1852,Physics,1903,0.5,1900
+600,Henri Bergson,male,1859,Literature,1927,,1920
+481,Henri La Fontaine,male,1854,Peace,1913,,1910
+165,Henri Moissan,male,1852,Chemistry,1906,,1900
+335,Henrik Dam,male,1895,Physiology or Medicine,1943,0.5,1940
+587,Henrik Pontoppidan,male,1857,Literature,1917,0.5,1910
+462,Henry Dunant,male,1828,Peace,1901,0.5,1900
+530,Henry Kissinger,male,1923,Peace,1973,0.5,1970
+260,Henry Taube,male,1915,Chemistry,1983,,1980
+139,Henry W. Kendall,male,1926,Physics,1990,0.3333333333333333,1990
+575,Henryk Sienkiewicz,male,1846,Literature,1905,,1900
+262,Herbert A. Hauptman,male,1917,Chemistry,1985,0.5,1980
+252,Herbert C. Brown,male,1912,Chemistry,1979,0.5,1970
+727,Herbert Kroemer,male,1928,Physics,2000,0.25,2000
+338,Herbert S. Gasser,male,1888,Physiology or Medicine,1944,0.5,1940
+691,Herbert Simon,male,1916,Economic Sciences,1978,,1970
+617,Hermann Hesse,male,1877,Literature,1946,,1940
+342,Hermann J. Muller,male,1890,Physiology or Medicine,1946,,1940
+216,Hermann Staudinger,male,1881,Chemistry,1953,,1950
+844,Herta Müller,female,1953,Literature,2009,,2000
+731,Hideki Shirakawa,male,1936,Chemistry,2000,0.3333333333333333,2000
+54,Hideki Yukawa,male,1907,Physics,1949,,1940
+907,Hiroshi Amano,male,1960,Physics,2014,0.3333333333333333,2010
+485,Hjalmar Branting,male,1860,Peace,1921,0.5,1920
+156,Horst L. Störmer,male,1949,Physics,1998,0.3333333333333333,1990
+408,Howard M. Temin,male,1934,Physiology or Medicine,1975,0.3333333333333333,1970
+359,Hugo Theorell,male,1903,Physiology or Medicine,1955,,1950
+71,Igor Y. Tamm,male,1895,Physics,1958,0.3333333333333333,1950
+721,Il´ja M. Frank,male,1908,Physics,1958,0.3333333333333333,1950
+301,Ilya Mechnikov,male,1845,Physiology or Medicine,1908,0.5,1900
+250,Ilya Prigogine,male,1917,Chemistry,1977,,1970
+761,Imre Kertész,male,1929,Literature,2002,,2000
+467,Institute of International Law,org,1873,Peace,1904,,1900
+818,Intergovernmental Panel on Climate Change,org,1988,Peace,2007,0.5,2000
+797,International Atomic Energy Agency,org,1957,Peace,2005,0.5,2000
+948,International Campaign to Abolish Nuclear Weapons,org,2007,Peace,2017,,2010
+564,International Campaign to Ban Landmines,org,1992,Peace,1997,0.5,1990
+482,International Committee of the Red Cross,org,1863,Peace,1917,,1910
+482,International Committee of the Red Cross,org,1863,Peace,1944,,1940
+482,International Committee of the Red Cross,org,1863,Peace,1963,0.5,1960
+527,International Labour Organization,org,1919,Peace,1969,,1960
+547,International Physicians for the Prevention of Nuclear War,org,1980,Peace,1985,,1980
+194,Irène Joliot-Curie,female,1897,Chemistry,1935,0.5,1930
+191,Irving Langmuir,male,1881,Chemistry,1932,,1930
+781,Irwin Rose,male,1926,Chemistry,2004,0.3333333333333333,2000
+654,Isaac Bashevis Singer,male,1904,Literature,1978,,1970
+906,Isamu Akasaki,male,1929,Physics,2014,0.3333333333333333,2010
+49,Isidor Isaac Rabi,male,1898,Physics,1944,,1940
+606,Ivan Bunin,male,1870,Literature,1933,,1930
+296,Ivan Pavlov,male,1849,Physiology or Medicine,1904,,1900
+98,Ivar Giaever,male,1929,Physics,1973,0.25,1970
+633,Ivo Andrić,male,1892,Literature,1961,,1960
+130,J. Georg Bednorz,male,1950,Physics,1987,0.5,1980
+80,J. Hans D. Jensen,male,1907,Physics,1963,0.25,1960
+763,J. M. Coetzee,male,1940,Literature,2003,,2000
+440,J. Michael Bishop,male,1936,Physiology or Medicine,1989,0.5,1980
+930,J. Michael Kosterlitz,male,1943,Physics,2016,0.25,2010
+790,J. Robin Warren,male,1937,Physiology or Medicine,2005,0.5,2000
+10,J.J. Thomson,male,1856,Physics,1906,,1900
+592,Jacinto Benavente,male,1866,Literature,1922,,1920
+728,Jack Kilby,male,1923,Physics,2000,0.5,2000
+134,Jack Steinberger,male,1921,Physics,1988,0.3333333333333333,1980
+837,Jack W. Szostak,male,1952,Physiology or Medicine,2009,0.3333333333333333,2000
+160,Jacobus H. van 't Hoff,male,1852,Chemistry,1901,,1900
+944,Jacques Dubochet,male,1942,Chemistry,2017,0.3333333333333333,2010
+382,Jacques Monod,male,1910,Physiology or Medicine,1965,0.3333333333333333,1960
+715,James A. Mirrlees,male,1936,Economic Sciences,1996,0.5,1990
+1046,James A. Robinson,male,1960,Economic Sciences,2024,0.3333333333333333,2020
+204,James B. Sumner,male,1887,Chemistry,1946,0.5,1940
+41,James Chadwick,male,1891,Physics,1935,,1930
+116,James Cronin,male,1931,Physics,1980,0.5,1980
+690,James E. Meade,male,1907,Economic Sciences,1977,0.5,1970
+884,James E. Rothman,male,1950,Physiology or Medicine,2013,0.3333333333333333,2010
+30,James Franck,male,1882,Physics,1925,0.5,1920
+732,James J. Heckman,male,1944,Economic Sciences,2000,0.5,2000
+700,James M. Buchanan Jr.,male,1919,Economic Sciences,1986,,1980
+958,James P. Allison,male,1948,Physiology or Medicine,2018,0.5,2010
+973,James Peebles,male,1935,Physics,2019,0.5,2010
+104,James Rainwater,male,1917,Physics,1975,0.3333333333333333,1970
+695,James Tobin,male,1918,Economic Sciences,1981,,1980
+373,James Watson,male,1928,Physiology or Medicine,1962,0.3333333333333333,1960
+678,Jan Tinbergen,male,1903,Economic Sciences,1969,0.5,1960
+496,Jane Addams,female,1860,Peace,1931,0.5,1930
+223,Jaroslav Heyrovsky,male,1890,Chemistry,1959,,1950
+661,Jaroslav Seifert,male,1901,Literature,1984,,1980
+32,Jean Baptiste Perrin,male,1870,Physics,1926,,1920
+420,Jean Dausset,male,1916,Physiology or Medicine,1980,0.3333333333333333,1980
+915,Jean Tirole,male,1953,Economic Sciences,2014,,2010
+832,Jean-Marie Gustave Le Clézio,male,1940,Literature,2008,,2000
+268,Jean-Marie Lehn,male,1939,Chemistry,1987,0.3333333333333333,1980
+637,Jean-Paul Sartre,male,1905,Literature,1964,,1960
+931,Jean-Pierre Sauvage,male,1944,Chemistry,2016,0.3333333333333333,2010
+938,Jeffrey C. Hall,male,1945,Physiology or Medicine,2017,0.3333333333333333,2010
+992,Jennifer A. Doudna,female,1964,Chemistry,2020,0.5,2020
+289,Jens C. Skou,male,1918,Chemistry,1997,0.5,1990
+138,Jerome I. Friedman,male,1930,Physics,1990,0.3333333333333333,1990
+263,Jerome Karle,male,1918,Chemistry,1985,0.5,1980
+762,Jimmy Carter,male,1924,Peace,2002,,2000
+945,Joachim Frank,male,1940,Chemistry,2017,0.3333333333333333,2010
+565,Jody Williams,female,1950,Peace,1997,0.5,1990
+1058,Joel Mokyr,male,1946,Economic Sciences,2025,0.5,2020
+270,Johann Deisenhofer,male,1943,Chemistry,1988,0.3333333333333333,1980
+15,Johannes Diderik van der Waals,male,1837,Physics,1910,,1910
+316,Johannes Fibiger,male,1867,Physiology or Medicine,1926,,1920
+24,Johannes Stark,male,1874,Physics,1919,,1910
+614,Johannes V. Jensen,male,1873,Literature,1944,,1940
+756,John B. Fenn,male,1917,Chemistry,2002,0.25,2000
+976,John B. Goodenough,male,1922,Chemistry,2019,0.3333333333333333,2010
+66,John Bardeen,male,1908,Physics,1956,0.3333333333333333,1950
+66,John Bardeen,male,1908,Physics,1972,0.3333333333333333,1970
+711,John C. Harsanyi,male,1920,Economic Sciences,1994,0.3333333333333333,1990
+227,John C. Kendrew,male,1917,Chemistry,1962,0.5,1960
+804,John C. Mather,male,1946,Physics,2006,0.5,2000
+266,John C. Polanyi,male,1929,Chemistry,1986,0.3333333333333333,1980
+1050,John Clarke,male,1942,Physics,2025,0.3333333333333333,2020
+1013,John Clauser,male,1942,Physics,2022,0.3333333333333333,2020
+56,John Cockcroft,male,1897,Physics,1951,0.5,1950
+247,John Cornforth,male,1917,Chemistry,1975,0.5,1970
+752,John E. Sulston,male,1942,Physiology or Medicine,2002,0.3333333333333333,2000
+288,John E. Walker,male,1941,Chemistry,1997,0.25,1990
+356,John F. Enders,male,1897,Physiology or Medicine,1954,0.3333333333333333,1950
+712,John F. Nash Jr.,male,1928,Economic Sciences,1994,0.3333333333333333,1990
+605,John Galsworthy,male,1867,Literature,1932,,1930
+205,John H. Northrop,male,1891,Chemistry,1946,0.25,1940
+109,John H. Van Vleck,male,1899,Physics,1977,0.3333333333333333,1970
+566,John Hume,male,1937,Peace,1998,0.5,1990
+1037,John J. Hopfield,male,1933,Physics,2024,0.5,2020
+1041,John Jumper,male,1985,Chemistry,2024,0.25,2020
+792,John L. Hall,male,1934,Physics,2005,0.25,2000
+1052,John M. Martinis,male,1958,Physics,2025,0.3333333333333333,2020
+314,John Macleod,male,1876,Physiology or Medicine,1923,0.5,1920
+903,John O'Keefe,male,1939,Physiology or Medicine,2014,0.5,2010
+291,John Pople,male,1925,Chemistry,1998,0.5,1990
+681,John R. Hicks,male,1904,Economic Sciences,1972,0.5,1970
+507,John R. Mott,male,1865,Peace,1946,0.5,1940
+427,John R. Vane,male,1927,Physiology or Medicine,1982,0.3333333333333333,1980
+634,John Steinbeck,male,1902,Literature,1962,,1960
+1032,Jon Fosse,male,1959,Literature,2023,,2020
+574,José Echegaray,male,1832,Literature,1904,0.5,1900
+563,José Ramos-Horta,male,1949,Peace,1996,0.5,1990
+675,José Saramago,male,1922,Literature,1998,,1990
+664,Joseph Brodsky,male,1940,Literature,1987,,1980
+442,Joseph E. Murray,male,1919,Physiology or Medicine,1990,0.5,1990
+746,Joseph E. Stiglitz,male,1943,Economic Sciences,2001,0.3333333333333333,2000
+337,Joseph Erlanger,male,1874,Physiology or Medicine,1944,0.5,1940
+144,Joseph H. Taylor Jr.,male,1941,Physics,1993,0.5,1990
+433,Joseph L. Goldstein,male,1940,Physiology or Medicine,1985,0.5,1980
+560,Joseph Rotblat,male,1908,Peace,1995,0.5,1990
+1008,Joshua D. Angrist,male,1960,Economic Sciences,2021,0.25,2020
+366,Joshua Lederberg,male,1925,Physiology or Medicine,1958,0.5,1950
+934,Juan Manuel Santos,male,1951,Peace,2016,,2010
+627,Juan Ramón Jiménez,male,1881,Literature,1956,,1950
+862,Jules A. Hoffmann,male,1941,Physiology or Medicine,2011,0.25,2010
+309,Jules Bordet,male,1870,Physiology or Medicine,1919,,1910
+85,Julian Schwinger,male,1918,Physics,1965,0.3333333333333333,1960
+396,Julius Axelrod,male,1912,Physiology or Medicine,1970,0.3333333333333333,1970
+317,Julius Wagner-Jauregg,male,1857,Physiology or Medicine,1927,,1920
+131,K. Alex Müller,male,1927,Physics,1987,0.5,1980
+743,K. Barry Sharpless,male,1941,Chemistry,2001,0.5,2000
+743,K. Barry Sharpless,male,1941,Chemistry,2022,0.3333333333333333,2020
+120,Kai M. Siegbahn,male,1918,Physics,1981,0.5,1980
+913,Kailash Satyarthi,male,1954,Peace,2014,0.5,2010
+1061,Karl Deisseroth,male,1971,Physiology or Medicine,2026,0.3333333333333333,2020
+586,Karl Gjellerup,male,1857,Literature,1917,0.5,1910
+321,Karl Landsteiner,male,1868,Physiology or Medicine,1930,,1930
+400,Karl von Frisch,male,1886,Physiology or Medicine,1973,0.3333333333333333,1970
+228,Karl Ziegler,male,1898,Chemistry,1963,0.5,1960
+278,Kary B. Mullis,male,1944,Chemistry,1993,0.5,1990
+1024,Katalin Karikó,female,1955,Physiology or Medicine,2023,0.5,2020
+947,Kazuo Ishiguro,male,1954,Literature,2017,,2010
+386,Keffer Hartline,male,1903,Physiology or Medicine,1967,0.3333333333333333,1960
+257,Kenichi Fukui,male,1918,Chemistry,1981,0.5,1980
+121,Kenneth G. Wilson,male,1936,Physics,1982,,1980
+682,Kenneth J. Arrow,male,1921,Economic Sciences,1972,0.5,1970
+1066,Kenso Soai,male,1950,Chemistry,2026,0.5,2020
+671,Kenzaburo Oe,male,1935,Literature,1994,,1990
+725,Kim Dae-jung,male,1924,Peace,2000,,2000
+943,Kip S. Thorne,male,1940,Physics,2017,0.25,2010
+473,Klas Pontus Arnoldson,male,1844,Peace,1908,0.5,1900
+1000,Klaus Hasselmann,male,1931,Physics,2021,0.25,2020
+126,Klaus von Klitzing,male,1943,Physics,1985,,1980
+589,Knut Hamsun,male,1859,Literature,1920,,1920
+749,Kofi Annan,male,1938,Peace,2001,0.5,2000
+757,Koichi Tanaka,male,1959,Chemistry,2002,0.25,2000
+378,Konrad Bloch,male,1912,Physiology or Medicine,1964,0.5,1960
+401,Konrad Lorenz,male,1903,Physiology or Medicine,1973,0.3333333333333333,1970
+850,Konstantin Novoselov,male,1974,Physics,2010,0.5,2010
+211,Kurt Alder,male,1902,Chemistry,1950,0.5,1950
+758,Kurt Wüthrich,male,1938,Chemistry,2002,0.5,2000
+236,Lars Onsager,male,1903,Chemistry,1968,,1960
+895,Lars Peter Hansen,male,1952,Economic Sciences,2013,0.3333333333333333,2010
+1056,László Krasznahorkai,male,1954,Literature,2025,,2020
+21,Lawrence Bragg,male,1890,Physics,1915,0.5,1910
+694,Lawrence R. Klein,male,1920,Economic Sciences,1980,,1980
+531,Le Duc Tho,male,1911,Peace,1973,0.5,1970
+523,League of Red Cross Societies,org,1919,Peace,1963,0.5,1960
+545,Lech Wałęsa,male,1943,Peace,1983,,1980
+735,Leland Hartwell,male,1939,Physiology or Medicine,2001,0.3333333333333333,2000
+97,Leo Esaki,male,1925,Physics,1973,0.25,1970
+484,Léon Bourgeois,male,1851,Peace,1920,,1920
+512,Léon Jouhaux,male,1879,Peace,1951,,1950
+132,Leon M. Lederman,male,1922,Physics,1988,0.3333333333333333,1980
+95,Leon N. Cooper,male,1930,Physics,1972,0.3333333333333333,1970
+820,Leonid Hurwicz,male,1917,Economic Sciences,2007,0.3333333333333333,2000
+686,Leonid Vitaliyevich Kantorovich,male,1912,Economic Sciences,1975,0.5,1970
+200,Leopold Ruzicka,male,1887,Chemistry,1939,0.5,1930
+516,Lester Bowles Pearson,male,1897,Peace,1957,,1950
+77,Lev Landau,male,1908,Physics,1962,,1960
+870,Leymah Gbowee,female,1972,Peace,2011,0.3333333333333333,2010
+775,Linda B. Buck,female,1947,Physiology or Medicine,2004,0.5,2000
+217,Linus Pauling,male,1901,Chemistry,1954,,1950
+217,Linus Pauling,male,1901,Peace,1962,,1960
+855,Liu Xiaobo,male,1955,Peace,2010,,2010
+883,Lloyd S. Shapley,male,1923,Economic Sciences,2012,0.5,2010
+510,Lord Boyd Orr,male,1880,Peace,1949,,1940
+8,Lord Rayleigh,male,1842,Physics,1904,,1900
+221,Lord Todd,male,1907,Chemistry,1957,,1950
+1030,Louis Brus,male,1943,Chemistry,2023,0.3333333333333333,2020
+36,Louis de Broglie,male,1892,Physics,1929,,1920
+459,Louis J. Ignarro,male,1941,Physiology or Medicine,1998,0.3333333333333333,1990
+92,Louis Néel,male,1904,Physics,1970,0.5,1970
+472,Louis Renault,male,1843,Peace,1907,0.5,1900
+993,Louise Glück,female,1943,Literature,2020,,2020
+825,Luc Montagnier,male,1932,Physiology or Medicine,2008,0.25,2000
+493,Ludwig Quidde,male,1858,Peace,1927,0.5,1920
+607,Luigi Pirandello,male,1867,Literature,1934,,1930
+89,Luis Alvarez,male,1911,Physics,1968,,1960
+239,Luis Leloir,male,1906,Chemistry,1970,,1970
+977,M. Stanley Whittingham,male,1941,Chemistry,2019,0.3333333333333333,2010
+536,Mairead Corrigan,female,1944,Peace,1976,0.5,1970
+827,Makoto Kobayashi,male,1944,Physics,2008,0.25,2000
+914,Malala Yousafzai,female,1997,Peace,2014,0.5,2010
+233,Manfred Eigen,male,1927,Chemistry,1967,0.5,1960
+29,Manne Siegbahn,male,1886,Physics,1924,,1920
+1057,Maria Corina Machado,female,1967,Peace,2025,,2020
+79,Maria Goeppert Mayer,female,1906,Physics,1963,0.25,1960
+1005,Maria Ressa,female,1963,Peace,2021,0.5,2020
+6,Marie Curie,female,1867,Physics,1903,0.25,1900
+6,Marie Curie,female,1867,Chemistry,1911,,1910
+282,Mario J. Molina,male,1943,Chemistry,1995,0.3333333333333333,1990
+811,Mario R. Capecchi,male,1937,Physiology or Medicine,2007,0.3333333333333333,2000
+854,Mario Vargas Llosa,male,1936,Literature,2010,,2010
+390,Marshall W. Nirenberg,male,1927,Physiology or Medicine,1968,0.3333333333333333,1960
+830,Martin Chalfie,male,1947,Chemistry,2008,0.3333333333333333,2000
+889,Martin Karplus,male,1930,Chemistry,2013,0.3333333333333333,2010
+147,Martin L. Perl,male,1927,Physics,1995,0.5,1990
+524,Martin Luther King Jr.,male,1929,Peace,1964,,1960
+451,Martin Rodbell,male,1925,Physiology or Medicine,1994,0.5,1990
+100,Martin Ryle,male,1918,Physics,1974,0.5,1970
+159,Martinus J.G. Veltman,male,1931,Physics,1999,0.5,1990
+833,Martti Ahtisaari,male,1937,Peace,2008,,2000
+1047,Mary E. Brunkow,female,1961,Physiology or Medicine,2025,0.3333333333333333,2020
+754,Masatoshi Koshiba,male,1926,Physics,2002,0.25,2000
+702,Maurice Allais,male,1911,Economic Sciences,1988,,1980
+581,Maurice Maeterlinck,male,1862,Literature,1911,,1910
+374,Maurice Wilkins,male,1916,Physiology or Medicine,1962,0.3333333333333333,1960
+61,Max Born,male,1882,Physics,1954,0.5,1950
+391,Max Delbrück,male,1906,Physiology or Medicine,1969,0.3333333333333333,1960
+226,Max F. Perutz,male,1914,Chemistry,1962,0.5,1960
+23,Max Planck,male,1858,Physics,1918,,1910
+352,Max Theiler,male,1899,Physiology or Medicine,1951,,1950
+19,Max von Laue,male,1879,Physics,1914,,1910
+904,May-Britt Moser,female,1963,Physiology or Medicine,2014,0.25,2010
+225,Melvin Calvin,male,1911,Chemistry,1961,,1960
+133,Melvin Schwartz,male,1932,Physics,1988,0.3333333333333333,1980
+1019,Memorial,org,1987,Peace,2022,0.3333333333333333,2020
+539,Menachem Begin,male,1913,Peace,1978,0.5,1970
+705,Merton H. Miller,male,1923,Economic Sciences,1990,0.3333333333333333,1990
+986,Michael Houghton,male,1949,Physiology or Medicine,2020,0.3333333333333333,2020
+984,Michael Kremer,male,1964,Economic Sciences,2019,0.3333333333333333,2010
+890,Michael Levitt,male,1947,Chemistry,2013,0.3333333333333333,2010
+939,Michael Rosbash,male,1944,Physiology or Medicine,2017,0.3333333333333333,2010
+432,Michael S. Brown,male,1941,Physiology or Medicine,1985,0.5,1980
+279,Michael Smith,male,1932,Chemistry,1993,0.5,1990
+940,Michael W. Young,male,1949,Physiology or Medicine,2017,0.3333333333333333,2010
+1070,Michael Woodford,male,1955,Economic Sciences,2026,0.5,2020
+1051,Michel H. Devoret,male,1953,Physics,2025,0.3333333333333333,2020
+974,Michel Mayor,male,1942,Physics,2019,0.25,2010
+641,Miguel Angel Asturias,male,1899,Literature,1967,,1960
+552,Mikhail Gorbachev,male,1931,Peace,1990,,1990
+638,Mikhail Sholokhov,male,1905,Literature,1965,,1960
+688,Milton Friedman,male,1912,Economic Sciences,1976,,1970
+880,Mo Yan,male,1956,Literature,2012,,2010
+798,Mohamed ElBaradei,male,1942,Peace,2005,0.5,2000
+1016,Morten Meldal,male,1954,Chemistry,2022,0.3333333333333333,2020
+540,Mother Teresa,female,1910,Peace,1979,,1970
+1029,Moungi Bawendi,male,1961,Chemistry,2023,0.3333333333333333,2020
+809,Muhammad Yunus,male,1940,Peace,2006,0.5,2000
+90,Murray Gell-Mann,male,1929,Physics,1969,,1960
+718,Myron Scholes,male,1941,Economic Sciences,1997,0.5,1990
+967,Nadia Murad,female,1993,Peace,2018,0.5,2010
+668,Nadine Gordimer,female,1923,Literature,1991,,1990
+665,Naguib Mahfouz,male,1911,Literature,1988,,1980
+503,Nansen International Office for Refugees,org,1921,Peace,1938,,1930
+1033,Narges Mohammadi,female,1972,Peace,2023,,2020
+495,Nathan Söderblom,male,1866,Peace,1930,,1930
+925,National Dialogue Quartet,org,,Peace,2015,,2010
+1068,Navi Pillay,female,1941,Peace,2026,,2020
+640,Nelly Sachs,female,1891,Literature,1966,0.5,1960
+555,Nelson Mandela,male,1918,Peace,1993,0.5,1990
+497,Nicholas Murray Butler,male,1862,Peace,1931,0.5,1930
+118,Nicolaas Bloembergen,male,1920,Physics,1981,0.25,1980
+82,Nicolay G. Basov,male,1922,Physics,1964,0.25,1960
+27,Niels Bohr,male,1885,Physics,1922,,1920
+429,Niels K. Jerne,male,1911,Physiology or Medicine,1984,0.3333333333333333,1980
+295,Niels Ryberg Finsen,male,1860,Physiology or Medicine,1903,,1900
+1043,Nihon Hidankyo,org,1956,Peace,2024,,2020
+402,Nikolaas Tinbergen,male,1907,Physiology or Medicine,1973,0.3333333333333333,1970
+220,Nikolay Semenov,male,1896,Chemistry,1956,0.5,1950
+528,Norman Borlaug,male,1914,Peace,1970,,1970
+135,Norman F. Ramsey,male,1915,Physics,1989,0.5,1980
+196,Norman Haworth,male,1883,Chemistry,1937,0.5,1930
+667,Octavio Paz,male,1914,Literature,1990,,1990
+238,Odd Hassel,male,1897,Chemistry,1969,0.5,1960
+655,Odysseus Elytis,male,1911,Literature,1979,,1970
+515,Office of the United Nations High Commissioner for Refugees,org,1950,Peace,1954,,1950
+515,Office of the United Nations High Commissioner for Refugees,org,1950,Peace,1981,,1980
+979,Olga Tokarczuk,female,1962,Literature,2018,,2010
+847,Oliver E. Williamson,male,1932,Economic Sciences,2009,0.5,2000
+935,Oliver Hart,male,1948,Economic Sciences,2016,0.5,2010
+813,Oliver Smithies,male,1925,Physiology or Medicine,2007,0.3333333333333333,2000
+1055,Omar M. Yaghi,male,1965,Chemistry,2025,0.3333333333333333,2020
+893,Organisation for the Prohibition of Chemical Weapons,org,1997,Peace,2013,,2010
+808,Orhan Pamuk,male,1952,Literature,2006,,2000
+829,Osamu Shimomura,male,1928,Chemistry,2008,0.3333333333333333,2000
+549,Oscar Arias Sánchez,male,1940,Peace,1987,,1980
+210,Otto Diels,male,1876,Chemistry,1950,0.5,1950
+202,Otto Hahn,male,1879,Chemistry,1944,,1940
+331,Otto Loewi,male,1873,Physiology or Medicine,1936,0.5,1930
+312,Otto Meyerhof,male,1884,Physiology or Medicine,1922,0.5,1920
+48,Otto Stern,male,1888,Physics,1943,,1940
+169,Otto Wallach,male,1847,Chemistry,1910,,1910
+322,Otto Warburg,male,1883,Physiology or Medicine,1931,,1930
+73,Owen Chamberlain,male,1920,Physics,1959,0.5,1950
+35,Owen Willans Richardson,male,1879,Physics,1928,,1920
+645,Pablo Neruda,male,1904,Literature,1971,,1970
+622,Pär Lagerkvist,male,1891,Literature,1951,,1950
+53,Patrick M.S. Blackett,male,1897,Physics,1948,,1940
+912,Patrick Modiano,male,1945,Literature,2014,,2010
+648,Patrick White,male,1912,Literature,1973,,1970
+679,Paul A. Samuelson,male,1915,Economic Sciences,1970,,1970
+40,Paul A.M. Dirac,male,1902,Physics,1933,0.5,1930
+254,Paul Berg,male,1926,Chemistry,1980,0.5,1980
+764,Paul C. Lauterbur,male,1929,Physiology or Medicine,2003,0.5,2000
+287,Paul D. Boyer,male,1918,Chemistry,1997,0.25,1990
+302,Paul Ehrlich,male,1854,Physiology or Medicine,1908,0.5,1900
+723,Paul Greengard,male,1925,Physiology or Medicine,2000,0.3333333333333333,2000
+476,Paul Henri d'Estournelles de Constant,male,1852,Peace,1909,0.5,1900
+580,Paul Heyse,male,1830,Literature,1910,,1910
+281,Paul J. Crutzen,male,1933,Chemistry,1995,0.3333333333333333,1990
+246,Paul J. Flory,male,1910,Chemistry,1974,,1970
+197,Paul Karrer,male,1889,Chemistry,1937,0.5,1930
+834,Paul Krugman,male,1953,Economic Sciences,2008,,2000
+969,Paul M. Romer,male,1955,Economic Sciences,2018,0.5,2010
+922,Paul Modrich,male,1946,Chemistry,2015,0.3333333333333333,2010
+346,Paul Müller,male,1899,Physiology or Medicine,1948,,1940
+995,Paul R. Milgrom,male,1948,Economic Sciences,2020,0.5,2020
+173,Paul Sabatier,male,1854,Chemistry,1912,0.5,1910
+70,Pavel A. Cherenkov,male,1904,Physics,1958,0.3333333333333333,1950
+610,Pearl Buck,female,1892,Literature,1938,,1930
+51,Percy W. Bridgman,male,1882,Physics,1946,,1940
+477,Permanent International Peace Bureau,org,1891,Peace,1910,,1910
+856,Peter A. Diamond,male,1940,Economic Sciences,2010,0.3333333333333333,2010
+769,Peter Agre,male,1949,Chemistry,2003,0.5,2000
+455,Peter C. Doherty,male,1940,Physiology or Medicine,1996,0.5,1990
+195,Peter Debye,male,1884,Chemistry,1936,,1930
+815,Peter Grünberg,male,1939,Physics,2007,0.5,2000
+980,Peter Handke,male,1942,Literature,2019,,2010
+1062,Peter Hegemann,male,1954,Physiology or Medicine,2026,0.3333333333333333,2020
+888,Peter Higgs,male,1929,Physics,2013,0.5,2010
+1060,Peter Howitt,male,1946,Economic Sciences,2025,0.25,2020
+370,Peter Medawar,male,1915,Physiology or Medicine,1960,0.5,1960
+251,Peter Mitchell,male,1920,Chemistry,1978,,1970
+383,Peyton Rous,male,1879,Physiology or Medicine,1966,0.5,1960
+1023,Philip Dybvig,male,1955,Economic Sciences,2022,0.3333333333333333,2020
+518,Philip Noel-Baker,male,1889,Peace,1959,,1950
+351,Philip S. Hench,male,1896,Physiology or Medicine,1950,0.3333333333333333,1950
+107,Philip W. Anderson,male,1923,Physics,1977,0.3333333333333333,1970
+9,Philipp Lenard,male,1862,Physics,1905,,1900
+1059,Philippe Aghion,male,1956,Economic Sciences,2025,0.25,2020
+449,Phillip A. Sharp,male,1944,Physiology or Medicine,1993,0.5,1990
+1026,Pierre Agostini,male,1941,Physics,2023,0.3333333333333333,2020
+5,Pierre Curie,male,1859,Physics,1903,0.25,1900
+141,Pierre-Gilles de Gennes,male,1932,Physics,1991,,1990
+3,Pieter Zeeman,male,1865,Physics,1902,0.5,1900
+64,Polykarp Kusch,male,1911,Physics,1955,0.5,1950
+561,Pugwash Conferences on Science and World Affairs,org,1957,Peace,1995,0.5,1990
+110,Pyotr Kapitsa,male,1894,Physics,1978,0.5,1970
+583,Rabindranath Tagore,male,1861,Literature,1913,,1910
+677,Ragnar Frisch,male,1895,Economic Sciences,1969,0.5,1960
+385,Ragnar Granit,male,1900,Physiology or Medicine,1967,0.3333333333333333,1960
+941,Rainer Weiss,male,1932,Physics,2017,0.5,2010
+511,Ralph Bunche,male,1904,Peace,1950,,1950
+863,Ralph M. Steinman,male,1943,Physiology or Medicine,2011,0.5,2010
+466,Randal Cremer,male,1828,Peace,1903,,1900
+885,Randy W. Schekman,male,1948,Physiology or Medicine,2013,0.3333333333333333,2010
+753,Raymond Davis Jr.,male,1914,Physics,2002,0.25,2000
+989,Reinhard Genzel,male,1952,Physics,2020,0.25,2020
+713,Reinhard Selten,male,1930,Economic Sciences,1994,0.3333333333333333,1990
+407,Renato Dulbecco,male,1914,Physiology or Medicine,1975,0.3333333333333333,1970
+526,René Cassin,male,1887,Peace,1968,,1960
+755,Riccardo Giacconi,male,1931,Physics,2002,0.5,2000
+774,Richard Axel,male,1946,Physiology or Medicine,2004,0.5,2000
+286,Richard E. Smalley,male,1943,Chemistry,1996,0.3333333333333333,1990
+140,Richard E. Taylor,male,1929,Physics,1990,0.3333333333333333,1990
+851,Richard F. Heck,male,1931,Chemistry,2010,0.3333333333333333,2010
+949,Richard H. Thaler,male,1945,Economic Sciences,2017,,2010
+946,Richard Henderson,male,1945,Chemistry,2017,0.3333333333333333,2010
+448,Richard J. Roberts,male,1943,Physiology or Medicine,1993,0.5,1990
+198,Richard Kuhn,male,1900,Chemistry,1938,,1930
+215,Richard L.M. Synge,male,1914,Chemistry,1952,0.5,1950
+86,Richard P. Feynman,male,1918,Physics,1965,0.3333333333333333,1960
+276,Richard R. Ernst,male,1933,Chemistry,1991,,1990
+796,Richard R. Schrock,male,1945,Chemistry,2005,0.3333333333333333,2000
+1054,Richard Robson,male,1937,Chemistry,2025,0.3333333333333333,2020
+698,Richard Stone,male,1913,Economic Sciences,1984,,1980
+176,Richard Willstätter,male,1872,Chemistry,1915,,1910
+182,Richard Zsigmondy,male,1865,Chemistry,1925,,1920
+554,Rigoberta Menchú Tum,female,1959,Peace,1992,,1990
+435,Rita Levi-Montalcini,female,1909,Physiology or Medicine,1986,0.5,1980
+258,Roald Hoffmann,male,1937,Chemistry,1981,0.5,1980
+28,Robert A. Millikan,male,1868,Physics,1923,,1920
+155,Robert B. Laughlin,male,1950,Physics,1998,0.3333333333333333,1990
+996,Robert B. Wilson,male,1937,Economic Sciences,2020,0.5,2020
+231,Robert B. Woodward,male,1917,Chemistry,1965,,1960
+308,Robert Bárány,male,1876,Physiology or Medicine,1914,,1910
+717,Robert C. Merton,male,1944,Economic Sciences,1997,0.5,1990
+151,Robert C. Richardson,male,1937,Physics,1996,0.3333333333333333,1990
+502,Robert Cecil Viscount Cecil of Chelwood,male,1864,Peace,1937,,1930
+1069,Robert E. Hall,male,1943,Economic Sciences,2026,0.5,2020
+714,Robert E. Lucas Jr.,male,1937,Economic Sciences,1995,,1990
+284,Robert F. Curl Jr.,male,1933,Chemistry,1996,0.3333333333333333,1990
+771,Robert F. Engle III,male,1942,Economic Sciences,2003,0.5,2000
+458,Robert F. Furchgott,male,1916,Physiology or Medicine,1998,0.3333333333333333,1990
+848,Robert G. Edwards,male,1925,Physiology or Medicine,2010,,2010
+795,Robert H. Grubbs,male,1942,Chemistry,2005,0.3333333333333333,2000
+75,Robert Hofstadter,male,1915,Physics,1961,0.5,1960
+271,Robert Huber,male,1937,Chemistry,1988,0.3333333333333333,1980
+799,Robert J. Aumann,male,1930,Economic Sciences,2005,0.5,2000
+878,Robert J. Lefkowitz,male,1943,Chemistry,2012,0.5,2010
+896,Robert J. Shiller,male,1946,Economic Sciences,2013,0.3333333333333333,2010
+297,Robert Koch,male,1843,Physiology or Medicine,1905,,1900
+701,Robert M. Solow,male,1924,Economic Sciences,1987,,1980
+720,Robert Mundell,male,1932,Economic Sciences,1999,,1990
+232,Robert S. Mulliken,male,1896,Chemistry,1966,,1960
+96,Robert Schrieffer,male,1931,Physics,1972,0.3333333333333333,1970
+709,Robert W. Fogel,male,1927,Economic Sciences,1993,0.5,1990
+388,Robert W. Holley,male,1922,Physiology or Medicine,1968,0.3333333333333333,1960
+112,Robert Woodrow Wilson,male,1936,Physics,1978,0.25,1970
+770,Roderick MacKinnon,male,1956,Chemistry,2003,0.5,2000
+399,Rodney R. Porter,male,1917,Physiology or Medicine,1972,0.5,1970
+822,Roger B. Myerson,male,1951,Economic Sciences,2007,0.3333333333333333,2000
+806,Roger D. Kornberg,male,1947,Chemistry,2006,,2000
+411,Roger Guillemin,male,1924,Physiology or Medicine,1977,0.25,1970
+609,Roger Martin du Gard,male,1881,Literature,1937,,1930
+988,Roger Penrose,male,1931,Physics,2020,0.5,2020
+422,Roger W. Sperry,male,1913,Physiology or Medicine,1981,0.5,1980
+831,Roger Y. Tsien,male,1952,Chemistry,2008,0.3333333333333333,2000
+456,Rolf M. Zinkernagel,male,1944,Physiology or Medicine,1996,0.5,1990
+584,Romain Rolland,male,1866,Literature,1915,,1910
+234,Ronald G.W. Norrish,male,1897,Chemistry,1967,0.25,1960
+707,Ronald H. Coase,male,1910,Economic Sciences,1991,,1990
+294,Ronald Ross,male,1857,Physiology or Medicine,1902,,1900
+413,Rosalyn Yalow,female,1921,Physiology or Medicine,1977,0.5,1970
+791,Roy J. Glauber,male,1925,Physics,2005,0.5,2000
+578,Rudolf Eucken,male,1846,Literature,1908,,1900
+76,Rudolf Mössbauer,male,1929,Physics,1961,0.5,1960
+277,Rudolph A. Marcus,male,1923,Chemistry,1992,,1990
+577,Rudyard Kipling,male,1865,Literature,1907,,1900
+143,Russell A. Hulse,male,1950,Physics,1993,0.5,1990
+742,Ryoji Noyori,male,1938,Chemistry,2001,0.25,2000
+631,Saint-John Perse,male,1887,Literature,1960,,1960
+393,Salvador E. Luria,male,1912,Physiology or Medicine,1969,0.3333333333333333,1960
+630,Salvatore Quasimodo,male,1901,Literature,1959,,1950
+643,Samuel Beckett,male,1906,Literature,1969,,1960
+106,Samuel C.C. Ting,male,1936,Physics,1976,0.5,1970
+299,Santiago Ramón y Cajal,male,1852,Physiology or Medicine,1906,0.5,1900
+917,Satoshi Ōmura,male,1935,Physiology or Medicine,2015,0.25,2010
+652,Saul Bellow,male,1915,Literature,1976,,1970
+864,Saul Perlmutter,male,1959,Physics,2011,0.5,2010
+672,Seamus Heaney,male,1939,Literature,1995,,1990
+532,Seán MacBride,male,1904,Peace,1974,0.5,1970
+579,Selma Lagerlöf,female,1858,Literature,1909,,1900
+353,Selman A. Waksman,male,1888,Physiology or Medicine,1952,,1950
+876,Serge Haroche,male,1944,Physics,2012,0.5,2010
+367,Severo Ochoa,male,1905,Physiology or Medicine,1959,0.5,1950
+113,Sheldon Glashow,male,1932,Physics,1979,0.3333333333333333,1970
+558,Shimon Peres,male,1923,Peace,1994,0.3333333333333333,1990
+1049,Shimon Sakaguchi,male,1951,Physiology or Medicine,2025,0.3333333333333333,2020
+875,Shinya Yamanaka,male,1962,Physiology or Medicine,2012,0.5,2010
+773,Shirin Ebadi,female,1947,Peace,2003,,2000
+639,Shmuel Agnon,male,1888,Literature,1966,0.5,1960
+908,Shuji Nakamura,male,1954,Physics,2014,0.3333333333333333,2010
+273,Sidney Altman,male,1939,Chemistry,1989,0.5,1980
+601,Sigrid Undset,female,1882,Literature,1928,,1920
+1045,Simon Johnson,male,1963,Economic Sciences,2024,0.3333333333333333,2020
+680,Simon Kuznets,male,1901,Economic Sciences,1971,,1970
+125,Simon van der Meer,male,1925,Physics,1984,0.5,1980
+84,Sin-Itiro Tomonaga,male,1906,Physics,1965,0.3333333333333333,1960
+603,Sinclair Lewis,male,1885,Literature,1930,,1930
+339,Sir Alexander Fleming,male,1881,Physiology or Medicine,1945,0.3333333333333333,1940
+693,Sir Arthur Lewis,male,1915,Economic Sciences,1979,0.5,1970
+488,Sir Austen Chamberlain,male,1863,Peace,1925,0.5,1920
+394,Sir Bernard Katz,male,1911,Physiology or Medicine,1970,0.3333333333333333,1970
+37,Sir Chandrasekhara Venkata Raman,male,1888,Physics,1930,,1930
+323,Sir Charles Sherrington,male,1857,Physiology or Medicine,1932,0.5,1930
+219,Sir Cyril Hinshelwood,male,1897,Chemistry,1956,0.5,1950
+369,Sir Frank Macfarlane Burnet,male,1899,Physiology or Medicine,1960,0.5,1960
+320,Sir Frederick Hopkins,male,1861,Physiology or Medicine,1929,0.5,1920
+965,Sir Gregory P. Winter,male,1951,Chemistry,2018,0.25,2010
+285,Sir Harold Kroto,male,1939,Chemistry,1996,0.3333333333333333,1990
+330,Sir Henry Dale,male,1875,Physiology or Medicine,1936,0.5,1930
+341,Sir Howard Florey,male,1898,Physiology or Medicine,1945,0.3333333333333333,1940
+932,Sir J. Fraser Stoddart,male,1942,Chemistry,2016,0.3333333333333333,2010
+437,Sir James W. Black,male,1924,Physiology or Medicine,1988,0.3333333333333333,1980
+874,Sir John B. Gurdon,male,1933,Physiology or Medicine,2012,0.5,2010
+375,Sir John Eccles,male,1903,Physiology or Medicine,1963,0.3333333333333333,1960
+812,Sir Martin J. Evans,male,1941,Physiology or Medicine,2007,0.3333333333333333,2000
+108,Sir Nevill F. Mott,male,1905,Physics,1977,0.3333333333333333,1970
+498,Sir Norman Angell,male,1872,Peace,1933,,1930
+737,Sir Paul Nurse,male,1949,Physiology or Medicine,2001,0.3333333333333333,2000
+971,Sir Peter J. Ratcliffe,male,1954,Physiology or Medicine,2019,0.3333333333333333,2010
+765,Sir Peter Mansfield,male,1933,Physiology or Medicine,2003,0.5,2000
+207,Sir Robert Robinson,male,1886,Chemistry,1947,,1940
+163,Sir William Ramsay,male,1852,Chemistry,1904,,1900
+242,Stanford Moore,male,1913,Chemistry,1972,0.25,1970
+457,Stanley B. Prusiner,male,1942,Physiology or Medicine,1997,,1990
+434,Stanley Cohen,male,1922,Physiology or Medicine,1986,0.5,1980
+910,Stefan W. Hell,male,1962,Chemistry,2014,0.3333333333333333,2010
+152,Steven Chu,male,1948,Physics,1997,0.3333333333333333,1990
+115,Steven Weinberg,male,1933,Physics,1979,0.3333333333333333,1970
+122,Subrahmanyan Chandrasekhar,male,1910,Physics,1983,0.5,1980
+569,Sully Prudhomme,male,1839,Literature,1901,,1900
+425,Sune K. Bergström,male,1916,Physiology or Medicine,1982,0.3333333333333333,1980
+1053,Susumu Kitagawa,male,1951,Chemistry,2025,0.3333333333333333,2020
+436,Susumu Tonegawa,male,1939,Physiology or Medicine,1987,,1980
+162,Svante Arrhenius,male,1859,Chemistry,1903,,1900
+1011,Svante Pääbo,male,1955,Physiology or Medicine,2022,,2020
+924,Svetlana Alexievich,female,1948,Literature,2015,,2010
+750,Sydney Brenner,male,1927,Physiology or Medicine,2002,0.3333333333333333,2000
+999,Syukuro Manabe,male,1931,Physics,2021,0.25,2020
+619,T.S. Eliot,male,1888,Literature,1948,,1940
+350,Tadeus Reichstein,male,1897,Physiology or Medicine,1950,0.3333333333333333,1950
+919,Takaaki Kajita,male,1959,Physics,2015,0.5,2010
+959,Tasuku Honjo,male,1942,Physiology or Medicine,2018,0.5,2010
+871,Tawakkol Karman,female,1979,Peace,2011,0.3333333333333333,2010
+551,The 14th Dalai Lama,male,1935,Peace,1989,,1980
+183,The Svedberg,male,1884,Chemistry,1926,,1920
+303,Theodor Kocher,male,1841,Physiology or Medicine,1909,,1900
+571,Theodor Mommsen,male,1817,Literature,1902,,1900
+793,Theodor W. Hänsch,male,1941,Physics,2005,0.25,2000
+470,Theodore Roosevelt,male,1858,Peace,1906,,1900
+175,Theodore W. Richards,male,1868,Chemistry,1914,,1910
+692,Theodore W. Schultz,male,1902,Economic Sciences,1979,0.5,1970
+842,Thomas A. Steitz,male,1940,Chemistry,2009,0.3333333333333333,2000
+800,Thomas C. Schelling,male,1921,Economic Sciences,2005,0.5,2000
+886,Thomas C. Südhof,male,1955,Physiology or Medicine,2013,0.3333333333333333,2010
+325,Thomas H. Morgan,male,1866,Physiology or Medicine,1933,,1930
+357,Thomas H. Weller,male,1915,Physiology or Medicine,1954,0.3333333333333333,1950
+872,Thomas J. Sargent,male,1943,Economic Sciences,2011,0.5,2010
+602,Thomas Mann,male,1875,Literature,1929,,1920
+274,Thomas R. Cech,male,1947,Chemistry,1989,0.5,1980
+736,Tim Hunt,male,1943,Physiology or Medicine,2001,0.3333333333333333,2000
+687,Tjalling C. Koopmans,male,1910,Economic Sciences,1975,0.5,1970
+478,Tobias Asser,male,1838,Peace,1911,0.5,1910
+921,Tomas Lindahl,male,1938,Chemistry,2015,0.3333333333333333,2010
+868,Tomas Tranströmer,male,1931,Literature,2011,,2010
+670,Toni Morrison,female,1931,Literature,1993,,1990
+424,Torsten N. Wiesel,male,1924,Physiology or Medicine,1981,0.25,1980
+828,Toshihide Maskawa,male,1940,Physics,2008,0.25,2000
+703,Trygve Haavelmo,male,1911,Economic Sciences,1989,,1980
+69,Tsung-Dao Lee,male,1926,Physics,1957,0.5,1950
+918,Tu Youyou,female,1930,Physiology or Medicine,2015,0.5,2010
+395,Ulf von Euler,male,1905,Physiology or Medicine,1970,0.3333333333333333,1970
+748,United Nations,org,1945,Peace,2001,0.5,2000
+525,United Nations Children's Fund,org,1946,Peace,1965,,1960
+550,United Nations Peacekeeping Forces,org,1948,Peace,1988,,1980
+747,V. S. Naipaul,male,1932,Literature,2001,,2000
+117,Val Fitch,male,1923,Physics,1980,0.5,1980
+841,Venkatraman Ramakrishnan,male,1952,Chemistry,2009,0.3333333333333333,2000
+585,Verner von Heidenstam,male,1859,Literature,1916,,1910
+760,Vernon L. Smith,male,1927,Economic Sciences,2002,0.5,2000
+653,Vicente Aleixandre,male,1898,Literature,1977,,1970
+1035,Victor Ambros,male,1953,Physiology or Medicine,2024,0.5,2020
+42,Victor F. Hess,male,1883,Physics,1936,0.5,1930
+172,Victor Grignard,male,1871,Chemistry,1912,0.5,1910
+218,Vincent du Vigneaud,male,1901,Chemistry,1955,,1950
+767,Vitaly L. Ginzburg,male,1916,Physics,2003,0.3333333333333333,2000
+248,Vladimir Prelog,male,1906,Chemistry,1975,0.5,1970
+255,Walter Gilbert,male,1932,Chemistry,1980,0.25,1980
+67,Walter H. Brattain,male,1902,Physics,1956,0.3333333333333333,1950
+347,Walter Hess,male,1881,Physiology or Medicine,1949,0.5,1940
+290,Walter Kohn,male,1923,Chemistry,1998,0.5,1990
+62,Walther Bothe,male,1891,Physics,1954,0.5,1950
+178,Walther Nernst,male,1864,Chemistry,1920,,1920
+783,Wangari Maathai,female,1940,Peace,2004,,2000
+683,Wassily Leontief,male,1906,Economic Sciences,1973,,1970
+206,Wendell M. Stanley,male,1904,Chemistry,1946,0.25,1940
+414,Werner Arber,male,1929,Physiology or Medicine,1978,0.3333333333333333,1970
+361,Werner Forssmann,male,1904,Physiology or Medicine,1956,0.3333333333333333,1950
+38,Werner Heisenberg,male,1901,Physics,1932,,1930
+1,Wilhelm Conrad Röntgen,male,1845,Physics,1901,,1900
+168,Wilhelm Ostwald,male,1853,Chemistry,1909,,1900
+16,Wilhelm Wien,male,1864,Physics,1911,,1910
+224,Willard F. Libby,male,1908,Chemistry,1960,,1960
+839,Willard S. Boyle,male,1924,Physics,2009,0.25,2000
+315,Willem Einthoven,male,1860,Physiology or Medicine,1924,,1920
+123,William A. Fowler,male,1911,Physics,1983,0.5,1980
+65,William B. Shockley,male,1910,Physics,1956,0.3333333333333333,1950
+20,William Bragg,male,1862,Physics,1915,0.5,1910
+593,William Butler Yeats,male,1865,Literature,1923,,1920
+916,William C. Campbell,male,1930,Physiology or Medicine,2015,0.25,2010
+968,William D. Nordhaus,male,1941,Economic Sciences,2018,0.5,2010
+154,William D. Phillips,male,1948,Physics,1997,0.3333333333333333,1990
+911,William E. Moerner,male,1953,Chemistry,2014,0.3333333333333333,2010
+209,William F. Giauque,male,1895,Chemistry,1949,,1940
+706,William F. Sharpe,male,1934,Economic Sciences,1990,0.3333333333333333,1990
+620,William Faulkner,male,1897,Literature,1949,,1940
+970,William G. Kaelin Jr,male,1957,Physiology or Medicine,2019,0.3333333333333333,2010
+660,William Golding,male,1911,Literature,1983,,1980
+243,William H. Stein,male,1911,Chemistry,1972,0.25,1970
+741,William Knowles,male,1917,Chemistry,2001,0.25,2000
+249,William Lipscomb,male,1919,Chemistry,1976,,1970
+328,William P. Murphy,male,1892,Physiology or Medicine,1934,0.3333333333333333,1930
+716,William Vickrey,male,1914,Economic Sciences,1996,0.5,1990
+63,Willis E. Lamb,male,1913,Physics,1955,0.5,1950
+529,Willy Brandt,male,1913,Peace,1971,,1970
+624,Winston Churchill,male,1874,Literature,1953,,1950
+673,Wisława Szymborska,female,1923,Literature,1996,,1990
+594,Władysław Reymont,male,1867,Literature,1924,,1920
+663,Wole Soyinka,male,1934,Literature,1986,,1980
+739,Wolfgang Ketterle,male,1957,Physics,2001,0.3333333333333333,2000
+137,Wolfgang Paul,male,1913,Physics,1989,0.25,1980
+50,Wolfgang Pauli,male,1900,Physics,1945,,1940
+483,Woodrow Wilson,male,1856,Peace,1919,,1910
+994,World Food Programme,org,1961,Peace,2020,,2020
+557,Yasser Arafat,male,1929,Peace,1994,0.3333333333333333,1990
+642,Yasunari Kawabata,male,1899,Literature,1968,,1960
+559,Yitzhak Rabin,male,1922,Peace,1994,0.3333333333333333,1990
+826,Yoichiro Nambu,male,1921,Physics,2008,0.5,2000
+927,Yoshinori Ohsumi,male,1945,Physiology or Medicine,2016,,2010
+265,Yuan T. Lee,male,1936,Chemistry,1986,0.3333333333333333,1980
+794,Yves Chauvin,male,1930,Chemistry,2005,0.3333333333333333,2000
+726,Zhores Alferov,male,1930,Physics,2000,0.25,2000
