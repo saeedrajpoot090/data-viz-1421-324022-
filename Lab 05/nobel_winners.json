@@ -1,0 +1,5182 @@
+[
+  {
+    "year": 1901,
+    "category": "Physics",
+    "name": "Wilhelm Röntgen"
+  },
+  {
+    "year": 1901,
+    "category": "Chemistry",
+    "name": "Jacobus Henricus van 't Hoff"
+  },
+  {
+    "year": 1901,
+    "category": "Physiology or Medicine",
+    "name": "Emil von Behring"
+  },
+  {
+    "year": 1901,
+    "category": "Literature",
+    "name": "Sully Prudhomme"
+  },
+  {
+    "year": 1901,
+    "category": "Peace",
+    "name": "Henry Dunant"
+  },
+  {
+    "year": 1901,
+    "category": "Peace",
+    "name": "Frédéric Passy"
+  },
+  {
+    "year": 1902,
+    "category": "Physics",
+    "name": "Hendrik Lorentz"
+  },
+  {
+    "year": 1902,
+    "category": "Physics",
+    "name": "Pieter Zeeman"
+  },
+  {
+    "year": 1902,
+    "category": "Chemistry",
+    "name": "Emil Fischer"
+  },
+  {
+    "year": 1902,
+    "category": "Physiology or Medicine",
+    "name": "Ronald Ross"
+  },
+  {
+    "year": 1902,
+    "category": "Literature",
+    "name": "Theodor Mommsen"
+  },
+  {
+    "year": 1902,
+    "category": "Peace",
+    "name": "Élie Ducommun"
+  },
+  {
+    "year": 1902,
+    "category": "Peace",
+    "name": "Charles Albert Gobat"
+  },
+  {
+    "year": 1903,
+    "category": "Physics",
+    "name": "Henri Becquerel"
+  },
+  {
+    "year": 1903,
+    "category": "Physics",
+    "name": "Pierre Curie"
+  },
+  {
+    "year": 1903,
+    "category": "Physics",
+    "name": "Marie Curie"
+  },
+  {
+    "year": 1903,
+    "category": "Chemistry",
+    "name": "Svante Arrhenius"
+  },
+  {
+    "year": 1903,
+    "category": "Physiology or Medicine",
+    "name": "Niels Ryberg Finsen"
+  },
+  {
+    "year": 1903,
+    "category": "Literature",
+    "name": "Bjørnstjerne Bjørnson"
+  },
+  {
+    "year": 1903,
+    "category": "Peace",
+    "name": "Randal Cremer"
+  },
+  {
+    "year": 1904,
+    "category": "Physics",
+    "name": "Lord Rayleigh"
+  },
+  {
+    "year": 1904,
+    "category": "Chemistry",
+    "name": "William Ramsay"
+  },
+  {
+    "year": 1904,
+    "category": "Physiology or Medicine",
+    "name": "Ivan Pavlov"
+  },
+  {
+    "year": 1904,
+    "category": "Literature",
+    "name": "Frédéric Mistral"
+  },
+  {
+    "year": 1904,
+    "category": "Literature",
+    "name": "José Echegaray"
+  },
+  {
+    "year": 1904,
+    "category": "Peace",
+    "name": "Institut de Droit International"
+  },
+  {
+    "year": 1905,
+    "category": "Physics",
+    "name": "Philipp Lenard"
+  },
+  {
+    "year": 1905,
+    "category": "Chemistry",
+    "name": "Adolf von Baeyer"
+  },
+  {
+    "year": 1905,
+    "category": "Physiology or Medicine",
+    "name": "Robert Koch"
+  },
+  {
+    "year": 1905,
+    "category": "Literature",
+    "name": "Henryk Sienkiewicz"
+  },
+  {
+    "year": 1905,
+    "category": "Peace",
+    "name": "Bertha von Suttner"
+  },
+  {
+    "year": 1906,
+    "category": "Physics",
+    "name": "J. J. Thomson"
+  },
+  {
+    "year": 1906,
+    "category": "Chemistry",
+    "name": "Henri Moissan"
+  },
+  {
+    "year": 1906,
+    "category": "Physiology or Medicine",
+    "name": "Camillo Golgi"
+  },
+  {
+    "year": 1906,
+    "category": "Physiology or Medicine",
+    "name": "Santiago Ramón y Cajal"
+  },
+  {
+    "year": 1906,
+    "category": "Literature",
+    "name": "Giosuè Carducci"
+  },
+  {
+    "year": 1906,
+    "category": "Peace",
+    "name": "Theodore Roosevelt"
+  },
+  {
+    "year": 1907,
+    "category": "Physics",
+    "name": "Albert A. Michelson"
+  },
+  {
+    "year": 1907,
+    "category": "Chemistry",
+    "name": "Eduard Buchner"
+  },
+  {
+    "year": 1907,
+    "category": "Physiology or Medicine",
+    "name": "Charles Louis Alphonse Laveran"
+  },
+  {
+    "year": 1907,
+    "category": "Literature",
+    "name": "Rudyard Kipling"
+  },
+  {
+    "year": 1907,
+    "category": "Peace",
+    "name": "Ernesto Teodoro Moneta"
+  },
+  {
+    "year": 1907,
+    "category": "Peace",
+    "name": "Louis Renault"
+  },
+  {
+    "year": 1908,
+    "category": "Physics",
+    "name": "Gabriel Lippmann"
+  },
+  {
+    "year": 1908,
+    "category": "Chemistry",
+    "name": "Ernest Rutherford"
+  },
+  {
+    "year": 1908,
+    "category": "Physiology or Medicine",
+    "name": "Élie Metchnikoff"
+  },
+  {
+    "year": 1908,
+    "category": "Physiology or Medicine",
+    "name": "Paul Ehrlich"
+  },
+  {
+    "year": 1908,
+    "category": "Literature",
+    "name": "Rudolf Christoph Eucken"
+  },
+  {
+    "year": 1908,
+    "category": "Peace",
+    "name": "Klas Pontus Arnoldson"
+  },
+  {
+    "year": 1908,
+    "category": "Peace",
+    "name": "Fredrik Bajer"
+  },
+  {
+    "year": 1909,
+    "category": "Physics",
+    "name": "Karl Ferdinand Braun"
+  },
+  {
+    "year": 1909,
+    "category": "Physics",
+    "name": "Guglielmo Marconi"
+  },
+  {
+    "year": 1909,
+    "category": "Chemistry",
+    "name": "Wilhelm Ostwald"
+  },
+  {
+    "year": 1909,
+    "category": "Physiology or Medicine",
+    "name": "Emil Theodor Kocher"
+  },
+  {
+    "year": 1909,
+    "category": "Literature",
+    "name": "Selma Lagerlöf"
+  },
+  {
+    "year": 1909,
+    "category": "Peace",
+    "name": "Auguste Beernaert"
+  },
+  {
+    "year": 1909,
+    "category": "Peace",
+    "name": "Paul Henri Balluet d'Estournelles de Constant"
+  },
+  {
+    "year": 1910,
+    "category": "Physics",
+    "name": "Johannes Diderik van der Waals"
+  },
+  {
+    "year": 1910,
+    "category": "Chemistry",
+    "name": "Otto Wallach"
+  },
+  {
+    "year": 1910,
+    "category": "Physiology or Medicine",
+    "name": "Albrecht Kossel"
+  },
+  {
+    "year": 1910,
+    "category": "Literature",
+    "name": "Paul Heyse"
+  },
+  {
+    "year": 1910,
+    "category": "Peace",
+    "name": "International Peace Bureau"
+  },
+  {
+    "year": 1911,
+    "category": "Physics",
+    "name": "Wilhelm Wien"
+  },
+  {
+    "year": 1911,
+    "category": "Chemistry",
+    "name": "Marie Curie"
+  },
+  {
+    "year": 1911,
+    "category": "Physiology or Medicine",
+    "name": "Allvar Gullstrand"
+  },
+  {
+    "year": 1911,
+    "category": "Literature",
+    "name": "Maurice Maeterlinck"
+  },
+  {
+    "year": 1911,
+    "category": "Peace",
+    "name": "Tobias Asser"
+  },
+  {
+    "year": 1911,
+    "category": "Peace",
+    "name": "Alfred Hermann Fried"
+  },
+  {
+    "year": 1912,
+    "category": "Physics",
+    "name": "Gustaf Dalén"
+  },
+  {
+    "year": 1912,
+    "category": "Chemistry",
+    "name": "Victor Grignard"
+  },
+  {
+    "year": 1912,
+    "category": "Chemistry",
+    "name": "Paul Sabatier"
+  },
+  {
+    "year": 1912,
+    "category": "Physiology or Medicine",
+    "name": "Alexis Carrel"
+  },
+  {
+    "year": 1912,
+    "category": "Literature",
+    "name": "Gerhart Hauptmann"
+  },
+  {
+    "year": 1912,
+    "category": "Peace",
+    "name": "Elihu Root"
+  },
+  {
+    "year": 1913,
+    "category": "Physics",
+    "name": "Heike Kamerlingh Onnes"
+  },
+  {
+    "year": 1913,
+    "category": "Chemistry",
+    "name": "Alfred Werner"
+  },
+  {
+    "year": 1913,
+    "category": "Physiology or Medicine",
+    "name": "Charles Richet"
+  },
+  {
+    "year": 1913,
+    "category": "Literature",
+    "name": "Rabindranath Tagore"
+  },
+  {
+    "year": 1913,
+    "category": "Peace",
+    "name": "Henri La Fontaine"
+  },
+  {
+    "year": 1914,
+    "category": "Physics",
+    "name": "Max von Laue"
+  },
+  {
+    "year": 1914,
+    "category": "Chemistry",
+    "name": "Theodore William Richards"
+  },
+  {
+    "year": 1914,
+    "category": "Physiology or Medicine",
+    "name": "Robert Bárány"
+  },
+  {
+    "year": 1915,
+    "category": "Physics",
+    "name": "William Henry Bragg"
+  },
+  {
+    "year": 1915,
+    "category": "Physics",
+    "name": "Lawrence Bragg"
+  },
+  {
+    "year": 1915,
+    "category": "Chemistry",
+    "name": "Richard Willstätter"
+  },
+  {
+    "year": 1915,
+    "category": "Literature",
+    "name": "Romain Rolland"
+  },
+  {
+    "year": 1916,
+    "category": "Literature",
+    "name": "Verner von Heidenstam"
+  },
+  {
+    "year": 1917,
+    "category": "Physics",
+    "name": "Charles Glover Barkla"
+  },
+  {
+    "year": 1917,
+    "category": "Literature",
+    "name": "Karl Adolph Gjellerup"
+  },
+  {
+    "year": 1917,
+    "category": "Literature",
+    "name": "Henrik Pontoppidan"
+  },
+  {
+    "year": 1917,
+    "category": "Peace",
+    "name": "International Committee of the Red Cross"
+  },
+  {
+    "year": 1918,
+    "category": "Physics",
+    "name": "Max Planck"
+  },
+  {
+    "year": 1918,
+    "category": "Chemistry",
+    "name": "Fritz Haber"
+  },
+  {
+    "year": 1919,
+    "category": "Physics",
+    "name": "Johannes Stark"
+  },
+  {
+    "year": 1919,
+    "category": "Physiology or Medicine",
+    "name": "Jules Bordet"
+  },
+  {
+    "year": 1919,
+    "category": "Literature",
+    "name": "Carl Spitteler"
+  },
+  {
+    "year": 1919,
+    "category": "Peace",
+    "name": "Woodrow Wilson"
+  },
+  {
+    "year": 1920,
+    "category": "Physics",
+    "name": "Charles Édouard Guillaume"
+  },
+  {
+    "year": 1920,
+    "category": "Chemistry",
+    "name": "Walther Nernst"
+  },
+  {
+    "year": 1920,
+    "category": "Physiology or Medicine",
+    "name": "August Krogh"
+  },
+  {
+    "year": 1920,
+    "category": "Literature",
+    "name": "Knut Hamsun"
+  },
+  {
+    "year": 1920,
+    "category": "Peace",
+    "name": "Léon Bourgeois"
+  },
+  {
+    "year": 1921,
+    "category": "Physics",
+    "name": "Albert Einstein"
+  },
+  {
+    "year": 1921,
+    "category": "Chemistry",
+    "name": "Frederick Soddy"
+  },
+  {
+    "year": 1921,
+    "category": "Literature",
+    "name": "Anatole France"
+  },
+  {
+    "year": 1921,
+    "category": "Peace",
+    "name": "Hjalmar Branting"
+  },
+  {
+    "year": 1921,
+    "category": "Peace",
+    "name": "Christian Lous Lange"
+  },
+  {
+    "year": 1922,
+    "category": "Physics",
+    "name": "Niels Bohr"
+  },
+  {
+    "year": 1922,
+    "category": "Chemistry",
+    "name": "Francis William Aston"
+  },
+  {
+    "year": 1922,
+    "category": "Physiology or Medicine",
+    "name": "Archibald Hill"
+  },
+  {
+    "year": 1922,
+    "category": "Physiology or Medicine",
+    "name": "Otto Fritz Meyerhof"
+  },
+  {
+    "year": 1922,
+    "category": "Literature",
+    "name": "Jacinto Benavente"
+  },
+  {
+    "year": 1922,
+    "category": "Peace",
+    "name": "Fridtjof Nansen"
+  },
+  {
+    "year": 1923,
+    "category": "Physics",
+    "name": "Robert Andrews Millikan"
+  },
+  {
+    "year": 1923,
+    "category": "Chemistry",
+    "name": "Fritz Pregl"
+  },
+  {
+    "year": 1923,
+    "category": "Physiology or Medicine",
+    "name": "Frederick Banting"
+  },
+  {
+    "year": 1923,
+    "category": "Physiology or Medicine",
+    "name": "John Macleod"
+  },
+  {
+    "year": 1923,
+    "category": "Literature",
+    "name": "W. B. Yeats"
+  },
+  {
+    "year": 1924,
+    "category": "Physics",
+    "name": "Manne Siegbahn"
+  },
+  {
+    "year": 1924,
+    "category": "Physiology or Medicine",
+    "name": "Willem Einthoven"
+  },
+  {
+    "year": 1924,
+    "category": "Literature",
+    "name": "Władysław Reymont"
+  },
+  {
+    "year": 1925,
+    "category": "Physics",
+    "name": "James Franck"
+  },
+  {
+    "year": 1925,
+    "category": "Physics",
+    "name": "Gustav Ludwig Hertz"
+  },
+  {
+    "year": 1925,
+    "category": "Chemistry",
+    "name": "Richard Adolf Zsigmondy"
+  },
+  {
+    "year": 1925,
+    "category": "Literature",
+    "name": "George Bernard Shaw"
+  },
+  {
+    "year": 1925,
+    "category": "Peace",
+    "name": "Austen Chamberlain"
+  },
+  {
+    "year": 1925,
+    "category": "Peace",
+    "name": "Charles G. Dawes"
+  },
+  {
+    "year": 1926,
+    "category": "Physics",
+    "name": "Jean Baptiste Perrin"
+  },
+  {
+    "year": 1926,
+    "category": "Chemistry",
+    "name": "Theodor Svedberg"
+  },
+  {
+    "year": 1926,
+    "category": "Physiology or Medicine",
+    "name": "Johannes Fibiger"
+  },
+  {
+    "year": 1926,
+    "category": "Literature",
+    "name": "Grazia Deledda"
+  },
+  {
+    "year": 1926,
+    "category": "Peace",
+    "name": "Aristide Briand"
+  },
+  {
+    "year": 1926,
+    "category": "Peace",
+    "name": "Gustav Stresemann"
+  },
+  {
+    "year": 1927,
+    "category": "Physics",
+    "name": "Arthur Compton"
+  },
+  {
+    "year": 1927,
+    "category": "Physics",
+    "name": "Charles Thomson Rees Wilson"
+  },
+  {
+    "year": 1927,
+    "category": "Chemistry",
+    "name": "Heinrich Otto Wieland"
+  },
+  {
+    "year": 1927,
+    "category": "Physiology or Medicine",
+    "name": "Julius Wagner-Jauregg"
+  },
+  {
+    "year": 1927,
+    "category": "Literature",
+    "name": "Henri Bergson"
+  },
+  {
+    "year": 1927,
+    "category": "Peace",
+    "name": "Ferdinand Buisson"
+  },
+  {
+    "year": 1927,
+    "category": "Peace",
+    "name": "Ludwig Quidde"
+  },
+  {
+    "year": 1928,
+    "category": "Physics",
+    "name": "Owen Willans Richardson"
+  },
+  {
+    "year": 1928,
+    "category": "Chemistry",
+    "name": "Adolf Windaus"
+  },
+  {
+    "year": 1928,
+    "category": "Physiology or Medicine",
+    "name": "Charles Nicolle"
+  },
+  {
+    "year": 1928,
+    "category": "Literature",
+    "name": "Sigrid Undset"
+  },
+  {
+    "year": 1929,
+    "category": "Physics",
+    "name": "Louis de Broglie"
+  },
+  {
+    "year": 1929,
+    "category": "Chemistry",
+    "name": "Arthur Harden"
+  },
+  {
+    "year": 1929,
+    "category": "Chemistry",
+    "name": "Hans von Euler-Chelpin"
+  },
+  {
+    "year": 1929,
+    "category": "Physiology or Medicine",
+    "name": "Christiaan Eijkman"
+  },
+  {
+    "year": 1929,
+    "category": "Physiology or Medicine",
+    "name": "Frederick Gowland Hopkins"
+  },
+  {
+    "year": 1929,
+    "category": "Literature",
+    "name": "Thomas Mann"
+  },
+  {
+    "year": 1929,
+    "category": "Peace",
+    "name": "Frank B. Kellogg"
+  },
+  {
+    "year": 1930,
+    "category": "Physics",
+    "name": "C. V. Raman"
+  },
+  {
+    "year": 1930,
+    "category": "Chemistry",
+    "name": "Hans Fischer"
+  },
+  {
+    "year": 1930,
+    "category": "Physiology or Medicine",
+    "name": "Karl Landsteiner"
+  },
+  {
+    "year": 1930,
+    "category": "Literature",
+    "name": "Sinclair Lewis"
+  },
+  {
+    "year": 1930,
+    "category": "Peace",
+    "name": "Nathan Söderblom"
+  },
+  {
+    "year": 1931,
+    "category": "Chemistry",
+    "name": "Carl Bosch"
+  },
+  {
+    "year": 1931,
+    "category": "Chemistry",
+    "name": "Friedrich Bergius"
+  },
+  {
+    "year": 1931,
+    "category": "Physiology or Medicine",
+    "name": "Otto Heinrich Warburg"
+  },
+  {
+    "year": 1931,
+    "category": "Literature",
+    "name": "Erik Axel Karlfeldt"
+  },
+  {
+    "year": 1931,
+    "category": "Peace",
+    "name": "Jane Addams"
+  },
+  {
+    "year": 1931,
+    "category": "Peace",
+    "name": "Nicholas Murray Butler"
+  },
+  {
+    "year": 1932,
+    "category": "Physics",
+    "name": "Werner Heisenberg"
+  },
+  {
+    "year": 1932,
+    "category": "Chemistry",
+    "name": "Irving Langmuir"
+  },
+  {
+    "year": 1932,
+    "category": "Physiology or Medicine",
+    "name": "Charles Scott Sherrington"
+  },
+  {
+    "year": 1932,
+    "category": "Physiology or Medicine",
+    "name": "Edgar Adrian"
+  },
+  {
+    "year": 1932,
+    "category": "Literature",
+    "name": "John Galsworthy"
+  },
+  {
+    "year": 1933,
+    "category": "Physics",
+    "name": "Erwin Schrödinger"
+  },
+  {
+    "year": 1933,
+    "category": "Physics",
+    "name": "Paul Dirac"
+  },
+  {
+    "year": 1933,
+    "category": "Physiology or Medicine",
+    "name": "Thomas Hunt Morgan"
+  },
+  {
+    "year": 1933,
+    "category": "Literature",
+    "name": "Ivan Bunin"
+  },
+  {
+    "year": 1933,
+    "category": "Peace",
+    "name": "Norman Angell"
+  },
+  {
+    "year": 1934,
+    "category": "Chemistry",
+    "name": "Harold Urey"
+  },
+  {
+    "year": 1934,
+    "category": "Physiology or Medicine",
+    "name": "George Whipple"
+  },
+  {
+    "year": 1934,
+    "category": "Physiology or Medicine",
+    "name": "George Minot"
+  },
+  {
+    "year": 1934,
+    "category": "Physiology or Medicine",
+    "name": "William P. Murphy"
+  },
+  {
+    "year": 1934,
+    "category": "Literature",
+    "name": "Luigi Pirandello"
+  },
+  {
+    "year": 1934,
+    "category": "Peace",
+    "name": "Arthur Henderson"
+  },
+  {
+    "year": 1935,
+    "category": "Physics",
+    "name": "James Chadwick"
+  },
+  {
+    "year": 1935,
+    "category": "Chemistry",
+    "name": "Frédéric Joliot-Curie"
+  },
+  {
+    "year": 1935,
+    "category": "Chemistry",
+    "name": "Irène Joliot-Curie"
+  },
+  {
+    "year": 1935,
+    "category": "Physiology or Medicine",
+    "name": "Hans Spemann"
+  },
+  {
+    "year": 1935,
+    "category": "Peace",
+    "name": "Carl von Ossietzky"
+  },
+  {
+    "year": 1936,
+    "category": "Physics",
+    "name": "Victor Francis Hess"
+  },
+  {
+    "year": 1936,
+    "category": "Physics",
+    "name": "Carl David Anderson"
+  },
+  {
+    "year": 1936,
+    "category": "Chemistry",
+    "name": "Peter Debye"
+  },
+  {
+    "year": 1936,
+    "category": "Physiology or Medicine",
+    "name": "Henry Hallett Dale"
+  },
+  {
+    "year": 1936,
+    "category": "Physiology or Medicine",
+    "name": "Otto Loewi"
+  },
+  {
+    "year": 1936,
+    "category": "Literature",
+    "name": "Eugene O'Neill"
+  },
+  {
+    "year": 1936,
+    "category": "Peace",
+    "name": "Carlos Saavedra Lamas"
+  },
+  {
+    "year": 1937,
+    "category": "Physics",
+    "name": "Clinton Davisson"
+  },
+  {
+    "year": 1937,
+    "category": "Physics",
+    "name": "George Paget Thomson"
+  },
+  {
+    "year": 1937,
+    "category": "Chemistry",
+    "name": "Norman Haworth"
+  },
+  {
+    "year": 1937,
+    "category": "Chemistry",
+    "name": "Paul Karrer"
+  },
+  {
+    "year": 1937,
+    "category": "Physiology or Medicine",
+    "name": "Albert Szent-Györgyi"
+  },
+  {
+    "year": 1937,
+    "category": "Literature",
+    "name": "Roger Martin du Gard"
+  },
+  {
+    "year": 1937,
+    "category": "Peace",
+    "name": "Robert Cecil, 1st Viscount Cecil of Chelwood"
+  },
+  {
+    "year": 1938,
+    "category": "Physics",
+    "name": "Enrico Fermi"
+  },
+  {
+    "year": 1938,
+    "category": "Chemistry",
+    "name": "Richard Kuhn"
+  },
+  {
+    "year": 1938,
+    "category": "Physiology or Medicine",
+    "name": "Corneille Heymans"
+  },
+  {
+    "year": 1938,
+    "category": "Literature",
+    "name": "Pearl S. Buck"
+  },
+  {
+    "year": 1938,
+    "category": "Peace",
+    "name": "Nansen International Office for Refugees"
+  },
+  {
+    "year": 1939,
+    "category": "Physics",
+    "name": "Ernest Lawrence"
+  },
+  {
+    "year": 1939,
+    "category": "Chemistry",
+    "name": "Adolf Butenandt"
+  },
+  {
+    "year": 1939,
+    "category": "Chemistry",
+    "name": "Leopold Ružička"
+  },
+  {
+    "year": 1939,
+    "category": "Physiology or Medicine",
+    "name": "Gerhard Domagk"
+  },
+  {
+    "year": 1939,
+    "category": "Literature",
+    "name": "Frans Eemil Sillanpää"
+  },
+  {
+    "year": 1943,
+    "category": "Physics",
+    "name": "Otto Stern"
+  },
+  {
+    "year": 1943,
+    "category": "Chemistry",
+    "name": "George de Hevesy"
+  },
+  {
+    "year": 1943,
+    "category": "Physiology or Medicine",
+    "name": "Henrik Dam"
+  },
+  {
+    "year": 1943,
+    "category": "Physiology or Medicine",
+    "name": "Edward Adelbert Doisy"
+  },
+  {
+    "year": 1944,
+    "category": "Physics",
+    "name": "Isidor Isaac Rabi"
+  },
+  {
+    "year": 1944,
+    "category": "Chemistry",
+    "name": "Otto Hahn"
+  },
+  {
+    "year": 1944,
+    "category": "Physiology or Medicine",
+    "name": "Joseph Erlanger"
+  },
+  {
+    "year": 1944,
+    "category": "Physiology or Medicine",
+    "name": "Herbert Spencer Gasser"
+  },
+  {
+    "year": 1944,
+    "category": "Literature",
+    "name": "Johannes V. Jensen"
+  },
+  {
+    "year": 1944,
+    "category": "Peace",
+    "name": "International Committee of the Red Cross"
+  },
+  {
+    "year": 1945,
+    "category": "Physics",
+    "name": "Wolfgang Pauli"
+  },
+  {
+    "year": 1945,
+    "category": "Chemistry",
+    "name": "Artturi Ilmari Virtanen"
+  },
+  {
+    "year": 1945,
+    "category": "Physiology or Medicine",
+    "name": "Alexander Fleming"
+  },
+  {
+    "year": 1945,
+    "category": "Physiology or Medicine",
+    "name": "Ernst Chain"
+  },
+  {
+    "year": 1945,
+    "category": "Physiology or Medicine",
+    "name": "Howard Florey"
+  },
+  {
+    "year": 1945,
+    "category": "Literature",
+    "name": "Gabriela Mistral"
+  },
+  {
+    "year": 1945,
+    "category": "Peace",
+    "name": "Cordell Hull"
+  },
+  {
+    "year": 1946,
+    "category": "Physics",
+    "name": "Percy Williams Bridgman"
+  },
+  {
+    "year": 1946,
+    "category": "Chemistry",
+    "name": "James B. Sumner"
+  },
+  {
+    "year": 1946,
+    "category": "Chemistry",
+    "name": "John Howard Northrop"
+  },
+  {
+    "year": 1946,
+    "category": "Chemistry",
+    "name": "Wendell Meredith Stanley"
+  },
+  {
+    "year": 1946,
+    "category": "Physiology or Medicine",
+    "name": "Hermann Joseph Muller"
+  },
+  {
+    "year": 1946,
+    "category": "Literature",
+    "name": "Hermann Hesse"
+  },
+  {
+    "year": 1946,
+    "category": "Peace",
+    "name": "Emily Greene Balch"
+  },
+  {
+    "year": 1946,
+    "category": "Peace",
+    "name": "John Mott"
+  },
+  {
+    "year": 1947,
+    "category": "Physics",
+    "name": "Edward Victor Appleton"
+  },
+  {
+    "year": 1947,
+    "category": "Chemistry",
+    "name": "Robert Robinson"
+  },
+  {
+    "year": 1947,
+    "category": "Physiology or Medicine",
+    "name": "Carl Ferdinand Cori"
+  },
+  {
+    "year": 1947,
+    "category": "Physiology or Medicine",
+    "name": "Gerty Cori"
+  },
+  {
+    "year": 1947,
+    "category": "Physiology or Medicine",
+    "name": "Bernardo Houssay"
+  },
+  {
+    "year": 1947,
+    "category": "Literature",
+    "name": "André Gide"
+  },
+  {
+    "year": 1947,
+    "category": "Peace",
+    "name": "Friends Service Council"
+  },
+  {
+    "year": 1947,
+    "category": "Peace",
+    "name": "American Friends Service Committee"
+  },
+  {
+    "year": 1948,
+    "category": "Physics",
+    "name": "Patrick Blackett"
+  },
+  {
+    "year": 1948,
+    "category": "Chemistry",
+    "name": "Arne Tiselius"
+  },
+  {
+    "year": 1948,
+    "category": "Physiology or Medicine",
+    "name": "Paul Hermann Müller"
+  },
+  {
+    "year": 1948,
+    "category": "Literature",
+    "name": "T. S. Eliot"
+  },
+  {
+    "year": 1949,
+    "category": "Physics",
+    "name": "Hideki Yukawa"
+  },
+  {
+    "year": 1949,
+    "category": "Chemistry",
+    "name": "William Giauque"
+  },
+  {
+    "year": 1949,
+    "category": "Physiology or Medicine",
+    "name": "Walter Rudolf Hess"
+  },
+  {
+    "year": 1949,
+    "category": "Physiology or Medicine",
+    "name": "António Egas Moniz"
+  },
+  {
+    "year": 1949,
+    "category": "Literature",
+    "name": "William Faulkner"
+  },
+  {
+    "year": 1949,
+    "category": "Peace",
+    "name": "John Boyd Orr"
+  },
+  {
+    "year": 1950,
+    "category": "Physics",
+    "name": "C. F. Powell"
+  },
+  {
+    "year": 1950,
+    "category": "Chemistry",
+    "name": "Otto Diels"
+  },
+  {
+    "year": 1950,
+    "category": "Chemistry",
+    "name": "Kurt Alder"
+  },
+  {
+    "year": 1950,
+    "category": "Physiology or Medicine",
+    "name": "Philip Showalter Hench"
+  },
+  {
+    "year": 1950,
+    "category": "Physiology or Medicine",
+    "name": "Edward Calvin Kendall"
+  },
+  {
+    "year": 1950,
+    "category": "Physiology or Medicine",
+    "name": "Tadeus Reichstein"
+  },
+  {
+    "year": 1950,
+    "category": "Literature",
+    "name": "Bertrand Russell"
+  },
+  {
+    "year": 1950,
+    "category": "Peace",
+    "name": "Ralph Bunche"
+  },
+  {
+    "year": 1951,
+    "category": "Physics",
+    "name": "John Cockcroft"
+  },
+  {
+    "year": 1951,
+    "category": "Physics",
+    "name": "Ernest Walton"
+  },
+  {
+    "year": 1951,
+    "category": "Chemistry",
+    "name": "Edwin McMillan"
+  },
+  {
+    "year": 1951,
+    "category": "Chemistry",
+    "name": "Glenn T. Seaborg"
+  },
+  {
+    "year": 1951,
+    "category": "Physiology or Medicine",
+    "name": "Max Theiler"
+  },
+  {
+    "year": 1951,
+    "category": "Literature",
+    "name": "Pär Lagerkvist"
+  },
+  {
+    "year": 1951,
+    "category": "Peace",
+    "name": "Léon Jouhaux"
+  },
+  {
+    "year": 1952,
+    "category": "Physics",
+    "name": "Felix Bloch"
+  },
+  {
+    "year": 1952,
+    "category": "Physics",
+    "name": "Edward Mills Purcell"
+  },
+  {
+    "year": 1952,
+    "category": "Chemistry",
+    "name": "Archer Martin"
+  },
+  {
+    "year": 1952,
+    "category": "Chemistry",
+    "name": "Richard Laurence Millington Synge"
+  },
+  {
+    "year": 1952,
+    "category": "Physiology or Medicine",
+    "name": "Selman Waksman"
+  },
+  {
+    "year": 1952,
+    "category": "Literature",
+    "name": "François Mauriac"
+  },
+  {
+    "year": 1952,
+    "category": "Peace",
+    "name": "Albert Schweitzer"
+  },
+  {
+    "year": 1953,
+    "category": "Physics",
+    "name": "Frits Zernike"
+  },
+  {
+    "year": 1953,
+    "category": "Chemistry",
+    "name": "Hermann Staudinger"
+  },
+  {
+    "year": 1953,
+    "category": "Physiology or Medicine",
+    "name": "Hans Adolf Krebs"
+  },
+  {
+    "year": 1953,
+    "category": "Physiology or Medicine",
+    "name": "Fritz Albert Lipmann"
+  },
+  {
+    "year": 1953,
+    "category": "Literature",
+    "name": "Winston Churchill"
+  },
+  {
+    "year": 1953,
+    "category": "Peace",
+    "name": "George Marshall"
+  },
+  {
+    "year": 1954,
+    "category": "Physics",
+    "name": "Max Born"
+  },
+  {
+    "year": 1954,
+    "category": "Physics",
+    "name": "Walther Bothe"
+  },
+  {
+    "year": 1954,
+    "category": "Chemistry",
+    "name": "Linus Pauling"
+  },
+  {
+    "year": 1954,
+    "category": "Physiology or Medicine",
+    "name": "John Franklin Enders"
+  },
+  {
+    "year": 1954,
+    "category": "Physiology or Medicine",
+    "name": "Frederick Chapman Robbins"
+  },
+  {
+    "year": 1954,
+    "category": "Physiology or Medicine",
+    "name": "Thomas Huckle Weller"
+  },
+  {
+    "year": 1954,
+    "category": "Literature",
+    "name": "Ernest Hemingway"
+  },
+  {
+    "year": 1954,
+    "category": "Peace",
+    "name": "United Nations High Commissioner for Refugees"
+  },
+  {
+    "year": 1955,
+    "category": "Physics",
+    "name": "Willis Lamb"
+  },
+  {
+    "year": 1955,
+    "category": "Physics",
+    "name": "Polykarp Kusch"
+  },
+  {
+    "year": 1955,
+    "category": "Chemistry",
+    "name": "Vincent du Vigneaud"
+  },
+  {
+    "year": 1955,
+    "category": "Physiology or Medicine",
+    "name": "Hugo Theorell"
+  },
+  {
+    "year": 1955,
+    "category": "Literature",
+    "name": "Halldór Laxness"
+  },
+  {
+    "year": 1956,
+    "category": "Physics",
+    "name": "John Bardeen"
+  },
+  {
+    "year": 1956,
+    "category": "Physics",
+    "name": "Walter Houser Brattain"
+  },
+  {
+    "year": 1956,
+    "category": "Physics",
+    "name": "William Shockley"
+  },
+  {
+    "year": 1956,
+    "category": "Chemistry",
+    "name": "Cyril Norman Hinshelwood"
+  },
+  {
+    "year": 1956,
+    "category": "Chemistry",
+    "name": "Nikolay Semyonov"
+  },
+  {
+    "year": 1956,
+    "category": "Physiology or Medicine",
+    "name": "André Frédéric Cournand"
+  },
+  {
+    "year": 1956,
+    "category": "Physiology or Medicine",
+    "name": "Werner Forssmann"
+  },
+  {
+    "year": 1956,
+    "category": "Physiology or Medicine",
+    "name": "Dickinson W. Richards"
+  },
+  {
+    "year": 1956,
+    "category": "Literature",
+    "name": "Juan Ramón Jiménez"
+  },
+  {
+    "year": 1957,
+    "category": "Physics",
+    "name": "Yang Chen-Ning"
+  },
+  {
+    "year": 1957,
+    "category": "Physics",
+    "name": "Tsung-Dao Lee"
+  },
+  {
+    "year": 1957,
+    "category": "Chemistry",
+    "name": "The Lord Todd"
+  },
+  {
+    "year": 1957,
+    "category": "Physiology or Medicine",
+    "name": "Daniel Bovet"
+  },
+  {
+    "year": 1957,
+    "category": "Literature",
+    "name": "Albert Camus"
+  },
+  {
+    "year": 1957,
+    "category": "Peace",
+    "name": "Lester B. Pearson"
+  },
+  {
+    "year": 1958,
+    "category": "Physics",
+    "name": "Pavel Cherenkov"
+  },
+  {
+    "year": 1958,
+    "category": "Physics",
+    "name": "Ilya Frank"
+  },
+  {
+    "year": 1958,
+    "category": "Physics",
+    "name": "Igor Tamm"
+  },
+  {
+    "year": 1958,
+    "category": "Chemistry",
+    "name": "Frederick Sanger"
+  },
+  {
+    "year": 1958,
+    "category": "Physiology or Medicine",
+    "name": "George Beadle"
+  },
+  {
+    "year": 1958,
+    "category": "Physiology or Medicine",
+    "name": "Edward Tatum"
+  },
+  {
+    "year": 1958,
+    "category": "Physiology or Medicine",
+    "name": "Joshua Lederberg"
+  },
+  {
+    "year": 1958,
+    "category": "Literature",
+    "name": "Boris Pasternak"
+  },
+  {
+    "year": 1958,
+    "category": "Peace",
+    "name": "Dominique Pire"
+  },
+  {
+    "year": 1959,
+    "category": "Physics",
+    "name": "Emilio Segrè"
+  },
+  {
+    "year": 1959,
+    "category": "Physics",
+    "name": "Owen Chamberlain"
+  },
+  {
+    "year": 1959,
+    "category": "Chemistry",
+    "name": "Jaroslav Heyrovský"
+  },
+  {
+    "year": 1959,
+    "category": "Physiology or Medicine",
+    "name": "Arthur Kornberg"
+  },
+  {
+    "year": 1959,
+    "category": "Physiology or Medicine",
+    "name": "Severo Ochoa"
+  },
+  {
+    "year": 1959,
+    "category": "Literature",
+    "name": "Salvatore Quasimodo"
+  },
+  {
+    "year": 1959,
+    "category": "Peace",
+    "name": "Philip Noel-Baker"
+  },
+  {
+    "year": 1960,
+    "category": "Physics",
+    "name": "Donald A. Glaser"
+  },
+  {
+    "year": 1960,
+    "category": "Chemistry",
+    "name": "Willard Libby"
+  },
+  {
+    "year": 1960,
+    "category": "Physiology or Medicine",
+    "name": "Macfarlane Burnet"
+  },
+  {
+    "year": 1960,
+    "category": "Physiology or Medicine",
+    "name": "Peter Medawar"
+  },
+  {
+    "year": 1960,
+    "category": "Literature",
+    "name": "Saint-John Perse"
+  },
+  {
+    "year": 1960,
+    "category": "Peace",
+    "name": "Albert Luthuli"
+  },
+  {
+    "year": 1961,
+    "category": "Physics",
+    "name": "Robert Hofstadter"
+  },
+  {
+    "year": 1961,
+    "category": "Physics",
+    "name": "Rudolf Mössbauer"
+  },
+  {
+    "year": 1961,
+    "category": "Chemistry",
+    "name": "Melvin Calvin"
+  },
+  {
+    "year": 1961,
+    "category": "Physiology or Medicine",
+    "name": "Georg von Békésy"
+  },
+  {
+    "year": 1961,
+    "category": "Literature",
+    "name": "Ivo Andrić"
+  },
+  {
+    "year": 1961,
+    "category": "Peace",
+    "name": "Dag Hammarskjöld"
+  },
+  {
+    "year": 1962,
+    "category": "Physics",
+    "name": "Lev Landau"
+  },
+  {
+    "year": 1962,
+    "category": "Chemistry",
+    "name": "Max Perutz"
+  },
+  {
+    "year": 1962,
+    "category": "Chemistry",
+    "name": "John Kendrew"
+  },
+  {
+    "year": 1962,
+    "category": "Physiology or Medicine",
+    "name": "Francis Crick"
+  },
+  {
+    "year": 1962,
+    "category": "Physiology or Medicine",
+    "name": "James Watson"
+  },
+  {
+    "year": 1962,
+    "category": "Physiology or Medicine",
+    "name": "Maurice Wilkins"
+  },
+  {
+    "year": 1962,
+    "category": "Literature",
+    "name": "John Steinbeck"
+  },
+  {
+    "year": 1962,
+    "category": "Peace",
+    "name": "Linus Pauling"
+  },
+  {
+    "year": 1963,
+    "category": "Physics",
+    "name": "Eugene Wigner"
+  },
+  {
+    "year": 1963,
+    "category": "Physics",
+    "name": "Maria Goeppert Mayer"
+  },
+  {
+    "year": 1963,
+    "category": "Physics",
+    "name": "J. Hans D. Jensen"
+  },
+  {
+    "year": 1963,
+    "category": "Chemistry",
+    "name": "Karl Ziegler"
+  },
+  {
+    "year": 1963,
+    "category": "Chemistry",
+    "name": "Giulio Natta"
+  },
+  {
+    "year": 1963,
+    "category": "Physiology or Medicine",
+    "name": "John Eccles"
+  },
+  {
+    "year": 1963,
+    "category": "Physiology or Medicine",
+    "name": "Alan Hodgkin"
+  },
+  {
+    "year": 1963,
+    "category": "Physiology or Medicine",
+    "name": "Andrew Huxley"
+  },
+  {
+    "year": 1963,
+    "category": "Literature",
+    "name": "Giorgos Seferis"
+  },
+  {
+    "year": 1963,
+    "category": "Peace",
+    "name": "International Committee of the Red Cross"
+  },
+  {
+    "year": 1963,
+    "category": "Peace",
+    "name": "League of Red Cross societies"
+  },
+  {
+    "year": 1964,
+    "category": "Physics",
+    "name": "Charles H. Townes"
+  },
+  {
+    "year": 1964,
+    "category": "Physics",
+    "name": "Nikolay Basov"
+  },
+  {
+    "year": 1964,
+    "category": "Physics",
+    "name": "Alexander Prokhorov"
+  },
+  {
+    "year": 1964,
+    "category": "Chemistry",
+    "name": "Dorothy Hodgkin"
+  },
+  {
+    "year": 1964,
+    "category": "Physiology or Medicine",
+    "name": "Konrad Emil Bloch"
+  },
+  {
+    "year": 1964,
+    "category": "Physiology or Medicine",
+    "name": "Feodor Lynen"
+  },
+  {
+    "year": 1964,
+    "category": "Literature",
+    "name": "Jean-Paul Sartre"
+  },
+  {
+    "year": 1964,
+    "category": "Peace",
+    "name": "Martin Luther King Jr."
+  },
+  {
+    "year": 1965,
+    "category": "Physics",
+    "name": "Shin'ichirō Tomonaga"
+  },
+  {
+    "year": 1965,
+    "category": "Physics",
+    "name": "Julian Schwinger"
+  },
+  {
+    "year": 1965,
+    "category": "Physics",
+    "name": "Richard Feynman"
+  },
+  {
+    "year": 1965,
+    "category": "Chemistry",
+    "name": "Robert Burns Woodward"
+  },
+  {
+    "year": 1965,
+    "category": "Physiology or Medicine",
+    "name": "François Jacob"
+  },
+  {
+    "year": 1965,
+    "category": "Physiology or Medicine",
+    "name": "André Michel Lwoff"
+  },
+  {
+    "year": 1965,
+    "category": "Physiology or Medicine",
+    "name": "Jacques Monod"
+  },
+  {
+    "year": 1965,
+    "category": "Literature",
+    "name": "Mikhail Sholokhov"
+  },
+  {
+    "year": 1965,
+    "category": "Peace",
+    "name": "United Nations International Children's Emergency Fund"
+  },
+  {
+    "year": 1966,
+    "category": "Physics",
+    "name": "Alfred Kastler"
+  },
+  {
+    "year": 1966,
+    "category": "Chemistry",
+    "name": "Robert S. Mulliken"
+  },
+  {
+    "year": 1966,
+    "category": "Physiology or Medicine",
+    "name": "Francis Peyton Rous"
+  },
+  {
+    "year": 1966,
+    "category": "Physiology or Medicine",
+    "name": "Charles Brenton Huggins"
+  },
+  {
+    "year": 1966,
+    "category": "Literature",
+    "name": "Shmuel Yosef Agnon"
+  },
+  {
+    "year": 1966,
+    "category": "Literature",
+    "name": "Nelly Sachs"
+  },
+  {
+    "year": 1967,
+    "category": "Physics",
+    "name": "Hans Bethe"
+  },
+  {
+    "year": 1967,
+    "category": "Chemistry",
+    "name": "Manfred Eigen"
+  },
+  {
+    "year": 1967,
+    "category": "Chemistry",
+    "name": "Ronald George Wreyford Norrish"
+  },
+  {
+    "year": 1967,
+    "category": "Chemistry",
+    "name": "George Porter"
+  },
+  {
+    "year": 1967,
+    "category": "Physiology or Medicine",
+    "name": "Ragnar Granit"
+  },
+  {
+    "year": 1967,
+    "category": "Physiology or Medicine",
+    "name": "Haldan Keffer Hartline"
+  },
+  {
+    "year": 1967,
+    "category": "Physiology or Medicine",
+    "name": "George Wald"
+  },
+  {
+    "year": 1967,
+    "category": "Literature",
+    "name": "Miguel Ángel Asturias"
+  },
+  {
+    "year": 1968,
+    "category": "Physics",
+    "name": "Luis Walter Alvarez"
+  },
+  {
+    "year": 1968,
+    "category": "Chemistry",
+    "name": "Lars Onsager"
+  },
+  {
+    "year": 1968,
+    "category": "Physiology or Medicine",
+    "name": "Robert W. Holley"
+  },
+  {
+    "year": 1968,
+    "category": "Physiology or Medicine",
+    "name": "Har Gobind Khorana"
+  },
+  {
+    "year": 1968,
+    "category": "Physiology or Medicine",
+    "name": "Marshall Warren Nirenberg"
+  },
+  {
+    "year": 1968,
+    "category": "Literature",
+    "name": "Yasunari Kawabata"
+  },
+  {
+    "year": 1968,
+    "category": "Peace",
+    "name": "René Cassin"
+  },
+  {
+    "year": 1969,
+    "category": "Physics",
+    "name": "Murray Gell-Mann"
+  },
+  {
+    "year": 1969,
+    "category": "Chemistry",
+    "name": "Derek Barton"
+  },
+  {
+    "year": 1969,
+    "category": "Chemistry",
+    "name": "Odd Hassel"
+  },
+  {
+    "year": 1969,
+    "category": "Physiology or Medicine",
+    "name": "Max Delbrück"
+  },
+  {
+    "year": 1969,
+    "category": "Physiology or Medicine",
+    "name": "Alfred Hershey"
+  },
+  {
+    "year": 1969,
+    "category": "Physiology or Medicine",
+    "name": "Salvador Luria"
+  },
+  {
+    "year": 1969,
+    "category": "Literature",
+    "name": "Samuel Beckett"
+  },
+  {
+    "year": 1969,
+    "category": "Peace",
+    "name": "International Labour Organization"
+  },
+  {
+    "year": 1969,
+    "category": "Economic Sciences",
+    "name": "Ragnar Frisch"
+  },
+  {
+    "year": 1969,
+    "category": "Economic Sciences",
+    "name": "Jan Tinbergen"
+  },
+  {
+    "year": 1970,
+    "category": "Physics",
+    "name": "Hannes Alfvén"
+  },
+  {
+    "year": 1970,
+    "category": "Physics",
+    "name": "Louis Néel"
+  },
+  {
+    "year": 1970,
+    "category": "Chemistry",
+    "name": "Luis Federico Leloir"
+  },
+  {
+    "year": 1970,
+    "category": "Physiology or Medicine",
+    "name": "Julius Axelrod"
+  },
+  {
+    "year": 1970,
+    "category": "Physiology or Medicine",
+    "name": "Ulf von Euler"
+  },
+  {
+    "year": 1970,
+    "category": "Physiology or Medicine",
+    "name": "Bernard Katz"
+  },
+  {
+    "year": 1970,
+    "category": "Literature",
+    "name": "Aleksandr Solzhenitsyn"
+  },
+  {
+    "year": 1970,
+    "category": "Peace",
+    "name": "Norman Borlaug"
+  },
+  {
+    "year": 1970,
+    "category": "Economic Sciences",
+    "name": "Paul Samuelson"
+  },
+  {
+    "year": 1971,
+    "category": "Physics",
+    "name": "Dennis Gabor"
+  },
+  {
+    "year": 1971,
+    "category": "Chemistry",
+    "name": "Gerhard Herzberg"
+  },
+  {
+    "year": 1971,
+    "category": "Physiology or Medicine",
+    "name": "Earl Wilbur Sutherland Jr."
+  },
+  {
+    "year": 1971,
+    "category": "Literature",
+    "name": "Pablo Neruda"
+  },
+  {
+    "year": 1971,
+    "category": "Peace",
+    "name": "Willy Brandt"
+  },
+  {
+    "year": 1971,
+    "category": "Economic Sciences",
+    "name": "Simon Kuznets"
+  },
+  {
+    "year": 1972,
+    "category": "Physics",
+    "name": "John Bardeen"
+  },
+  {
+    "year": 1972,
+    "category": "Physics",
+    "name": "Leon Cooper"
+  },
+  {
+    "year": 1972,
+    "category": "Physics",
+    "name": "John Robert Schrieffer"
+  },
+  {
+    "year": 1972,
+    "category": "Chemistry",
+    "name": "Christian B. Anfinsen"
+  },
+  {
+    "year": 1972,
+    "category": "Chemistry",
+    "name": "Stanford Moore"
+  },
+  {
+    "year": 1972,
+    "category": "Chemistry",
+    "name": "William Howard Stein"
+  },
+  {
+    "year": 1972,
+    "category": "Physiology or Medicine",
+    "name": "Gerald Edelman"
+  },
+  {
+    "year": 1972,
+    "category": "Physiology or Medicine",
+    "name": "Rodney Robert Porter"
+  },
+  {
+    "year": 1972,
+    "category": "Literature",
+    "name": "Heinrich Böll"
+  },
+  {
+    "year": 1972,
+    "category": "Economic Sciences",
+    "name": "John Hicks"
+  },
+  {
+    "year": 1972,
+    "category": "Economic Sciences",
+    "name": "Kenneth Arrow"
+  },
+  {
+    "year": 1973,
+    "category": "Physics",
+    "name": "Leo Esaki"
+  },
+  {
+    "year": 1973,
+    "category": "Physics",
+    "name": "Ivar Giaever"
+  },
+  {
+    "year": 1973,
+    "category": "Physics",
+    "name": "Brian Josephson"
+  },
+  {
+    "year": 1973,
+    "category": "Chemistry",
+    "name": "Ernst Otto Fischer"
+  },
+  {
+    "year": 1973,
+    "category": "Chemistry",
+    "name": "Geoffrey Wilkinson"
+  },
+  {
+    "year": 1973,
+    "category": "Physiology or Medicine",
+    "name": "Karl von Frisch"
+  },
+  {
+    "year": 1973,
+    "category": "Physiology or Medicine",
+    "name": "Konrad Lorenz"
+  },
+  {
+    "year": 1973,
+    "category": "Physiology or Medicine",
+    "name": "Nikolaas Tinbergen"
+  },
+  {
+    "year": 1973,
+    "category": "Literature",
+    "name": "Patrick White"
+  },
+  {
+    "year": 1973,
+    "category": "Peace",
+    "name": "Henry Kissinger"
+  },
+  {
+    "year": 1973,
+    "category": "Peace",
+    "name": "Lê Đức Thọ"
+  },
+  {
+    "year": 1973,
+    "category": "Economic Sciences",
+    "name": "Wassily Leontief"
+  },
+  {
+    "year": 1974,
+    "category": "Physics",
+    "name": "Martin Ryle"
+  },
+  {
+    "year": 1974,
+    "category": "Physics",
+    "name": "Antony Hewish"
+  },
+  {
+    "year": 1974,
+    "category": "Chemistry",
+    "name": "Paul Flory"
+  },
+  {
+    "year": 1974,
+    "category": "Physiology or Medicine",
+    "name": "Albert Claude"
+  },
+  {
+    "year": 1974,
+    "category": "Physiology or Medicine",
+    "name": "Christian de Duve"
+  },
+  {
+    "year": 1974,
+    "category": "Physiology or Medicine",
+    "name": "George Emil Palade"
+  },
+  {
+    "year": 1974,
+    "category": "Literature",
+    "name": "Eyvind Johnson"
+  },
+  {
+    "year": 1974,
+    "category": "Literature",
+    "name": "Harry Martinson"
+  },
+  {
+    "year": 1974,
+    "category": "Peace",
+    "name": "Seán MacBride"
+  },
+  {
+    "year": 1974,
+    "category": "Peace",
+    "name": "Eisaku Satō"
+  },
+  {
+    "year": 1974,
+    "category": "Economic Sciences",
+    "name": "Gunnar Myrdal"
+  },
+  {
+    "year": 1974,
+    "category": "Economic Sciences",
+    "name": "Friedrich Hayek"
+  },
+  {
+    "year": 1975,
+    "category": "Physics",
+    "name": "Aage Bohr"
+  },
+  {
+    "year": 1975,
+    "category": "Physics",
+    "name": "Ben Roy Mottelson"
+  },
+  {
+    "year": 1975,
+    "category": "Physics",
+    "name": "James Rainwater"
+  },
+  {
+    "year": 1975,
+    "category": "Chemistry",
+    "name": "John Cornforth"
+  },
+  {
+    "year": 1975,
+    "category": "Chemistry",
+    "name": "Vladimir Prelog"
+  },
+  {
+    "year": 1975,
+    "category": "Physiology or Medicine",
+    "name": "David Baltimore"
+  },
+  {
+    "year": 1975,
+    "category": "Physiology or Medicine",
+    "name": "Renato Dulbecco"
+  },
+  {
+    "year": 1975,
+    "category": "Physiology or Medicine",
+    "name": "Howard Martin Temin"
+  },
+  {
+    "year": 1975,
+    "category": "Literature",
+    "name": "Eugenio Montale"
+  },
+  {
+    "year": 1975,
+    "category": "Peace",
+    "name": "Andrei Sakharov"
+  },
+  {
+    "year": 1975,
+    "category": "Economic Sciences",
+    "name": "Leonid Kantorovich"
+  },
+  {
+    "year": 1975,
+    "category": "Economic Sciences",
+    "name": "Tjalling Koopmans"
+  },
+  {
+    "year": 1976,
+    "category": "Physics",
+    "name": "Burton Richter"
+  },
+  {
+    "year": 1976,
+    "category": "Physics",
+    "name": "Samuel C. C. Ting"
+  },
+  {
+    "year": 1976,
+    "category": "Chemistry",
+    "name": "William Lipscomb"
+  },
+  {
+    "year": 1976,
+    "category": "Physiology or Medicine",
+    "name": "Baruch Samuel Blumberg"
+  },
+  {
+    "year": 1976,
+    "category": "Physiology or Medicine",
+    "name": "Daniel Carleton Gajdusek"
+  },
+  {
+    "year": 1976,
+    "category": "Literature",
+    "name": "Saul Bellow"
+  },
+  {
+    "year": 1976,
+    "category": "Peace",
+    "name": "Betty Williams"
+  },
+  {
+    "year": 1976,
+    "category": "Peace",
+    "name": "Mairead Maguire"
+  },
+  {
+    "year": 1976,
+    "category": "Economic Sciences",
+    "name": "Milton Friedman"
+  },
+  {
+    "year": 1977,
+    "category": "Physics",
+    "name": "Philip W. Anderson"
+  },
+  {
+    "year": 1977,
+    "category": "Physics",
+    "name": "Nevill Francis Mott"
+  },
+  {
+    "year": 1977,
+    "category": "Physics",
+    "name": "John Hasbrouck Van Vleck"
+  },
+  {
+    "year": 1977,
+    "category": "Chemistry",
+    "name": "Ilya Prigogine"
+  },
+  {
+    "year": 1977,
+    "category": "Physiology or Medicine",
+    "name": "Roger Guillemin"
+  },
+  {
+    "year": 1977,
+    "category": "Physiology or Medicine",
+    "name": "Andrew Schally"
+  },
+  {
+    "year": 1977,
+    "category": "Physiology or Medicine",
+    "name": "Rosalyn Sussman Yalow"
+  },
+  {
+    "year": 1977,
+    "category": "Literature",
+    "name": "Vicente Aleixandre"
+  },
+  {
+    "year": 1977,
+    "category": "Peace",
+    "name": "Amnesty International"
+  },
+  {
+    "year": 1977,
+    "category": "Economic Sciences",
+    "name": "Bertil Ohlin"
+  },
+  {
+    "year": 1977,
+    "category": "Economic Sciences",
+    "name": "James Meade"
+  },
+  {
+    "year": 1978,
+    "category": "Physics",
+    "name": "Pyotr Kapitsa"
+  },
+  {
+    "year": 1978,
+    "category": "Physics",
+    "name": "Arno Allan Penzias"
+  },
+  {
+    "year": 1978,
+    "category": "Physics",
+    "name": "Robert Woodrow Wilson"
+  },
+  {
+    "year": 1978,
+    "category": "Chemistry",
+    "name": "Peter D. Mitchell"
+  },
+  {
+    "year": 1978,
+    "category": "Physiology or Medicine",
+    "name": "Werner Arber"
+  },
+  {
+    "year": 1978,
+    "category": "Physiology or Medicine",
+    "name": "Daniel Nathans"
+  },
+  {
+    "year": 1978,
+    "category": "Physiology or Medicine",
+    "name": "Hamilton O. Smith"
+  },
+  {
+    "year": 1978,
+    "category": "Literature",
+    "name": "Isaac Bashevis Singer"
+  },
+  {
+    "year": 1978,
+    "category": "Peace",
+    "name": "Anwar Sadat"
+  },
+  {
+    "year": 1978,
+    "category": "Peace",
+    "name": "Menachem Begin"
+  },
+  {
+    "year": 1978,
+    "category": "Economic Sciences",
+    "name": "Herbert A. Simon"
+  },
+  {
+    "year": 1979,
+    "category": "Physics",
+    "name": "Sheldon Glashow"
+  },
+  {
+    "year": 1979,
+    "category": "Physics",
+    "name": "Abdus Salam"
+  },
+  {
+    "year": 1979,
+    "category": "Physics",
+    "name": "Steven Weinberg"
+  },
+  {
+    "year": 1979,
+    "category": "Chemistry",
+    "name": "Herbert C. Brown"
+  },
+  {
+    "year": 1979,
+    "category": "Chemistry",
+    "name": "Georg Wittig"
+  },
+  {
+    "year": 1979,
+    "category": "Physiology or Medicine",
+    "name": "Allan McLeod Cormack"
+  },
+  {
+    "year": 1979,
+    "category": "Physiology or Medicine",
+    "name": "Godfrey Hounsfield"
+  },
+  {
+    "year": 1979,
+    "category": "Literature",
+    "name": "Odysseas Elytis"
+  },
+  {
+    "year": 1979,
+    "category": "Peace",
+    "name": "Mother Teresa"
+  },
+  {
+    "year": 1979,
+    "category": "Economic Sciences",
+    "name": "Theodore Schultz"
+  },
+  {
+    "year": 1979,
+    "category": "Economic Sciences",
+    "name": "W. Arthur Lewis"
+  },
+  {
+    "year": 1980,
+    "category": "Physics",
+    "name": "James Cronin"
+  },
+  {
+    "year": 1980,
+    "category": "Physics",
+    "name": "Val Logsdon Fitch"
+  },
+  {
+    "year": 1980,
+    "category": "Chemistry",
+    "name": "Paul Berg"
+  },
+  {
+    "year": 1980,
+    "category": "Chemistry",
+    "name": "Walter Gilbert"
+  },
+  {
+    "year": 1980,
+    "category": "Chemistry",
+    "name": "Frederick Sanger"
+  },
+  {
+    "year": 1980,
+    "category": "Physiology or Medicine",
+    "name": "Baruj Benacerraf"
+  },
+  {
+    "year": 1980,
+    "category": "Physiology or Medicine",
+    "name": "Jean Dausset"
+  },
+  {
+    "year": 1980,
+    "category": "Physiology or Medicine",
+    "name": "George Davis Snell"
+  },
+  {
+    "year": 1980,
+    "category": "Literature",
+    "name": "Czesław Miłosz"
+  },
+  {
+    "year": 1980,
+    "category": "Peace",
+    "name": "Adolfo Pérez Esquivel"
+  },
+  {
+    "year": 1980,
+    "category": "Economic Sciences",
+    "name": "Lawrence Klein"
+  },
+  {
+    "year": 1981,
+    "category": "Physics",
+    "name": "Nicolaas Bloembergen"
+  },
+  {
+    "year": 1981,
+    "category": "Physics",
+    "name": "Arthur Leonard Schawlow"
+  },
+  {
+    "year": 1981,
+    "category": "Physics",
+    "name": "Kai Siegbahn"
+  },
+  {
+    "year": 1981,
+    "category": "Chemistry",
+    "name": "Kenichi Fukui"
+  },
+  {
+    "year": 1981,
+    "category": "Chemistry",
+    "name": "Roald Hoffmann"
+  },
+  {
+    "year": 1981,
+    "category": "Physiology or Medicine",
+    "name": "Roger Wolcott Sperry"
+  },
+  {
+    "year": 1981,
+    "category": "Physiology or Medicine",
+    "name": "David H. Hubel"
+  },
+  {
+    "year": 1981,
+    "category": "Physiology or Medicine",
+    "name": "Torsten Wiesel"
+  },
+  {
+    "year": 1981,
+    "category": "Literature",
+    "name": "Elias Canetti"
+  },
+  {
+    "year": 1981,
+    "category": "Peace",
+    "name": "United Nations High Commissioner for Refugees"
+  },
+  {
+    "year": 1981,
+    "category": "Economic Sciences",
+    "name": "James Tobin"
+  },
+  {
+    "year": 1982,
+    "category": "Physics",
+    "name": "Kenneth G. Wilson"
+  },
+  {
+    "year": 1982,
+    "category": "Chemistry",
+    "name": "Aaron Klug"
+  },
+  {
+    "year": 1982,
+    "category": "Physiology or Medicine",
+    "name": "Sune Bergström"
+  },
+  {
+    "year": 1982,
+    "category": "Physiology or Medicine",
+    "name": "Bengt I. Samuelsson"
+  },
+  {
+    "year": 1982,
+    "category": "Physiology or Medicine",
+    "name": "John Vane"
+  },
+  {
+    "year": 1982,
+    "category": "Literature",
+    "name": "Gabriel García Márquez"
+  },
+  {
+    "year": 1982,
+    "category": "Peace",
+    "name": "Alva Myrdal"
+  },
+  {
+    "year": 1982,
+    "category": "Peace",
+    "name": "Alfonso García Robles"
+  },
+  {
+    "year": 1982,
+    "category": "Economic Sciences",
+    "name": "George Stigler"
+  },
+  {
+    "year": 1983,
+    "category": "Physics",
+    "name": "Subrahmanyan Chandrasekhar"
+  },
+  {
+    "year": 1983,
+    "category": "Physics",
+    "name": "William Alfred Fowler"
+  },
+  {
+    "year": 1983,
+    "category": "Chemistry",
+    "name": "Henry Taube"
+  },
+  {
+    "year": 1983,
+    "category": "Physiology or Medicine",
+    "name": "Barbara McClintock"
+  },
+  {
+    "year": 1983,
+    "category": "Literature",
+    "name": "William Golding"
+  },
+  {
+    "year": 1983,
+    "category": "Peace",
+    "name": "Lech Wałęsa"
+  },
+  {
+    "year": 1983,
+    "category": "Economic Sciences",
+    "name": "Gérard Debreu"
+  },
+  {
+    "year": 1984,
+    "category": "Physics",
+    "name": "Carlo Rubbia"
+  },
+  {
+    "year": 1984,
+    "category": "Physics",
+    "name": "Simon van der Meer"
+  },
+  {
+    "year": 1984,
+    "category": "Chemistry",
+    "name": "Robert Bruce Merrifield"
+  },
+  {
+    "year": 1984,
+    "category": "Physiology or Medicine",
+    "name": "Niels Kaj Jerne"
+  },
+  {
+    "year": 1984,
+    "category": "Physiology or Medicine",
+    "name": "Georges J. F. Köhler"
+  },
+  {
+    "year": 1984,
+    "category": "Physiology or Medicine",
+    "name": "César Milstein"
+  },
+  {
+    "year": 1984,
+    "category": "Literature",
+    "name": "Jaroslav Seifert"
+  },
+  {
+    "year": 1984,
+    "category": "Peace",
+    "name": "Desmond Tutu"
+  },
+  {
+    "year": 1984,
+    "category": "Economic Sciences",
+    "name": "Richard Stone"
+  },
+  {
+    "year": 1985,
+    "category": "Physics",
+    "name": "Klaus von Klitzing"
+  },
+  {
+    "year": 1985,
+    "category": "Chemistry",
+    "name": "Herbert A. Hauptman"
+  },
+  {
+    "year": 1985,
+    "category": "Chemistry",
+    "name": "Jerome Karle"
+  },
+  {
+    "year": 1985,
+    "category": "Physiology or Medicine",
+    "name": "Michael Stuart Brown"
+  },
+  {
+    "year": 1985,
+    "category": "Physiology or Medicine",
+    "name": "Joseph L. Goldstein"
+  },
+  {
+    "year": 1985,
+    "category": "Literature",
+    "name": "Claude Simon"
+  },
+  {
+    "year": 1985,
+    "category": "Peace",
+    "name": "International Physicians for the Prevention of Nuclear War"
+  },
+  {
+    "year": 1985,
+    "category": "Economic Sciences",
+    "name": "Franco Modigliani"
+  },
+  {
+    "year": 1986,
+    "category": "Physics",
+    "name": "Ernst Ruska"
+  },
+  {
+    "year": 1986,
+    "category": "Physics",
+    "name": "Gerd Binnig"
+  },
+  {
+    "year": 1986,
+    "category": "Physics",
+    "name": "Heinrich Rohrer"
+  },
+  {
+    "year": 1986,
+    "category": "Chemistry",
+    "name": "Dudley R. Herschbach"
+  },
+  {
+    "year": 1986,
+    "category": "Chemistry",
+    "name": "Yuan T. Lee"
+  },
+  {
+    "year": 1986,
+    "category": "Chemistry",
+    "name": "John Polanyi"
+  },
+  {
+    "year": 1986,
+    "category": "Physiology or Medicine",
+    "name": "Stanley Cohen"
+  },
+  {
+    "year": 1986,
+    "category": "Physiology or Medicine",
+    "name": "Rita Levi-Montalcini"
+  },
+  {
+    "year": 1986,
+    "category": "Literature",
+    "name": "Wole Soyinka"
+  },
+  {
+    "year": 1986,
+    "category": "Peace",
+    "name": "Elie Wiesel"
+  },
+  {
+    "year": 1986,
+    "category": "Economic Sciences",
+    "name": "James M. Buchanan"
+  },
+  {
+    "year": 1987,
+    "category": "Physics",
+    "name": "Georg Bednorz"
+  },
+  {
+    "year": 1987,
+    "category": "Physics",
+    "name": "K. Alex Müller"
+  },
+  {
+    "year": 1987,
+    "category": "Chemistry",
+    "name": "Donald J. Cram"
+  },
+  {
+    "year": 1987,
+    "category": "Chemistry",
+    "name": "Jean-Marie Lehn"
+  },
+  {
+    "year": 1987,
+    "category": "Chemistry",
+    "name": "Charles J. Pedersen"
+  },
+  {
+    "year": 1987,
+    "category": "Physiology or Medicine",
+    "name": "Susumu Tonegawa"
+  },
+  {
+    "year": 1987,
+    "category": "Literature",
+    "name": "Joseph Brodsky"
+  },
+  {
+    "year": 1987,
+    "category": "Peace",
+    "name": "Óscar Arias"
+  },
+  {
+    "year": 1987,
+    "category": "Economic Sciences",
+    "name": "Robert Solow"
+  },
+  {
+    "year": 1988,
+    "category": "Physics",
+    "name": "Leon M. Lederman"
+  },
+  {
+    "year": 1988,
+    "category": "Physics",
+    "name": "Melvin Schwartz"
+  },
+  {
+    "year": 1988,
+    "category": "Physics",
+    "name": "Jack Steinberger"
+  },
+  {
+    "year": 1988,
+    "category": "Chemistry",
+    "name": "Johann Deisenhofer"
+  },
+  {
+    "year": 1988,
+    "category": "Chemistry",
+    "name": "Robert Huber"
+  },
+  {
+    "year": 1988,
+    "category": "Chemistry",
+    "name": "Hartmut Michel"
+  },
+  {
+    "year": 1988,
+    "category": "Physiology or Medicine",
+    "name": "James W. Black"
+  },
+  {
+    "year": 1988,
+    "category": "Physiology or Medicine",
+    "name": "Gertrude B. Elion"
+  },
+  {
+    "year": 1988,
+    "category": "Physiology or Medicine",
+    "name": "George H. Hitchings"
+  },
+  {
+    "year": 1988,
+    "category": "Literature",
+    "name": "Naguib Mahfouz"
+  },
+  {
+    "year": 1988,
+    "category": "Peace",
+    "name": "United Nations peacekeeping forces"
+  },
+  {
+    "year": 1988,
+    "category": "Economic Sciences",
+    "name": "Maurice Allais"
+  },
+  {
+    "year": 1989,
+    "category": "Physics",
+    "name": "Norman Ramsey Jr."
+  },
+  {
+    "year": 1989,
+    "category": "Physics",
+    "name": "Hans Georg Dehmelt"
+  },
+  {
+    "year": 1989,
+    "category": "Physics",
+    "name": "Wolfgang Paul"
+  },
+  {
+    "year": 1989,
+    "category": "Chemistry",
+    "name": "Sidney Altman"
+  },
+  {
+    "year": 1989,
+    "category": "Chemistry",
+    "name": "Thomas Cech"
+  },
+  {
+    "year": 1989,
+    "category": "Physiology or Medicine",
+    "name": "J. Michael Bishop"
+  },
+  {
+    "year": 1989,
+    "category": "Physiology or Medicine",
+    "name": "Harold E. Varmus"
+  },
+  {
+    "year": 1989,
+    "category": "Literature",
+    "name": "Camilo José Cela"
+  },
+  {
+    "year": 1989,
+    "category": "Peace",
+    "name": "Tenzin Gyatso (The 14th Dalai Lama)"
+  },
+  {
+    "year": 1989,
+    "category": "Economic Sciences",
+    "name": "Trygve Haavelmo"
+  },
+  {
+    "year": 1990,
+    "category": "Physics",
+    "name": "Jerome Isaac Friedman"
+  },
+  {
+    "year": 1990,
+    "category": "Physics",
+    "name": "Henry Way Kendall"
+  },
+  {
+    "year": 1990,
+    "category": "Physics",
+    "name": "Richard E. Taylor"
+  },
+  {
+    "year": 1990,
+    "category": "Chemistry",
+    "name": "Elias James Corey"
+  },
+  {
+    "year": 1990,
+    "category": "Physiology or Medicine",
+    "name": "Joseph Murray"
+  },
+  {
+    "year": 1990,
+    "category": "Physiology or Medicine",
+    "name": "E. Donnall Thomas"
+  },
+  {
+    "year": 1990,
+    "category": "Literature",
+    "name": "Octavio Paz"
+  },
+  {
+    "year": 1990,
+    "category": "Peace",
+    "name": "Mikhail Gorbachev"
+  },
+  {
+    "year": 1990,
+    "category": "Economic Sciences",
+    "name": "Harry Markowitz"
+  },
+  {
+    "year": 1990,
+    "category": "Economic Sciences",
+    "name": "Merton Miller"
+  },
+  {
+    "year": 1990,
+    "category": "Economic Sciences",
+    "name": "William F. Sharpe"
+  },
+  {
+    "year": 1991,
+    "category": "Physics",
+    "name": "Pierre-Gilles de Gennes"
+  },
+  {
+    "year": 1991,
+    "category": "Chemistry",
+    "name": "Richard R. Ernst"
+  },
+  {
+    "year": 1991,
+    "category": "Physiology or Medicine",
+    "name": "Erwin Neher"
+  },
+  {
+    "year": 1991,
+    "category": "Physiology or Medicine",
+    "name": "Bert Sakmann"
+  },
+  {
+    "year": 1991,
+    "category": "Literature",
+    "name": "Nadine Gordimer"
+  },
+  {
+    "year": 1991,
+    "category": "Peace",
+    "name": "Aung San Suu Kyi"
+  },
+  {
+    "year": 1991,
+    "category": "Economic Sciences",
+    "name": "Ronald Coase"
+  },
+  {
+    "year": 1992,
+    "category": "Physics",
+    "name": "Georges Charpak"
+  },
+  {
+    "year": 1992,
+    "category": "Chemistry",
+    "name": "Rudolph A. Marcus"
+  },
+  {
+    "year": 1992,
+    "category": "Physiology or Medicine",
+    "name": "Edmond H. Fischer"
+  },
+  {
+    "year": 1992,
+    "category": "Physiology or Medicine",
+    "name": "Edwin G. Krebs"
+  },
+  {
+    "year": 1992,
+    "category": "Literature",
+    "name": "Derek Walcott"
+  },
+  {
+    "year": 1992,
+    "category": "Peace",
+    "name": "Rigoberta Menchú"
+  },
+  {
+    "year": 1992,
+    "category": "Economic Sciences",
+    "name": "Gary Becker"
+  },
+  {
+    "year": 1993,
+    "category": "Physics",
+    "name": "Russell Alan Hulse"
+  },
+  {
+    "year": 1993,
+    "category": "Physics",
+    "name": "Joseph Hooton Taylor Jr."
+  },
+  {
+    "year": 1993,
+    "category": "Chemistry",
+    "name": "Kary Mullis"
+  },
+  {
+    "year": 1993,
+    "category": "Chemistry",
+    "name": "Michael Smith"
+  },
+  {
+    "year": 1993,
+    "category": "Physiology or Medicine",
+    "name": "Richard J. Roberts"
+  },
+  {
+    "year": 1993,
+    "category": "Physiology or Medicine",
+    "name": "Phillip Allen Sharp"
+  },
+  {
+    "year": 1993,
+    "category": "Literature",
+    "name": "Toni Morrison"
+  },
+  {
+    "year": 1993,
+    "category": "Peace",
+    "name": "Nelson Mandela"
+  },
+  {
+    "year": 1993,
+    "category": "Peace",
+    "name": "F. W. de Klerk"
+  },
+  {
+    "year": 1993,
+    "category": "Economic Sciences",
+    "name": "Robert Fogel"
+  },
+  {
+    "year": 1993,
+    "category": "Economic Sciences",
+    "name": "Douglass North"
+  },
+  {
+    "year": 1994,
+    "category": "Physics",
+    "name": "Bertram Brockhouse"
+  },
+  {
+    "year": 1994,
+    "category": "Physics",
+    "name": "Clifford Shull"
+  },
+  {
+    "year": 1994,
+    "category": "Chemistry",
+    "name": "George Andrew Olah"
+  },
+  {
+    "year": 1994,
+    "category": "Physiology or Medicine",
+    "name": "Alfred G. Gilman"
+  },
+  {
+    "year": 1994,
+    "category": "Physiology or Medicine",
+    "name": "Martin Rodbell"
+  },
+  {
+    "year": 1994,
+    "category": "Literature",
+    "name": "Kenzaburō Ōe"
+  },
+  {
+    "year": 1994,
+    "category": "Peace",
+    "name": "Yasser Arafat"
+  },
+  {
+    "year": 1994,
+    "category": "Peace",
+    "name": "Shimon Peres"
+  },
+  {
+    "year": 1994,
+    "category": "Peace",
+    "name": "Yitzhak Rabin"
+  },
+  {
+    "year": 1994,
+    "category": "Economic Sciences",
+    "name": "John Harsanyi"
+  },
+  {
+    "year": 1994,
+    "category": "Economic Sciences",
+    "name": "John Forbes Nash Jr."
+  },
+  {
+    "year": 1994,
+    "category": "Economic Sciences",
+    "name": "Reinhard Selten"
+  },
+  {
+    "year": 1995,
+    "category": "Physics",
+    "name": "Martin Lewis Perl"
+  },
+  {
+    "year": 1995,
+    "category": "Physics",
+    "name": "Frederick Reines"
+  },
+  {
+    "year": 1995,
+    "category": "Chemistry",
+    "name": "Paul J. Crutzen"
+  },
+  {
+    "year": 1995,
+    "category": "Chemistry",
+    "name": "Mario J. Molina"
+  },
+  {
+    "year": 1995,
+    "category": "Chemistry",
+    "name": "F. Sherwood Rowland"
+  },
+  {
+    "year": 1995,
+    "category": "Physiology or Medicine",
+    "name": "Edward B. Lewis"
+  },
+  {
+    "year": 1995,
+    "category": "Physiology or Medicine",
+    "name": "Christiane Nüsslein-Volhard"
+  },
+  {
+    "year": 1995,
+    "category": "Physiology or Medicine",
+    "name": "Eric F. Wieschaus"
+  },
+  {
+    "year": 1995,
+    "category": "Literature",
+    "name": "Seamus Heaney"
+  },
+  {
+    "year": 1995,
+    "category": "Peace",
+    "name": "Joseph Rotblat"
+  },
+  {
+    "year": 1995,
+    "category": "Peace",
+    "name": "Pugwash Conferences on Science and World Affairs"
+  },
+  {
+    "year": 1995,
+    "category": "Economic Sciences",
+    "name": "Robert Lucas Jr."
+  },
+  {
+    "year": 1996,
+    "category": "Physics",
+    "name": "David Lee"
+  },
+  {
+    "year": 1996,
+    "category": "Physics",
+    "name": "Douglas Osheroff"
+  },
+  {
+    "year": 1996,
+    "category": "Physics",
+    "name": "Robert Coleman Richardson"
+  },
+  {
+    "year": 1996,
+    "category": "Chemistry",
+    "name": "Robert Curl"
+  },
+  {
+    "year": 1996,
+    "category": "Chemistry",
+    "name": "Harry Kroto"
+  },
+  {
+    "year": 1996,
+    "category": "Chemistry",
+    "name": "Richard Smalley"
+  },
+  {
+    "year": 1996,
+    "category": "Physiology or Medicine",
+    "name": "Peter C. Doherty"
+  },
+  {
+    "year": 1996,
+    "category": "Physiology or Medicine",
+    "name": "Rolf M. Zinkernagel"
+  },
+  {
+    "year": 1996,
+    "category": "Literature",
+    "name": "Wisława Szymborska"
+  },
+  {
+    "year": 1996,
+    "category": "Peace",
+    "name": "Carlos Filipe Ximenes Belo"
+  },
+  {
+    "year": 1996,
+    "category": "Peace",
+    "name": "José Ramos-Horta"
+  },
+  {
+    "year": 1996,
+    "category": "Economic Sciences",
+    "name": "James Mirrlees"
+  },
+  {
+    "year": 1996,
+    "category": "Economic Sciences",
+    "name": "William Vickrey"
+  },
+  {
+    "year": 1997,
+    "category": "Physics",
+    "name": "Steven Chu"
+  },
+  {
+    "year": 1997,
+    "category": "Physics",
+    "name": "Claude Cohen-Tannoudji"
+  },
+  {
+    "year": 1997,
+    "category": "Physics",
+    "name": "William Daniel Phillips"
+  },
+  {
+    "year": 1997,
+    "category": "Chemistry",
+    "name": "Paul D. Boyer"
+  },
+  {
+    "year": 1997,
+    "category": "Chemistry",
+    "name": "John E. Walker"
+  },
+  {
+    "year": 1997,
+    "category": "Chemistry",
+    "name": "Jens Christian Skou"
+  },
+  {
+    "year": 1997,
+    "category": "Physiology or Medicine",
+    "name": "Stanley B. Prusiner"
+  },
+  {
+    "year": 1997,
+    "category": "Literature",
+    "name": "Dario Fo"
+  },
+  {
+    "year": 1997,
+    "category": "Peace",
+    "name": "International Campaign to Ban Landmines"
+  },
+  {
+    "year": 1997,
+    "category": "Peace",
+    "name": "Jody Williams"
+  },
+  {
+    "year": 1997,
+    "category": "Economic Sciences",
+    "name": "Robert C. Merton"
+  },
+  {
+    "year": 1997,
+    "category": "Economic Sciences",
+    "name": "Myron Scholes"
+  },
+  {
+    "year": 1998,
+    "category": "Physics",
+    "name": "Robert B. Laughlin"
+  },
+  {
+    "year": 1998,
+    "category": "Physics",
+    "name": "Horst Ludwig Störmer"
+  },
+  {
+    "year": 1998,
+    "category": "Physics",
+    "name": "Daniel C. Tsui"
+  },
+  {
+    "year": 1998,
+    "category": "Chemistry",
+    "name": "Walter Kohn"
+  },
+  {
+    "year": 1998,
+    "category": "Chemistry",
+    "name": "John Pople"
+  },
+  {
+    "year": 1998,
+    "category": "Physiology or Medicine",
+    "name": "Robert F. Furchgott"
+  },
+  {
+    "year": 1998,
+    "category": "Physiology or Medicine",
+    "name": "Louis Ignarro"
+  },
+  {
+    "year": 1998,
+    "category": "Physiology or Medicine",
+    "name": "Ferid Murad"
+  },
+  {
+    "year": 1998,
+    "category": "Literature",
+    "name": "José Saramago"
+  },
+  {
+    "year": 1998,
+    "category": "Peace",
+    "name": "John Hume"
+  },
+  {
+    "year": 1998,
+    "category": "Peace",
+    "name": "David Trimble"
+  },
+  {
+    "year": 1998,
+    "category": "Economic Sciences",
+    "name": "Amartya Sen"
+  },
+  {
+    "year": 1999,
+    "category": "Physics",
+    "name": "Gerard 't Hooft"
+  },
+  {
+    "year": 1999,
+    "category": "Physics",
+    "name": "Martinus J. G. Veltman"
+  },
+  {
+    "year": 1999,
+    "category": "Chemistry",
+    "name": "Ahmed Zewail"
+  },
+  {
+    "year": 1999,
+    "category": "Physiology or Medicine",
+    "name": "Günter Blobel"
+  },
+  {
+    "year": 1999,
+    "category": "Literature",
+    "name": "Günter Grass"
+  },
+  {
+    "year": 1999,
+    "category": "Peace",
+    "name": "Médecins Sans Frontières"
+  },
+  {
+    "year": 1999,
+    "category": "Economic Sciences",
+    "name": "Robert Mundell"
+  },
+  {
+    "year": 2000,
+    "category": "Physics",
+    "name": "Jack Kilby"
+  },
+  {
+    "year": 2000,
+    "category": "Physics",
+    "name": "Zhores Alferov"
+  },
+  {
+    "year": 2000,
+    "category": "Physics",
+    "name": "Herbert Kroemer"
+  },
+  {
+    "year": 2000,
+    "category": "Chemistry",
+    "name": "Alan J. Heeger"
+  },
+  {
+    "year": 2000,
+    "category": "Chemistry",
+    "name": "Alan MacDiarmid"
+  },
+  {
+    "year": 2000,
+    "category": "Chemistry",
+    "name": "Hideki Shirakawa"
+  },
+  {
+    "year": 2000,
+    "category": "Physiology or Medicine",
+    "name": "Arvid Carlsson"
+  },
+  {
+    "year": 2000,
+    "category": "Physiology or Medicine",
+    "name": "Paul Greengard"
+  },
+  {
+    "year": 2000,
+    "category": "Physiology or Medicine",
+    "name": "Eric Kandel"
+  },
+  {
+    "year": 2000,
+    "category": "Literature",
+    "name": "Gao Xingjian"
+  },
+  {
+    "year": 2000,
+    "category": "Peace",
+    "name": "Kim Dae-jung"
+  },
+  {
+    "year": 2000,
+    "category": "Economic Sciences",
+    "name": "James Heckman"
+  },
+  {
+    "year": 2000,
+    "category": "Economic Sciences",
+    "name": "Daniel McFadden"
+  },
+  {
+    "year": 2001,
+    "category": "Physics",
+    "name": "Eric Allin Cornell"
+  },
+  {
+    "year": 2001,
+    "category": "Physics",
+    "name": "Wolfgang Ketterle"
+  },
+  {
+    "year": 2001,
+    "category": "Physics",
+    "name": "Carl Wieman"
+  },
+  {
+    "year": 2001,
+    "category": "Chemistry",
+    "name": "William Standish Knowles"
+  },
+  {
+    "year": 2001,
+    "category": "Chemistry",
+    "name": "Ryōji Noyori"
+  },
+  {
+    "year": 2001,
+    "category": "Chemistry",
+    "name": "Karl Barry Sharpless"
+  },
+  {
+    "year": 2001,
+    "category": "Physiology or Medicine",
+    "name": "Leland H. Hartwell"
+  },
+  {
+    "year": 2001,
+    "category": "Physiology or Medicine",
+    "name": "Tim Hunt"
+  },
+  {
+    "year": 2001,
+    "category": "Physiology or Medicine",
+    "name": "Paul Nurse"
+  },
+  {
+    "year": 2001,
+    "category": "Literature",
+    "name": "V. S. Naipaul"
+  },
+  {
+    "year": 2001,
+    "category": "Peace",
+    "name": "United Nations"
+  },
+  {
+    "year": 2001,
+    "category": "Peace",
+    "name": "Kofi Annan"
+  },
+  {
+    "year": 2001,
+    "category": "Economic Sciences",
+    "name": "George Akerlof"
+  },
+  {
+    "year": 2001,
+    "category": "Economic Sciences",
+    "name": "Michael Spence"
+  },
+  {
+    "year": 2001,
+    "category": "Economic Sciences",
+    "name": "Joseph Stiglitz"
+  },
+  {
+    "year": 2002,
+    "category": "Physics",
+    "name": "Riccardo Giacconi"
+  },
+  {
+    "year": 2002,
+    "category": "Physics",
+    "name": "Raymond Davis Jr."
+  },
+  {
+    "year": 2002,
+    "category": "Physics",
+    "name": "Masatoshi Koshiba"
+  },
+  {
+    "year": 2002,
+    "category": "Chemistry",
+    "name": "John B. Fenn"
+  },
+  {
+    "year": 2002,
+    "category": "Chemistry",
+    "name": "Koichi Tanaka"
+  },
+  {
+    "year": 2002,
+    "category": "Chemistry",
+    "name": "Kurt Wüthrich"
+  },
+  {
+    "year": 2002,
+    "category": "Physiology or Medicine",
+    "name": "Sydney Brenner"
+  },
+  {
+    "year": 2002,
+    "category": "Physiology or Medicine",
+    "name": "H. Robert Horvitz"
+  },
+  {
+    "year": 2002,
+    "category": "Physiology or Medicine",
+    "name": "John Sulston"
+  },
+  {
+    "year": 2002,
+    "category": "Literature",
+    "name": "Imre Kertész"
+  },
+  {
+    "year": 2002,
+    "category": "Peace",
+    "name": "Jimmy Carter"
+  },
+  {
+    "year": 2002,
+    "category": "Economic Sciences",
+    "name": "Daniel Kahneman"
+  },
+  {
+    "year": 2002,
+    "category": "Economic Sciences",
+    "name": "Vernon L. Smith"
+  },
+  {
+    "year": 2003,
+    "category": "Physics",
+    "name": "Alexei Abrikosov"
+  },
+  {
+    "year": 2003,
+    "category": "Physics",
+    "name": "Vitaly Ginzburg"
+  },
+  {
+    "year": 2003,
+    "category": "Physics",
+    "name": "Anthony James Leggett"
+  },
+  {
+    "year": 2003,
+    "category": "Chemistry",
+    "name": "Peter Agre"
+  },
+  {
+    "year": 2003,
+    "category": "Chemistry",
+    "name": "Roderick MacKinnon"
+  },
+  {
+    "year": 2003,
+    "category": "Physiology or Medicine",
+    "name": "Paul Lauterbur"
+  },
+  {
+    "year": 2003,
+    "category": "Physiology or Medicine",
+    "name": "Peter Mansfield"
+  },
+  {
+    "year": 2003,
+    "category": "Literature",
+    "name": "J. M. Coetzee"
+  },
+  {
+    "year": 2003,
+    "category": "Peace",
+    "name": "Shirin Ebadi"
+  },
+  {
+    "year": 2003,
+    "category": "Economic Sciences",
+    "name": "Robert F. Engle"
+  },
+  {
+    "year": 2003,
+    "category": "Economic Sciences",
+    "name": "Clive Granger"
+  },
+  {
+    "year": 2004,
+    "category": "Physics",
+    "name": "David Gross"
+  },
+  {
+    "year": 2004,
+    "category": "Physics",
+    "name": "Hugh David Politzer"
+  },
+  {
+    "year": 2004,
+    "category": "Physics",
+    "name": "Frank Wilczek"
+  },
+  {
+    "year": 2004,
+    "category": "Chemistry",
+    "name": "Aaron Ciechanover"
+  },
+  {
+    "year": 2004,
+    "category": "Chemistry",
+    "name": "Avram Hershko"
+  },
+  {
+    "year": 2004,
+    "category": "Chemistry",
+    "name": "Irwin Rose"
+  },
+  {
+    "year": 2004,
+    "category": "Physiology or Medicine",
+    "name": "Richard Axel"
+  },
+  {
+    "year": 2004,
+    "category": "Physiology or Medicine",
+    "name": "Linda B. Buck"
+  },
+  {
+    "year": 2004,
+    "category": "Literature",
+    "name": "Elfriede Jelinek"
+  },
+  {
+    "year": 2004,
+    "category": "Peace",
+    "name": "Wangari Maathai"
+  },
+  {
+    "year": 2004,
+    "category": "Economic Sciences",
+    "name": "Finn E. Kydland"
+  },
+  {
+    "year": 2004,
+    "category": "Economic Sciences",
+    "name": "Edward C. Prescott"
+  },
+  {
+    "year": 2005,
+    "category": "Physics",
+    "name": "Roy J. Glauber"
+  },
+  {
+    "year": 2005,
+    "category": "Physics",
+    "name": "John L. Hall"
+  },
+  {
+    "year": 2005,
+    "category": "Physics",
+    "name": "Theodor W. Hänsch"
+  },
+  {
+    "year": 2005,
+    "category": "Chemistry",
+    "name": "Yves Chauvin"
+  },
+  {
+    "year": 2005,
+    "category": "Chemistry",
+    "name": "Robert H. Grubbs"
+  },
+  {
+    "year": 2005,
+    "category": "Chemistry",
+    "name": "Richard R. Schrock"
+  },
+  {
+    "year": 2005,
+    "category": "Physiology or Medicine",
+    "name": "Barry Marshall"
+  },
+  {
+    "year": 2005,
+    "category": "Physiology or Medicine",
+    "name": "Robin Warren"
+  },
+  {
+    "year": 2005,
+    "category": "Literature",
+    "name": "Harold Pinter"
+  },
+  {
+    "year": 2005,
+    "category": "Peace",
+    "name": "International Atomic Energy Agency"
+  },
+  {
+    "year": 2005,
+    "category": "Peace",
+    "name": "Mohamed ElBaradei"
+  },
+  {
+    "year": 2005,
+    "category": "Economic Sciences",
+    "name": "Robert Aumann"
+  },
+  {
+    "year": 2005,
+    "category": "Economic Sciences",
+    "name": "Thomas Schelling"
+  },
+  {
+    "year": 2006,
+    "category": "Physics",
+    "name": "John C. Mather"
+  },
+  {
+    "year": 2006,
+    "category": "Physics",
+    "name": "George Smoot"
+  },
+  {
+    "year": 2006,
+    "category": "Chemistry",
+    "name": "Roger D. Kornberg"
+  },
+  {
+    "year": 2006,
+    "category": "Physiology or Medicine",
+    "name": "Andrew Fire"
+  },
+  {
+    "year": 2006,
+    "category": "Physiology or Medicine",
+    "name": "Craig Mello"
+  },
+  {
+    "year": 2006,
+    "category": "Literature",
+    "name": "Orhan Pamuk"
+  },
+  {
+    "year": 2006,
+    "category": "Peace",
+    "name": "Muhammad Yunus"
+  },
+  {
+    "year": 2006,
+    "category": "Peace",
+    "name": "Grameen Bank"
+  },
+  {
+    "year": 2006,
+    "category": "Economic Sciences",
+    "name": "Edmund Phelps"
+  },
+  {
+    "year": 2007,
+    "category": "Physics",
+    "name": "Albert Fert"
+  },
+  {
+    "year": 2007,
+    "category": "Physics",
+    "name": "Peter Grünberg"
+  },
+  {
+    "year": 2007,
+    "category": "Chemistry",
+    "name": "Gerhard Ertl"
+  },
+  {
+    "year": 2007,
+    "category": "Physiology or Medicine",
+    "name": "Mario Capecchi"
+  },
+  {
+    "year": 2007,
+    "category": "Physiology or Medicine",
+    "name": "Martin Evans"
+  },
+  {
+    "year": 2007,
+    "category": "Physiology or Medicine",
+    "name": "Oliver Smithies"
+  },
+  {
+    "year": 2007,
+    "category": "Literature",
+    "name": "Doris Lessing"
+  },
+  {
+    "year": 2007,
+    "category": "Peace",
+    "name": "Intergovernmental Panel on Climate Change"
+  },
+  {
+    "year": 2007,
+    "category": "Peace",
+    "name": "Al Gore"
+  },
+  {
+    "year": 2007,
+    "category": "Economic Sciences",
+    "name": "Leonid Hurwicz"
+  },
+  {
+    "year": 2007,
+    "category": "Economic Sciences",
+    "name": "Eric Maskin"
+  },
+  {
+    "year": 2007,
+    "category": "Economic Sciences",
+    "name": "Roger Myerson"
+  },
+  {
+    "year": 2008,
+    "category": "Physics",
+    "name": "Yoichiro Nambu"
+  },
+  {
+    "year": 2008,
+    "category": "Physics",
+    "name": "Makoto Kobayashi"
+  },
+  {
+    "year": 2008,
+    "category": "Physics",
+    "name": "Toshihide Maskawa"
+  },
+  {
+    "year": 2008,
+    "category": "Chemistry",
+    "name": "Osamu Shimomura"
+  },
+  {
+    "year": 2008,
+    "category": "Chemistry",
+    "name": "Martin Chalfie"
+  },
+  {
+    "year": 2008,
+    "category": "Chemistry",
+    "name": "Roger Y. Tsien"
+  },
+  {
+    "year": 2008,
+    "category": "Physiology or Medicine",
+    "name": "Harald zur Hausen"
+  },
+  {
+    "year": 2008,
+    "category": "Physiology or Medicine",
+    "name": "Françoise Barré-Sinoussi"
+  },
+  {
+    "year": 2008,
+    "category": "Physiology or Medicine",
+    "name": "Luc Montagnier"
+  },
+  {
+    "year": 2008,
+    "category": "Literature",
+    "name": "J. M. G. Le Clézio"
+  },
+  {
+    "year": 2008,
+    "category": "Peace",
+    "name": "Martti Ahtisaari"
+  },
+  {
+    "year": 2008,
+    "category": "Economic Sciences",
+    "name": "Paul Krugman"
+  },
+  {
+    "year": 2009,
+    "category": "Physics",
+    "name": "Charles K. Kao"
+  },
+  {
+    "year": 2009,
+    "category": "Physics",
+    "name": "Willard S. Boyle"
+  },
+  {
+    "year": 2009,
+    "category": "Physics",
+    "name": "George E. Smith"
+  },
+  {
+    "year": 2009,
+    "category": "Chemistry",
+    "name": "Venkatraman Ramakrishnan"
+  },
+  {
+    "year": 2009,
+    "category": "Chemistry",
+    "name": "Thomas A. Steitz"
+  },
+  {
+    "year": 2009,
+    "category": "Chemistry",
+    "name": "Ada Yonath"
+  },
+  {
+    "year": 2009,
+    "category": "Physiology or Medicine",
+    "name": "Elizabeth Blackburn"
+  },
+  {
+    "year": 2009,
+    "category": "Physiology or Medicine",
+    "name": "Carol W. Greider"
+  },
+  {
+    "year": 2009,
+    "category": "Physiology or Medicine",
+    "name": "Jack W. Szostak"
+  },
+  {
+    "year": 2009,
+    "category": "Literature",
+    "name": "Herta Müller"
+  },
+  {
+    "year": 2009,
+    "category": "Peace",
+    "name": "Barack Obama"
+  },
+  {
+    "year": 2009,
+    "category": "Economic Sciences",
+    "name": "Elinor Ostrom"
+  },
+  {
+    "year": 2009,
+    "category": "Economic Sciences",
+    "name": "Oliver E. Williamson"
+  },
+  {
+    "year": 2010,
+    "category": "Physics",
+    "name": "Andre Geim"
+  },
+  {
+    "year": 2010,
+    "category": "Physics",
+    "name": "Konstantin Novoselov"
+  },
+  {
+    "year": 2010,
+    "category": "Chemistry",
+    "name": "Richard F. Heck"
+  },
+  {
+    "year": 2010,
+    "category": "Chemistry",
+    "name": "Ei-ichi Negishi"
+  },
+  {
+    "year": 2010,
+    "category": "Chemistry",
+    "name": "Akira Suzuki"
+  },
+  {
+    "year": 2010,
+    "category": "Physiology or Medicine",
+    "name": "Robert Edwards"
+  },
+  {
+    "year": 2010,
+    "category": "Literature",
+    "name": "Mario Vargas Llosa"
+  },
+  {
+    "year": 2010,
+    "category": "Peace",
+    "name": "Liu Xiaobo"
+  },
+  {
+    "year": 2010,
+    "category": "Economic Sciences",
+    "name": "Peter A. Diamond"
+  },
+  {
+    "year": 2010,
+    "category": "Economic Sciences",
+    "name": "Dale T. Mortensen"
+  },
+  {
+    "year": 2010,
+    "category": "Economic Sciences",
+    "name": "Christopher A. Pissarides"
+  },
+  {
+    "year": 2011,
+    "category": "Physics",
+    "name": "Saul Perlmutter"
+  },
+  {
+    "year": 2011,
+    "category": "Physics",
+    "name": "Adam Riess"
+  },
+  {
+    "year": 2011,
+    "category": "Physics",
+    "name": "Brian Schmidt"
+  },
+  {
+    "year": 2011,
+    "category": "Chemistry",
+    "name": "Dan Shechtman"
+  },
+  {
+    "year": 2011,
+    "category": "Physiology or Medicine",
+    "name": "Bruce Beutler"
+  },
+  {
+    "year": 2011,
+    "category": "Physiology or Medicine",
+    "name": "Jules A. Hoffmann"
+  },
+  {
+    "year": 2011,
+    "category": "Physiology or Medicine",
+    "name": "Ralph M. Steinman"
+  },
+  {
+    "year": 2011,
+    "category": "Literature",
+    "name": "Tomas Tranströmer"
+  },
+  {
+    "year": 2011,
+    "category": "Peace",
+    "name": "Ellen Johnson Sirleaf"
+  },
+  {
+    "year": 2011,
+    "category": "Peace",
+    "name": "Leymah Gbowee"
+  },
+  {
+    "year": 2011,
+    "category": "Peace",
+    "name": "Tawakel Karman"
+  },
+  {
+    "year": 2011,
+    "category": "Economic Sciences",
+    "name": "Thomas J. Sargent"
+  },
+  {
+    "year": 2011,
+    "category": "Economic Sciences",
+    "name": "Christopher A. Sims"
+  },
+  {
+    "year": 2012,
+    "category": "Physics",
+    "name": "Serge Haroche"
+  },
+  {
+    "year": 2012,
+    "category": "Physics",
+    "name": "David J. Wineland"
+  },
+  {
+    "year": 2012,
+    "category": "Chemistry",
+    "name": "Brian K. Kobilka"
+  },
+  {
+    "year": 2012,
+    "category": "Chemistry",
+    "name": "Robert J. Lefkowitz"
+  },
+  {
+    "year": 2012,
+    "category": "Physiology or Medicine",
+    "name": "John B. Gurdon"
+  },
+  {
+    "year": 2012,
+    "category": "Physiology or Medicine",
+    "name": "Shinya Yamanaka"
+  },
+  {
+    "year": 2012,
+    "category": "Literature",
+    "name": "Mo Yan"
+  },
+  {
+    "year": 2012,
+    "category": "Peace",
+    "name": "European Union"
+  },
+  {
+    "year": 2012,
+    "category": "Economic Sciences",
+    "name": "Alvin E. Roth"
+  },
+  {
+    "year": 2012,
+    "category": "Economic Sciences",
+    "name": "Lloyd S. Shapley"
+  },
+  {
+    "year": 2013,
+    "category": "Physics",
+    "name": "François Englert"
+  },
+  {
+    "year": 2013,
+    "category": "Physics",
+    "name": "Peter W. Higgs"
+  },
+  {
+    "year": 2013,
+    "category": "Chemistry",
+    "name": "Martin Karplus"
+  },
+  {
+    "year": 2013,
+    "category": "Chemistry",
+    "name": "Michael Levitt"
+  },
+  {
+    "year": 2013,
+    "category": "Chemistry",
+    "name": "Arieh Warshel"
+  },
+  {
+    "year": 2013,
+    "category": "Physiology or Medicine",
+    "name": "James E. Rothman"
+  },
+  {
+    "year": 2013,
+    "category": "Physiology or Medicine",
+    "name": "Randy W. Schekman"
+  },
+  {
+    "year": 2013,
+    "category": "Physiology or Medicine",
+    "name": "Thomas C. Südhof"
+  },
+  {
+    "year": 2013,
+    "category": "Literature",
+    "name": "Alice Munro"
+  },
+  {
+    "year": 2013,
+    "category": "Peace",
+    "name": "Organisation for the Prohibition of Chemical Weapons"
+  },
+  {
+    "year": 2013,
+    "category": "Economic Sciences",
+    "name": "Eugene F. Fama"
+  },
+  {
+    "year": 2013,
+    "category": "Economic Sciences",
+    "name": "Lars Peter Hansen"
+  },
+  {
+    "year": 2013,
+    "category": "Economic Sciences",
+    "name": "Robert J. Shiller"
+  },
+  {
+    "year": 2014,
+    "category": "Physics",
+    "name": "Isamu Akasaki"
+  },
+  {
+    "year": 2014,
+    "category": "Physics",
+    "name": "Hiroshi Amano"
+  },
+  {
+    "year": 2014,
+    "category": "Physics",
+    "name": "Shuji Nakamura"
+  },
+  {
+    "year": 2014,
+    "category": "Chemistry",
+    "name": "Eric Betzig"
+  },
+  {
+    "year": 2014,
+    "category": "Chemistry",
+    "name": "Stefan Hell"
+  },
+  {
+    "year": 2014,
+    "category": "Chemistry",
+    "name": "William Moerner"
+  },
+  {
+    "year": 2014,
+    "category": "Physiology or Medicine",
+    "name": "John O'Keefe"
+  },
+  {
+    "year": 2014,
+    "category": "Physiology or Medicine",
+    "name": "May-Britt Moser"
+  },
+  {
+    "year": 2014,
+    "category": "Physiology or Medicine",
+    "name": "Edvard Moser"
+  },
+  {
+    "year": 2014,
+    "category": "Literature",
+    "name": "Patrick Modiano"
+  },
+  {
+    "year": 2014,
+    "category": "Peace",
+    "name": "Kailash Satyarthi"
+  },
+  {
+    "year": 2014,
+    "category": "Peace",
+    "name": "Malala Yousafzai"
+  },
+  {
+    "year": 2014,
+    "category": "Economic Sciences",
+    "name": "Jean Tirole"
+  },
+  {
+    "year": 2015,
+    "category": "Physics",
+    "name": "Takaaki Kajita"
+  },
+  {
+    "year": 2015,
+    "category": "Physics",
+    "name": "Arthur B. McDonald"
+  },
+  {
+    "year": 2015,
+    "category": "Chemistry",
+    "name": "Tomas Lindahl"
+  },
+  {
+    "year": 2015,
+    "category": "Chemistry",
+    "name": "Paul L. Modrich"
+  },
+  {
+    "year": 2015,
+    "category": "Chemistry",
+    "name": "Aziz Sancar"
+  },
+  {
+    "year": 2015,
+    "category": "Physiology or Medicine",
+    "name": "William C. Campbell"
+  },
+  {
+    "year": 2015,
+    "category": "Physiology or Medicine",
+    "name": "Satoshi Ōmura"
+  },
+  {
+    "year": 2015,
+    "category": "Physiology or Medicine",
+    "name": "Tu Youyou"
+  },
+  {
+    "year": 2015,
+    "category": "Literature",
+    "name": "Svetlana Alexievich"
+  },
+  {
+    "year": 2015,
+    "category": "Peace",
+    "name": "Tunisian National Dialogue Quartet"
+  },
+  {
+    "year": 2015,
+    "category": "Economic Sciences",
+    "name": "Angus Deaton"
+  },
+  {
+    "year": 2016,
+    "category": "Physics",
+    "name": "David J. Thouless"
+  },
+  {
+    "year": 2016,
+    "category": "Physics",
+    "name": "Duncan Haldane"
+  },
+  {
+    "year": 2016,
+    "category": "Physics",
+    "name": "John M. Kosterlitz"
+  },
+  {
+    "year": 2016,
+    "category": "Chemistry",
+    "name": "Jean-Pierre Sauvage"
+  },
+  {
+    "year": 2016,
+    "category": "Chemistry",
+    "name": "Fraser Stoddart"
+  },
+  {
+    "year": 2016,
+    "category": "Chemistry",
+    "name": "Ben Feringa"
+  },
+  {
+    "year": 2016,
+    "category": "Physiology or Medicine",
+    "name": "Yoshinori Ohsumi"
+  },
+  {
+    "year": 2016,
+    "category": "Literature",
+    "name": "Bob Dylan"
+  },
+  {
+    "year": 2016,
+    "category": "Peace",
+    "name": "Juan Manuel Santos"
+  },
+  {
+    "year": 2016,
+    "category": "Economic Sciences",
+    "name": "Oliver Hart"
+  },
+  {
+    "year": 2016,
+    "category": "Economic Sciences",
+    "name": "Bengt R. Holmström"
+  },
+  {
+    "year": 2017,
+    "category": "Physics",
+    "name": "Rainer Weiss"
+  },
+  {
+    "year": 2017,
+    "category": "Physics",
+    "name": "Barry Barish"
+  },
+  {
+    "year": 2017,
+    "category": "Physics",
+    "name": "Kip Thorne"
+  },
+  {
+    "year": 2017,
+    "category": "Chemistry",
+    "name": "Jacques Dubochet"
+  },
+  {
+    "year": 2017,
+    "category": "Chemistry",
+    "name": "Joachim Frank"
+  },
+  {
+    "year": 2017,
+    "category": "Chemistry",
+    "name": "Richard Henderson"
+  },
+  {
+    "year": 2017,
+    "category": "Physiology or Medicine",
+    "name": "Jeffrey C. Hall"
+  },
+  {
+    "year": 2017,
+    "category": "Physiology or Medicine",
+    "name": "Michael Rosbash"
+  },
+  {
+    "year": 2017,
+    "category": "Physiology or Medicine",
+    "name": "Michael W. Young"
+  },
+  {
+    "year": 2017,
+    "category": "Literature",
+    "name": "Kazuo Ishiguro"
+  },
+  {
+    "year": 2017,
+    "category": "Peace",
+    "name": "International Campaign to Abolish Nuclear Weapons"
+  },
+  {
+    "year": 2017,
+    "category": "Economic Sciences",
+    "name": "Richard Thaler"
+  },
+  {
+    "year": 2018,
+    "category": "Physics",
+    "name": "Arthur Ashkin"
+  },
+  {
+    "year": 2018,
+    "category": "Physics",
+    "name": "Gérard Mourou"
+  },
+  {
+    "year": 2018,
+    "category": "Physics",
+    "name": "Donna Strickland"
+  },
+  {
+    "year": 2018,
+    "category": "Chemistry",
+    "name": "Frances H. Arnold"
+  },
+  {
+    "year": 2018,
+    "category": "Chemistry",
+    "name": "George Smith"
+  },
+  {
+    "year": 2018,
+    "category": "Chemistry",
+    "name": "Greg Winter"
+  },
+  {
+    "year": 2018,
+    "category": "Physiology or Medicine",
+    "name": "James P. Allison"
+  },
+  {
+    "year": 2018,
+    "category": "Physiology or Medicine",
+    "name": "Tasuku Honjo"
+  },
+  {
+    "year": 2018,
+    "category": "Literature",
+    "name": "Olga Tokarczuk"
+  },
+  {
+    "year": 2018,
+    "category": "Peace",
+    "name": "Denis Mukwege"
+  },
+  {
+    "year": 2018,
+    "category": "Peace",
+    "name": "Nadia Murad"
+  },
+  {
+    "year": 2018,
+    "category": "Economic Sciences",
+    "name": "William Nordhaus"
+  },
+  {
+    "year": 2018,
+    "category": "Economic Sciences",
+    "name": "Paul Romer"
+  },
+  {
+    "year": 2019,
+    "category": "Physics",
+    "name": "Jim Peebles"
+  },
+  {
+    "year": 2019,
+    "category": "Physics",
+    "name": "Michel Mayor"
+  },
+  {
+    "year": 2019,
+    "category": "Physics",
+    "name": "Didier Queloz"
+  },
+  {
+    "year": 2019,
+    "category": "Chemistry",
+    "name": "John B. Goodenough"
+  },
+  {
+    "year": 2019,
+    "category": "Chemistry",
+    "name": "M. Stanley Whittingham"
+  },
+  {
+    "year": 2019,
+    "category": "Chemistry",
+    "name": "Akira Yoshino"
+  },
+  {
+    "year": 2019,
+    "category": "Physiology or Medicine",
+    "name": "William Kaelin Jr."
+  },
+  {
+    "year": 2019,
+    "category": "Physiology or Medicine",
+    "name": "Peter J. Ratcliffe"
+  },
+  {
+    "year": 2019,
+    "category": "Physiology or Medicine",
+    "name": "Gregg L. Semenza"
+  },
+  {
+    "year": 2019,
+    "category": "Literature",
+    "name": "Peter Handke"
+  },
+  {
+    "year": 2019,
+    "category": "Peace",
+    "name": "Abiy Ahmed"
+  },
+  {
+    "year": 2019,
+    "category": "Economic Sciences",
+    "name": "Abhijit Banerjee"
+  },
+  {
+    "year": 2019,
+    "category": "Economic Sciences",
+    "name": "Esther Duflo"
+  },
+  {
+    "year": 2019,
+    "category": "Economic Sciences",
+    "name": "Michael Kremer"
+  },
+  {
+    "year": 2020,
+    "category": "Physics",
+    "name": "Roger Penrose"
+  },
+  {
+    "year": 2020,
+    "category": "Physics",
+    "name": "Reinhard Genzel"
+  },
+  {
+    "year": 2020,
+    "category": "Physics",
+    "name": "Andrea M. Ghez"
+  },
+  {
+    "year": 2020,
+    "category": "Chemistry",
+    "name": "Emmanuelle Charpentier"
+  },
+  {
+    "year": 2020,
+    "category": "Chemistry",
+    "name": "Jennifer Doudna"
+  },
+  {
+    "year": 2020,
+    "category": "Physiology or Medicine",
+    "name": "Harvey J. Alter"
+  },
+  {
+    "year": 2020,
+    "category": "Physiology or Medicine",
+    "name": "Michael Houghton"
+  },
+  {
+    "year": 2020,
+    "category": "Physiology or Medicine",
+    "name": "Charles M. Rice"
+  },
+  {
+    "year": 2020,
+    "category": "Literature",
+    "name": "Louise Glück"
+  },
+  {
+    "year": 2020,
+    "category": "Peace",
+    "name": "World Food Programme"
+  },
+  {
+    "year": 2020,
+    "category": "Economic Sciences",
+    "name": "Paul Milgrom"
+  },
+  {
+    "year": 2020,
+    "category": "Economic Sciences",
+    "name": "Robert B. Wilson"
+  },
+  {
+    "year": 2021,
+    "category": "Physics",
+    "name": "Giorgio Parisi"
+  },
+  {
+    "year": 2021,
+    "category": "Physics",
+    "name": "Klaus Hasselmann"
+  },
+  {
+    "year": 2021,
+    "category": "Physics",
+    "name": "Syukuro Manabe"
+  },
+  {
+    "year": 2021,
+    "category": "Chemistry",
+    "name": "Benjamin List"
+  },
+  {
+    "year": 2021,
+    "category": "Chemistry",
+    "name": "David MacMillan"
+  },
+  {
+    "year": 2021,
+    "category": "Physiology or Medicine",
+    "name": "David Julius"
+  },
+  {
+    "year": 2021,
+    "category": "Physiology or Medicine",
+    "name": "Ardem Patapoutian"
+  },
+  {
+    "year": 2021,
+    "category": "Literature",
+    "name": "Abdulrazak Gurnah"
+  },
+  {
+    "year": 2021,
+    "category": "Peace",
+    "name": "Maria Ressa"
+  },
+  {
+    "year": 2021,
+    "category": "Peace",
+    "name": "Dmitry Muratov"
+  },
+  {
+    "year": 2021,
+    "category": "Economic Sciences",
+    "name": "David Card"
+  },
+  {
+    "year": 2021,
+    "category": "Economic Sciences",
+    "name": "Joshua Angrist"
+  },
+  {
+    "year": 2021,
+    "category": "Economic Sciences",
+    "name": "Guido Imbens"
+  },
+  {
+    "year": 2022,
+    "category": "Physics",
+    "name": "Alain Aspect"
+  },
+  {
+    "year": 2022,
+    "category": "Physics",
+    "name": "John Clauser"
+  },
+  {
+    "year": 2022,
+    "category": "Physics",
+    "name": "Anton Zeilinger"
+  },
+  {
+    "year": 2022,
+    "category": "Chemistry",
+    "name": "Carolyn Bertozzi"
+  },
+  {
+    "year": 2022,
+    "category": "Chemistry",
+    "name": "Morten P. Meldal"
+  },
+  {
+    "year": 2022,
+    "category": "Chemistry",
+    "name": "Karl Barry Sharpless"
+  },
+  {
+    "year": 2022,
+    "category": "Physiology or Medicine",
+    "name": "Svante Pääbo"
+  },
+  {
+    "year": 2022,
+    "category": "Literature",
+    "name": "Annie Ernaux"
+  },
+  {
+    "year": 2022,
+    "category": "Peace",
+    "name": "Ales Bialiatski"
+  },
+  {
+    "year": 2022,
+    "category": "Peace",
+    "name": "Memorial"
+  },
+  {
+    "year": 2022,
+    "category": "Peace",
+    "name": "Centre for Civil Liberties"
+  },
+  {
+    "year": 2022,
+    "category": "Economic Sciences",
+    "name": "Ben Bernanke"
+  },
+  {
+    "year": 2022,
+    "category": "Economic Sciences",
+    "name": "Douglas Diamond"
+  },
+  {
+    "year": 2022,
+    "category": "Economic Sciences",
+    "name": "Philip H. Dybvig"
+  },
+  {
+    "year": 2023,
+    "category": "Physics",
+    "name": "Pierre Agostini"
+  },
+  {
+    "year": 2023,
+    "category": "Physics",
+    "name": "Ferenc Krausz"
+  },
+  {
+    "year": 2023,
+    "category": "Physics",
+    "name": "Anne L'Huillier"
+  },
+  {
+    "year": 2023,
+    "category": "Chemistry",
+    "name": "Moungi Bawendi"
+  },
+  {
+    "year": 2023,
+    "category": "Chemistry",
+    "name": "Louis E. Brus"
+  },
+  {
+    "year": 2023,
+    "category": "Chemistry",
+    "name": "Alexey Ekimov"
+  },
+  {
+    "year": 2023,
+    "category": "Physiology or Medicine",
+    "name": "Katalin Karikó"
+  },
+  {
+    "year": 2023,
+    "category": "Physiology or Medicine",
+    "name": "Drew Weissman"
+  },
+  {
+    "year": 2023,
+    "category": "Literature",
+    "name": "Jon Fosse"
+  },
+  {
+    "year": 2023,
+    "category": "Peace",
+    "name": "Narges Mohammadi"
+  },
+  {
+    "year": 2023,
+    "category": "Economic Sciences",
+    "name": "Claudia Goldin"
+  },
+  {
+    "year": 2024,
+    "category": "Physics",
+    "name": "John Hopfield"
+  },
+  {
+    "year": 2024,
+    "category": "Physics",
+    "name": "Geoffrey Hinton"
+  },
+  {
+    "year": 2024,
+    "category": "Chemistry",
+    "name": "David Baker"
+  },
+  {
+    "year": 2024,
+    "category": "Chemistry",
+    "name": "Demis Hassabis"
+  },
+  {
+    "year": 2024,
+    "category": "Chemistry",
+    "name": "John M. Jumper"
+  },
+  {
+    "year": 2024,
+    "category": "Physiology or Medicine",
+    "name": "Victor Ambros"
+  },
+  {
+    "year": 2024,
+    "category": "Physiology or Medicine",
+    "name": "Gary Ruvkun"
+  },
+  {
+    "year": 2024,
+    "category": "Literature",
+    "name": "Han Kang"
+  },
+  {
+    "year": 2024,
+    "category": "Peace",
+    "name": "Nihon Hidankyo"
+  },
+  {
+    "year": 2024,
+    "category": "Economic Sciences",
+    "name": "Daron Acemoglu"
+  },
+  {
+    "year": 2024,
+    "category": "Economic Sciences",
+    "name": "Simon Johnson"
+  },
+  {
+    "year": 2024,
+    "category": "Economic Sciences",
+    "name": "James A. Robinson"
+  },
+  {
+    "year": 2025,
+    "category": "Physics",
+    "name": "John Clarke"
+  },
+  {
+    "year": 2025,
+    "category": "Physics",
+    "name": "Michel H. Devoret"
+  },
+  {
+    "year": 2025,
+    "category": "Physics",
+    "name": "John M. Martinis"
+  },
+  {
+    "year": 2025,
+    "category": "Chemistry",
+    "name": "Susumu Kitagawa"
+  },
+  {
+    "year": 2025,
+    "category": "Chemistry",
+    "name": "Richard Robson"
+  },
+  {
+    "year": 2025,
+    "category": "Chemistry",
+    "name": "Omar M. Yaghi"
+  },
+  {
+    "year": 2025,
+    "category": "Physiology or Medicine",
+    "name": "Mary E. Brunkow"
+  },
+  {
+    "year": 2025,
+    "category": "Physiology or Medicine",
+    "name": "Fred Ramsdell"
+  },
+  {
+    "year": 2025,
+    "category": "Physiology or Medicine",
+    "name": "Shimon Sakaguchi"
+  },
+  {
+    "year": 2025,
+    "category": "Literature",
+    "name": "László Krasznahorkai"
+  },
+  {
+    "year": 2025,
+    "category": "Peace",
+    "name": "María Corina Machado"
+  },
+  {
+    "year": 2025,
+    "category": "Economic Sciences",
+    "name": "Joel Mokyr"
+  },
+  {
+    "year": 2025,
+    "category": "Economic Sciences",
+    "name": "Philippe Aghion"
+  },
+  {
+    "year": 2025,
+    "category": "Economic Sciences",
+    "name": "Peter Howitt"
+  },
+  {
+    "year": 2026,
+    "category": "Physics",
+    "name": "Francis Halzen"
+  },
+  {
+    "year": 2026,
+    "category": "Chemistry",
+    "name": "Henri B. Kagan"
+  },
+  {
+    "year": 2026,
+    "category": "Chemistry",
+    "name": "Kensō Soai"
+  },
+  {
+    "year": 2026,
+    "category": "Physiology or Medicine",
+    "name": "Karl Deisseroth"
+  },
+  {
+    "year": 2026,
+    "category": "Physiology or Medicine",
+    "name": "Peter Hegemann"
+  },
+  {
+    "year": 2026,
+    "category": "Physiology or Medicine",
+    "name": "Georg Nagel"
+  },
+  {
+    "year": 2026,
+    "category": "Literature",
+    "name": "Anne Carson"
+  },
+  {
+    "year": 2026,
+    "category": "Peace",
+    "name": "Navi Pillay"
+  },
+  {
+    "year": 2026,
+    "category": "Economic Sciences",
+    "name": "Robert E. Hall"
+  },
+  {
+    "year": 2026,
+    "category": "Economic Sciences",
+    "name": "Michael Woodford"
+  }
+]
